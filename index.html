@@ -6,7 +6,6 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes" />
   <meta name="author" content="김상기" />
   <meta name="dcterms.date" content="2026-12-10" />
-  <meta name="description" content="사내 AI 교육의 보고서는 대개 이수율과 만족도, 사용률에서 멈춘다. 이 책은 교육 담당자·교육 부서장과 팀원을 기르는 현업 팀장을 한 권의 독자로 묶어, 교육받은 사람이 AI를 뺀 뒤에도 판단할 수 있는지를 함께 설계하고 측정하는 법을 다룬다. 1부는 공개된 AI 교육 평가와 교육 평가 단계의 원문, AI와 함께 배울 때 남는 것을 다룬 엇갈린 연구를 읽는다. 2부는 팀장이 풀 문제를 적어 보내는 교육 요청서와 현업에서 모은 틀린 사례로 짜는 과정을, 3부는 기준점을 정하고 수료 직후와 3개월 뒤 두 번 내는 AI를 뺀 확인 과제와 평가에 쓰지 않을 지표를 적는 보고서를, 4부는 팀장이 정할 허용과 동료 도움, 신입에게 남길 연습 과업, 노무·법무에 물을 제도 질문을 다룬다. 공개된 연구·평가 보고서·법령·실무자 증언으로 썼고, 근거와 이 책의 추론·제안·설정을 문장 단위로 나눴다. 장마다 도구 하나, 10개를 모두 써도 교육 담당자의 한 달 작성 시간은 약 172분, 팀장은 약 50분이라는 계산을 붙였다(측정값이 아니다)." />
   <title>AI를 빼고도 남는 것: 교육 부서와 팀장이 함께 설계하고 측정하는 사내 AI 교육</title>
   
 <style>
@@ -50,11 +49,69 @@ details.toc-part>summary{cursor:pointer} details.toc-part>ul{margin-top:.2rem}
 <meta property="og:description" content="교육 담당자와 현업 팀장을 위한 사내 AI 교육 실무서. 교육 요청서, 현업에서 모은 틀린 사례, 수료 직후와 3개월 뒤 두 번 내는 AI를 뺀 확인 과제, 평가에 쓰지 않을 지표를 적는 보고서, 팀장의 허용과 신입 연습 과업, 노무·법무에 물을 질문까지 4부 10장과 도구 10개로 정리했다." />
 <meta property="og:locale" content="ko_KR" />
 <meta name="twitter:card" content="summary_large_image" />
+<meta name="description" content="교육 담당자와 현업 팀장을 위한 사내 AI 교육 실무서. 교육 요청서, 현업에서 모은 틀린 사례, 수료 직후와 3개월 뒤 두 번 내는 AI를 뺀 확인 과제, 평가에 쓰지 않을 지표를 적는 보고서, 팀장의 허용과 신입 연습 과업, 노무·법무에 물을 질문까지 4부 10장과 도구 10개로…" />
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20viewBox%3D%270%200%2064%2064%27%3E%3Crect%20width%3D%2764%27%20height%3D%2764%27%20rx%3D%2712%27%20fill%3D%27%239a6b1c%27/%3E%3Ctext%20x%3D%2732%27%20y%3D%2744%27%20font-size%3D%2734%27%20text-anchor%3D%27middle%27%20fill%3D%27white%27%20font-family%3D%27sans-serif%27%20font-weight%3D%27700%27%3EA%3C/text%3E%3C/svg%3E" />
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Book", "name": "AI를 빼고도 남는 것: 교육 부서와 팀장이 함께 설계하고 측정하는 사내 AI 교육", "inLanguage": "ko", "author": {"@type": "Person", "name": "김상기"}, "bookEdition": "1.1.0", "datePublished": "2026-12-10", "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/", "description": "교육 담당자와 현업 팀장을 위한 사내 AI 교육 실무서. 교육 요청서, 현업에서 모은 틀린 사례, 수료 직후와 3개월 뒤 두 번 내는 AI를 뺀 확인 과제, 평가에 쓰지 않을 지표를 적는 보고서, 팀장의 허용과 신입 연습 과업, 노무·법무에 물을 질문까지 4부 10장과 도구 10개로…"}</script>
+<style id="reader-css">
+[id]{scroll-margin-top:64px}
+.alias{display:block;height:0}
+.anchor{margin-left:.35em;color:var(--muted);text-decoration:none;font-weight:400;opacity:0;transition:opacity .15s}
+h1:hover>.anchor,h2:hover>.anchor,h3:hover>.anchor,.anchor:focus{opacity:1}
+@media (hover:none){.anchor{opacity:.35}}
+#read-progress{position:fixed;top:0;left:0;height:3px;width:0;background:var(--accent);z-index:60}
+.reader-bar{position:fixed;top:10px;right:10px;z-index:55;display:flex;gap:6px}
+.reader-bar button{font:inherit;font-size:.82rem;line-height:1;padding:.5rem .7rem;border-radius:999px;border:1px solid var(--line);background:var(--bg);color:var(--text);cursor:pointer;box-shadow:0 2px 8px rgba(0,0,0,.12)}
+.reader-bar button:hover,.reader-bar button[aria-expanded="true"]{border-color:var(--accent);color:var(--accent)}
+body{padding-top:56px}
+#reader-toc{position:fixed;top:0;left:0;bottom:0;width:min(320px,86vw);background:var(--bg);border-right:1px solid var(--line);z-index:58;overflow-y:auto;padding:16px 14px 40px;box-sizing:border-box;transform:translateX(-105%);visibility:hidden;transition:transform .2s,visibility 0s .2s;font-size:.9rem;line-height:1.5}
+#reader-toc.open{transform:none;visibility:visible;transition:transform .2s,visibility 0s;box-shadow:0 0 40px rgba(0,0,0,.3)}
+#reader-toc .toc-h{font-weight:800;margin:0 0 8px;font-size:.95rem}
+#reader-toc ol{list-style:none;margin:0;padding:0}
+#reader-toc li a{display:block;padding:.28rem .5rem;border-radius:6px;text-decoration:none;color:var(--text)}
+#reader-toc li.part a{color:var(--muted);font-weight:700;margin-top:.5rem;font-size:.82rem}
+#reader-toc li a:hover{background:var(--panel)}
+#reader-toc li a.on{color:var(--accent);background:var(--panel);font-weight:700}
+a.cite{color:inherit;text-decoration:underline dotted;text-underline-offset:3px}a.cite:hover{color:var(--accent)}
+#reader-shade{position:fixed;inset:0;background:rgba(0,0,0,.35);z-index:57;display:none}
+#reader-shade.open{display:block}
+@media (min-width:1360px){#reader-toc{transform:none;visibility:visible;top:56px;bottom:auto;max-height:calc(100vh - 72px);left:max(12px,calc(50% - 410px - 296px));width:270px;border:1px solid var(--line);border-radius:10px;box-shadow:none}#reader-toc.open{box-shadow:none}#btn-toc{display:none}#reader-shade{display:none!important}}
+#reader-search{position:fixed;top:52px;right:10px;left:10px;max-width:520px;margin-left:auto;z-index:59;background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:12px;box-shadow:0 12px 36px rgba(0,0,0,.25);display:none;box-sizing:border-box}
+#reader-search.open{display:block}
+#reader-search input{width:100%;box-sizing:border-box;font:inherit;font-size:1rem;padding:.5rem .7rem;border:1px solid var(--line);border-radius:8px;background:var(--panel);color:var(--text)}
+#reader-search .s-count{color:var(--muted);font-size:.8rem;margin:.5rem 0 .2rem}
+#reader-search ol{list-style:none;margin:0;padding:0;max-height:min(60vh,520px);overflow-y:auto}
+#reader-search li a{display:block;padding:.45rem .5rem;border-radius:6px;text-decoration:none;color:var(--text);font-size:.88rem;line-height:1.5;border-bottom:1px solid var(--line)}
+#reader-search li a:hover,#reader-search li a:focus{background:var(--panel)}
+#reader-search li b{display:block;color:var(--accent);font-size:.8rem}
+#reader-search mark{background:color-mix(in srgb,var(--accent) 30%,transparent);color:inherit;border-radius:2px}
+.cite-how{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:.8rem 1rem;font-size:.92rem}
+.site-foot{margin-top:4rem;padding-top:1.2rem;border-top:1px solid var(--line);color:var(--muted);font-size:.88rem;text-align:center}
+.site-foot a{margin:0 .4rem}
+@media print{
+ @page{margin:18mm 16mm}
+ :root,:root[data-theme="dark"]{--bg:#fff;--text:#000;--muted:#333;--line:#bbb;--accent:#000;--panel:#f3f3f3;--code:#f3f3f3}
+ body{max-width:none;padding:0;font-size:11pt;line-height:1.6;background:#fff;color:#000}
+ #read-progress,.reader-bar,#reader-toc,#reader-shade,#reader-search,.web-video,.dl,.paths,.anchor,.alias,.site-foot,video{display:none!important}
+ a{color:#000;text-decoration:underline}
+ .cover-hero{display:block;text-align:center}.cover-hero img{box-shadow:none;max-width:200px}
+ h1{page-break-before:always;break-before:page;border-bottom-color:#000}
+ h1,h2,h3{break-after:avoid;page-break-after:avoid}
+ figure,table,pre,blockquote{break-inside:avoid;page-break-inside:avoid}
+ .tbl{overflow:visible;border-color:#999} tbody tr:nth-child(even) td{background:none}
+ figure img{background:#fff}
+}
+</style>
+<script>try{var t=localStorage.getItem('book-theme');if(t==='dark'||t==='light')document.documentElement.setAttribute('data-theme',t)}catch(e){}</script>
 </head>
 <body>
-<div class="cover-hero"><img src="cover.png" alt="AI를 빼고도 남는 것 표지" /><div class="hero-info"><p class="hero-title">AI를 빼고도 남는 것</p><p class="hero-sub">교육 부서와 팀장이 함께 설계하고 측정하는 사내 AI 교육</p><p class="hero-meta">김상기 · v1.1.0 · 2026-12-10</p><p class="hero-note">계속 고쳐 가는 책입니다. 고친 내용은 <a href="#changelog">변경 이력</a>에 남깁니다.</p><div class="dl"><a href="epub/AI를-빼고도-남는-것-v1.1.0.epub">EPUB 내려받기</a><a href="BOOK.md">책 소개</a><a href="presentation/">발표자료</a></div><div class="paths"><p class="paths-h">역할별로 읽기</p><div class="path-tabs"><details class="path"><summary>교육 담당자(L&amp;D·HRD) 코스 · 7장</summary><p class="hero-meta">사내 AI 과정을 배정해 몇 달 뒤 AI 없이 측정한 연구는 없다(6장)</p><ol><li><a href="#ch004.xhtml_장.-공개된-ai-교육-평가는-대개-이수-인원과-사용률-자기-보고에서-멈춘다">1장. 공개된 AI 교육 평가는 대개 이수 인원과 사용률, 자기 보고에서 멈춘다</a></li><li><a href="#ch005.xhtml_장.-교육-평가-단계의-원문은-몇-달-뒤-행동을-교육-전과-견주어-보라고-했다">2장. 교육 평가 단계의 원문은 몇 달 뒤 행동을 교육 전과 견주어 보라고 했다</a></li><li><a href="#ch006.xhtml_장.-ai와-함께-낸-결과로는-ai를-뺀-뒤-남은-실력을-알-수-없다">3장. AI와 함께 낸 결과로는 AI를 뺀 뒤 남은 실력을 알 수 없다</a></li><li><a href="#ch008.xhtml_장.-교육-요청에는-풀-문제를-적고-교육으로-풀-수-없는-걸림돌은-먼저-가린다">4장. 교육 요청에는 풀 문제를 적고, 교육으로 풀 수 없는 걸림돌은 먼저 가린다</a></li><li><a href="#ch009.xhtml_장.-ai-과정에는-현업에서-모은-틀린-사례를-넣고-갈래는-맡은-일로-나눈다">5장. AI 과정에는 현업에서 모은 틀린 사례를 넣고, 갈래는 맡은 일로 나눈다</a></li><li><a href="#ch011.xhtml_장.-ai를-뺀-확인-과제는-기준점을-정하고-수료-직후와-몇-달-뒤-두-번-낸다">6장. AI를 뺀 확인 과제는 기준점을 정하고 수료 직후와 몇 달 뒤 두 번 낸다</a></li><li><a href="#ch014.xhtml_장.-배운-것이-팀에서-쓰이게-하려면-팀장은-허용과-동료-도움부터-정한다">8장. 배운 것이 팀에서 쓰이게 하려면 팀장은 허용과 동료 도움부터 정한다</a></li></ol></details><details class="path"><summary>교육 부서장 코스 · 6장</summary><p class="hero-meta">CEO 메시지 뒤의 교육 설계를 공개한 회사는 찾지 못했다(7장)</p><ol><li><a href="#ch004.xhtml_장.-공개된-ai-교육-평가는-대개-이수-인원과-사용률-자기-보고에서-멈춘다">1장. 공개된 AI 교육 평가는 대개 이수 인원과 사용률, 자기 보고에서 멈춘다</a></li><li><a href="#ch006.xhtml_장.-ai와-함께-낸-결과로는-ai를-뺀-뒤-남은-실력을-알-수-없다">3장. AI와 함께 낸 결과로는 AI를 뺀 뒤 남은 실력을 알 수 없다</a></li><li><a href="#ch005.xhtml_장.-교육-평가-단계의-원문은-몇-달-뒤-행동을-교육-전과-견주어-보라고-했다">2장. 교육 평가 단계의 원문은 몇 달 뒤 행동을 교육 전과 견주어 보라고 했다</a></li><li><a href="#ch011.xhtml_장.-ai를-뺀-확인-과제는-기준점을-정하고-수료-직후와-몇-달-뒤-두-번-낸다">6장. AI를 뺀 확인 과제는 기준점을 정하고 수료 직후와 몇 달 뒤 두 번 낸다</a></li><li><a href="#ch012.xhtml_장.-교육-결과-보고서에는-비용과-함께-평가에-쓰지-않을-지표를-적는다">7장. 교육 결과 보고서에는 비용과 함께 평가에 쓰지 않을 지표를 적는다</a></li><li><a href="#ch016.xhtml_장.-교육-시간과-ai-리터러시-의무는-노무법무에-물을-질문으로-정리한다">10장. 교육 시간과 AI 리터러시 의무는 노무·법무에 물을 질문으로 정리한다</a></li></ol></details><details class="path"><summary>현업 팀장 코스 · 5장</summary><p class="hero-meta">5장은 셋째 소절과 도구만. 교육 뒤 팀장의 허용을 다룬 근거는 동료·상사 지원 메타분석의 초록이 중심이다(8장)</p><ol><li><a href="#ch006.xhtml_장.-ai와-함께-낸-결과로는-ai를-뺀-뒤-남은-실력을-알-수-없다">3장. AI와 함께 낸 결과로는 AI를 뺀 뒤 남은 실력을 알 수 없다</a></li><li><a href="#ch008.xhtml_장.-교육-요청에는-풀-문제를-적고-교육으로-풀-수-없는-걸림돌은-먼저-가린다">4장. 교육 요청에는 풀 문제를 적고, 교육으로 풀 수 없는 걸림돌은 먼저 가린다</a></li><li><a href="#ch009.xhtml_장.-ai-과정에는-현업에서-모은-틀린-사례를-넣고-갈래는-맡은-일로-나눈다">5장. AI 과정에는 현업에서 모은 틀린 사례를 넣고, 갈래는 맡은 일로 나눈다</a></li><li><a href="#ch014.xhtml_장.-배운-것이-팀에서-쓰이게-하려면-팀장은-허용과-동료-도움부터-정한다">8장. 배운 것이 팀에서 쓰이게 하려면 팀장은 허용과 동료 도움부터 정한다</a></li><li><a href="#ch015.xhtml_장.-신입이-배우던-과업이-ai로-넘어가면-팀장은-연습할-과업을-따로-남긴다">9장. 신입이 배우던 과업이 AI로 넘어가면 팀장은 연습할 과업을 따로 남긴다</a></li></ol></details><details class="path"><summary>신입을 맡은 선배·파트장 코스 · 2장</summary><p class="hero-meta">운영값은 한 팀의 기고 하나에서 왔다(9장)</p><ol><li><a href="#ch006.xhtml_장.-ai와-함께-낸-결과로는-ai를-뺀-뒤-남은-실력을-알-수-없다">3장. AI와 함께 낸 결과로는 AI를 뺀 뒤 남은 실력을 알 수 없다</a></li><li><a href="#ch015.xhtml_장.-신입이-배우던-과업이-ai로-넘어가면-팀장은-연습할-과업을-따로-남긴다">9장. 신입이 배우던 과업이 AI로 넘어가면 팀장은 연습할 과업을 따로 남긴다</a></li></ol></details><details class="path"><summary>AX 추진 조직 코스 · 4장</summary><p class="hero-meta">디지털 워커 운영자 교육은 학술 실증이 없다(5장)</p><ol><li><a href="#ch004.xhtml_장.-공개된-ai-교육-평가는-대개-이수-인원과-사용률-자기-보고에서-멈춘다">1장. 공개된 AI 교육 평가는 대개 이수 인원과 사용률, 자기 보고에서 멈춘다</a></li><li><a href="#ch008.xhtml_장.-교육-요청에는-풀-문제를-적고-교육으로-풀-수-없는-걸림돌은-먼저-가린다">4장. 교육 요청에는 풀 문제를 적고, 교육으로 풀 수 없는 걸림돌은 먼저 가린다</a></li><li><a href="#ch009.xhtml_장.-ai-과정에는-현업에서-모은-틀린-사례를-넣고-갈래는-맡은-일로-나눈다">5장. AI 과정에는 현업에서 모은 틀린 사례를 넣고, 갈래는 맡은 일로 나눈다</a></li><li><a href="#ch016.xhtml_장.-교육-시간과-ai-리터러시-의무는-노무법무에-물을-질문으로-정리한다">10장. 교육 시간과 AI 리터러시 의무는 노무·법무에 물을 질문으로 정리한다</a></li></ol></details><details class="path"><summary>HR 리더 코스 · 4장</summary><p class="hero-meta">3장은 표 3-2부터. 「디지털 워커를 맞이하는 HR」 8장을 읽었다면 2장과 6장부터</p><ol><li><a href="#ch004.xhtml_장.-공개된-ai-교육-평가는-대개-이수-인원과-사용률-자기-보고에서-멈춘다">1장. 공개된 AI 교육 평가는 대개 이수 인원과 사용률, 자기 보고에서 멈춘다</a></li><li><a href="#ch006.xhtml_장.-ai와-함께-낸-결과로는-ai를-뺀-뒤-남은-실력을-알-수-없다">3장. AI와 함께 낸 결과로는 AI를 뺀 뒤 남은 실력을 알 수 없다</a></li><li><a href="#ch012.xhtml_장.-교육-결과-보고서에는-비용과-함께-평가에-쓰지-않을-지표를-적는다">7장. 교육 결과 보고서에는 비용과 함께 평가에 쓰지 않을 지표를 적는다</a></li><li><a href="#ch016.xhtml_장.-교육-시간과-ai-리터러시-의무는-노무법무에-물을-질문으로-정리한다">10장. 교육 시간과 AI 리터러시 의무는 노무·법무에 물을 질문으로 정리한다</a></li></ol></details></div></div><details class="changelog" id="changelog"><summary>변경 이력</summary><ul><li><b>v1.0.0</b> (2026-11-28) 초판</li><li><b>v1.1.0</b> (2026-12-10) 서문·1~10장·맺음말·부록 A·B·저자 소개의 문장 호흡을 다듬음(저자가 외부 모델로 다듬은 문장을 받아 넣음). 뜻이 달라진 곳은 원문대로 되돌림. 내용·수치 변경 없음</li></ul></details></div></div>
+<div id="read-progress" aria-hidden="true"></div>
+<div class="reader-bar" role="toolbar" aria-label="읽기 도구"><button type="button" id="btn-toc" aria-expanded="false" aria-controls="reader-toc">목차</button><button type="button" id="btn-search" aria-expanded="false" aria-controls="reader-search">검색</button><button type="button" id="btn-theme">어둡게</button></div>
+<nav id="reader-toc" aria-label="목차"><p class="toc-h">목차</p><ol><li class=""><a href="#preface">서문. 교육 결과 보고서 한 쪽과 팀장이 보낸 질문</a></li><li class="part"><a href="#part-1">1부. 공개된 AI 교육 평가와 학습 연구</a></li><li class=""><a href="#ch01">1장. 공개된 AI 교육 평가는 대개 이수 인원과 사용률, 자기 보고에서 멈춘다</a></li><li class=""><a href="#ch02">2장. 교육 평가 단계의 원문은 몇 달 뒤 행동을 교육 전과 견주어 보라고 했다</a></li><li class=""><a href="#ch03">3장. AI와 함께 낸 결과로는 AI를 뺀 뒤 남은 실력을 알 수 없다</a></li><li class="part"><a href="#part-2">2부. 교육 요청과 과정 설계</a></li><li class=""><a href="#ch04">4장. 교육 요청에는 풀 문제를 적고, 교육으로 풀 수 없는 걸림돌은 먼저 가린다</a></li><li class=""><a href="#ch05">5장. AI 과정에는 현업에서 모은 틀린 사례를 넣고, 갈래는 맡은 일로 나눈다</a></li><li class="part"><a href="#part-3">3부. 수료 뒤의 확인과 보고</a></li><li class=""><a href="#ch06">6장. AI를 뺀 확인 과제는 기준점을 정하고 수료 직후와 몇 달 뒤 두 번 낸다</a></li><li class=""><a href="#ch07">7장. 교육 결과 보고서에는 비용과 함께 평가에 쓰지 않을 지표를 적는다</a></li><li class="part"><a href="#part-4">4부. 팀 안의 적용과 육성, 제도 접점</a></li><li class=""><a href="#ch08">8장. 배운 것이 팀에서 쓰이게 하려면 팀장은 허용과 동료 도움부터 정한다</a></li><li class=""><a href="#ch09">9장. 신입이 배우던 과업이 AI로 넘어가면 팀장은 연습할 과업을 따로 남긴다</a></li><li class=""><a href="#ch10">10장. 교육 시간과 AI 리터러시 의무는 노무·법무에 물을 질문으로 정리한다</a></li><li class=""><a href="#epilogue">맺음말. 교육 부서와 팀의 다음 기록</a></li><li class=""><a href="#appendix-a">부록 A. 도구 10개와 한 달 작성 시간</a></li><li class=""><a href="#appendix-b">부록 B. 두 독자가 주고받는 기록과 결정 모음</a></li><li class=""><a href="#appendix-c">부록 C. 참고문헌</a></li></ol></nav><div id="reader-shade"></div>
+<div id="reader-search" role="search"><input id="reader-q" type="search" placeholder="본문에서 찾기 (예: 접수 양식)" aria-label="본문 검색" /><p class="s-count" id="reader-count" aria-live="polite">두 글자 이상 입력하면 소절 목록이 나옵니다.</p><ol id="reader-res"></ol></div>
+
+<div class="cover-hero"><img src="cover.png" alt="AI를 빼고도 남는 것 표지" fetchpriority="high" width="1600" height="2400" /><div class="hero-info"><p class="hero-title">AI를 빼고도 남는 것</p><p class="hero-sub">교육 부서와 팀장이 함께 설계하고 측정하는 사내 AI 교육</p><p class="hero-meta">김상기 · v1.1.0 · 2026-12-10</p><p class="hero-note">계속 고쳐 가는 책입니다. 고친 내용은 <a href="#changelog">변경 이력</a>에 남깁니다.</p><div class="dl"><a href="epub/AI를-빼고도-남는-것-v1.1.0.epub">EPUB 내려받기</a><a href="about/">책 소개</a><a href="presentation/">발표자료</a></div><div class="paths"><p class="paths-h">역할별로 읽기</p><div class="path-tabs"><details class="path"><summary>교육 담당자(L&amp;D·HRD) 코스 · 7장</summary><p class="hero-meta">사내 AI 과정을 배정해 몇 달 뒤 AI 없이 측정한 연구는 없다(6장)</p><ol><li><a href="#ch01">1장. 공개된 AI 교육 평가는 대개 이수 인원과 사용률, 자기 보고에서 멈춘다</a></li><li><a href="#ch02">2장. 교육 평가 단계의 원문은 몇 달 뒤 행동을 교육 전과 견주어 보라고 했다</a></li><li><a href="#ch03">3장. AI와 함께 낸 결과로는 AI를 뺀 뒤 남은 실력을 알 수 없다</a></li><li><a href="#ch04">4장. 교육 요청에는 풀 문제를 적고, 교육으로 풀 수 없는 걸림돌은 먼저 가린다</a></li><li><a href="#ch05">5장. AI 과정에는 현업에서 모은 틀린 사례를 넣고, 갈래는 맡은 일로 나눈다</a></li><li><a href="#ch06">6장. AI를 뺀 확인 과제는 기준점을 정하고 수료 직후와 몇 달 뒤 두 번 낸다</a></li><li><a href="#ch08">8장. 배운 것이 팀에서 쓰이게 하려면 팀장은 허용과 동료 도움부터 정한다</a></li></ol></details><details class="path"><summary>교육 부서장 코스 · 6장</summary><p class="hero-meta">CEO 메시지 뒤의 교육 설계를 공개한 회사는 찾지 못했다(7장)</p><ol><li><a href="#ch01">1장. 공개된 AI 교육 평가는 대개 이수 인원과 사용률, 자기 보고에서 멈춘다</a></li><li><a href="#ch03">3장. AI와 함께 낸 결과로는 AI를 뺀 뒤 남은 실력을 알 수 없다</a></li><li><a href="#ch02">2장. 교육 평가 단계의 원문은 몇 달 뒤 행동을 교육 전과 견주어 보라고 했다</a></li><li><a href="#ch06">6장. AI를 뺀 확인 과제는 기준점을 정하고 수료 직후와 몇 달 뒤 두 번 낸다</a></li><li><a href="#ch07">7장. 교육 결과 보고서에는 비용과 함께 평가에 쓰지 않을 지표를 적는다</a></li><li><a href="#ch10">10장. 교육 시간과 AI 리터러시 의무는 노무·법무에 물을 질문으로 정리한다</a></li></ol></details><details class="path"><summary>현업 팀장 코스 · 5장</summary><p class="hero-meta">5장은 셋째 소절과 도구만. 교육 뒤 팀장의 허용을 다룬 근거는 동료·상사 지원 메타분석의 초록이 중심이다(8장)</p><ol><li><a href="#ch03">3장. AI와 함께 낸 결과로는 AI를 뺀 뒤 남은 실력을 알 수 없다</a></li><li><a href="#ch04">4장. 교육 요청에는 풀 문제를 적고, 교육으로 풀 수 없는 걸림돌은 먼저 가린다</a></li><li><a href="#ch05">5장. AI 과정에는 현업에서 모은 틀린 사례를 넣고, 갈래는 맡은 일로 나눈다</a></li><li><a href="#ch08">8장. 배운 것이 팀에서 쓰이게 하려면 팀장은 허용과 동료 도움부터 정한다</a></li><li><a href="#ch09">9장. 신입이 배우던 과업이 AI로 넘어가면 팀장은 연습할 과업을 따로 남긴다</a></li></ol></details><details class="path"><summary>신입을 맡은 선배·파트장 코스 · 2장</summary><p class="hero-meta">운영값은 한 팀의 기고 하나에서 왔다(9장)</p><ol><li><a href="#ch03">3장. AI와 함께 낸 결과로는 AI를 뺀 뒤 남은 실력을 알 수 없다</a></li><li><a href="#ch09">9장. 신입이 배우던 과업이 AI로 넘어가면 팀장은 연습할 과업을 따로 남긴다</a></li></ol></details><details class="path"><summary>AX 추진 조직 코스 · 4장</summary><p class="hero-meta">디지털 워커 운영자 교육은 학술 실증이 없다(5장)</p><ol><li><a href="#ch01">1장. 공개된 AI 교육 평가는 대개 이수 인원과 사용률, 자기 보고에서 멈춘다</a></li><li><a href="#ch04">4장. 교육 요청에는 풀 문제를 적고, 교육으로 풀 수 없는 걸림돌은 먼저 가린다</a></li><li><a href="#ch05">5장. AI 과정에는 현업에서 모은 틀린 사례를 넣고, 갈래는 맡은 일로 나눈다</a></li><li><a href="#ch10">10장. 교육 시간과 AI 리터러시 의무는 노무·법무에 물을 질문으로 정리한다</a></li></ol></details><details class="path"><summary>HR 리더 코스 · 4장</summary><p class="hero-meta">3장은 표 3-2부터. 「디지털 워커를 맞이하는 HR」 8장을 읽었다면 2장과 6장부터</p><ol><li><a href="#ch01">1장. 공개된 AI 교육 평가는 대개 이수 인원과 사용률, 자기 보고에서 멈춘다</a></li><li><a href="#ch03">3장. AI와 함께 낸 결과로는 AI를 뺀 뒤 남은 실력을 알 수 없다</a></li><li><a href="#ch07">7장. 교육 결과 보고서에는 비용과 함께 평가에 쓰지 않을 지표를 적는다</a></li><li><a href="#ch10">10장. 교육 시간과 AI 리터러시 의무는 노무·법무에 물을 질문으로 정리한다</a></li></ol></details></div></div><details class="changelog" id="changelog"><summary>변경 이력</summary><ul><li><b>v1.0.0</b> (2026-11-28) 초판</li><li><b>v1.1.0</b> (2026-12-10) 서문·1~10장·맺음말·부록 A·B·저자 소개의 문장 호흡을 다듬음(저자가 외부 모델로 다듬은 문장을 받아 넣음). 뜻이 달라진 곳은 원문대로 되돌림. 내용·수치 변경 없음</li></ul></details></div></div>
 <figure class="web-video"><video controls playsinline preload="metadata" poster="media/opening.jpg" aria-label="소개 영상"><source src="media/opening.mp4" type="video/mp4" /></video><figcaption>90초로 보는 이 책 · 소개 영상 · 내레이션 음성: Microsoft Edge 읽어 주기(ko-KR-Hyunsu)</figcaption></figure>
-<figure class="web-video"><video controls playsinline preload="metadata" poster="media/talk.jpg" aria-label="발표 영상"><source src="media/talk.mp4" type="video/mp4" /><track kind="subtitles" srclang="ko" label="한국어" src="media/talk.vtt" /></video><figcaption>발표 영상 (13분, 슬라이드 48장 요약) · 내레이션 음성: Microsoft Edge 읽어 주기(ko-KR-Hyunsu)</figcaption></figure>
+<figure class="web-video"><video controls playsinline preload="metadata" poster="media/talk.jpg" aria-label="발표 영상"><source src="media/talk.mp4" type="video/mp4" /><track kind="subtitles" srclang="ko" label="한국어" src="media/talk.vtt" default /></video><figcaption>발표 영상 (13분, 슬라이드 48장 요약) · 내레이션 음성: Microsoft Edge 읽어 주기(ko-KR-Hyunsu)</figcaption></figure>
 
 
 <p><span id="cover.xhtml"></span></p>
@@ -66,58 +123,57 @@ details.toc-part>summary{cursor:pointer} details.toc-part>ul{margin-top:.2rem}
 
 <p><span id="ch001.xhtml"></span></p>
 <section id="ch001.xhtml_ai를-빼고도-남는-것" class="level1">
-<h1>AI를 빼고도 남는 것</h1>
+<h1>AI를 빼고도 남는 것<a class="anchor" href="#ch001.xhtml_ai를-빼고도-남는-것" aria-label="이 제목 주소">#</a></h1>
 <p>교육 부서와 팀장이 함께 설계하고 측정하는 사내 AI 교육</p>
 <p><strong>저자:</strong> 김상기 · <strong>판본:</strong>
 v1.1.0(2026-12-10)</p>
-<section id="ch001.xhtml_차례" class="level2">
-<h2>차례</h2>
+<section id="toc" class="level2"><span id="ch001.xhtml_차례" class="alias"></span>
+<h2>차례<a class="anchor" href="#toc" aria-label="이 제목 주소">#</a></h2>
 <ul>
-<li><a href="#ch002.xhtml_서문.-교육-결과-보고서-한-쪽과-팀장이-보낸-질문">서문. 교육 결과 보고서 한 쪽과 팀장이 보낸 질문</a></li>
-<li><details class="toc-part"><summary><a href="#ch003.xhtml_부.-공개된-ai-교육-평가와-학습-연구">1부. 공개된 AI 교육 평가와 학습 연구</a></summary><ul>
-<li><a href="#ch004.xhtml_장.-공개된-ai-교육-평가는-대개-이수-인원과-사용률-자기-보고에서-멈춘다">1장. 공개된 AI 교육 평가는 대개 이수 인원과 사용률, 자기 보고에서
+<li><a href="#preface">서문. 교육 결과 보고서 한 쪽과 팀장이 보낸 질문</a></li>
+<li><details class="toc-part"><summary><a href="#part-1">1부. 공개된 AI 교육 평가와 학습 연구</a></summary><ul>
+<li><a href="#ch01">1장. 공개된 AI 교육 평가는 대개 이수 인원과 사용률, 자기 보고에서
 멈춘다</a></li>
-<li><a href="#ch005.xhtml_장.-교육-평가-단계의-원문은-몇-달-뒤-행동을-교육-전과-견주어-보라고-했다">2장. 교육 평가 단계의 원문은 몇 달 뒤 행동을 교육 전과 견주어 보라고
+<li><a href="#ch02">2장. 교육 평가 단계의 원문은 몇 달 뒤 행동을 교육 전과 견주어 보라고
 했다</a></li>
-<li><a href="#ch006.xhtml_장.-ai와-함께-낸-결과로는-ai를-뺀-뒤-남은-실력을-알-수-없다">3장. AI와 함께 낸 결과로는 AI를 뺀 뒤 남은 실력을 알 수 없다</a></li>
+<li><a href="#ch03">3장. AI와 함께 낸 결과로는 AI를 뺀 뒤 남은 실력을 알 수 없다</a></li>
 </ul></details></li>
-<li><details class="toc-part"><summary><a href="#ch007.xhtml_부.-교육-요청과-과정-설계">2부. 교육 요청과 과정 설계</a></summary><ul>
-<li><a href="#ch008.xhtml_장.-교육-요청에는-풀-문제를-적고-교육으로-풀-수-없는-걸림돌은-먼저-가린다">4장. 교육 요청에는 풀 문제를 적고, 교육으로 풀 수 없는 걸림돌은 먼저
+<li><details class="toc-part"><summary><a href="#part-2">2부. 교육 요청과 과정 설계</a></summary><ul>
+<li><a href="#ch04">4장. 교육 요청에는 풀 문제를 적고, 교육으로 풀 수 없는 걸림돌은 먼저
 가린다</a></li>
-<li><a href="#ch009.xhtml_장.-ai-과정에는-현업에서-모은-틀린-사례를-넣고-갈래는-맡은-일로-나눈다">5장. AI 과정에는 현업에서 모은 틀린 사례를 넣고, 갈래는 맡은 일로
+<li><a href="#ch05">5장. AI 과정에는 현업에서 모은 틀린 사례를 넣고, 갈래는 맡은 일로
 나눈다</a></li>
 </ul></details></li>
-<li><details class="toc-part"><summary><a href="#ch010.xhtml_부.-수료-뒤의-확인과-보고">3부. 수료 뒤의 확인과 보고</a></summary><ul>
-<li><a href="#ch011.xhtml_장.-ai를-뺀-확인-과제는-기준점을-정하고-수료-직후와-몇-달-뒤-두-번-낸다">6장. AI를 뺀 확인 과제는 기준점을 정하고 수료 직후와 몇 달 뒤 두 번
+<li><details class="toc-part"><summary><a href="#part-3">3부. 수료 뒤의 확인과 보고</a></summary><ul>
+<li><a href="#ch06">6장. AI를 뺀 확인 과제는 기준점을 정하고 수료 직후와 몇 달 뒤 두 번
 낸다</a></li>
-<li><a href="#ch012.xhtml_장.-교육-결과-보고서에는-비용과-함께-평가에-쓰지-않을-지표를-적는다">7장. 교육 결과 보고서에는 비용과 함께 평가에 쓰지 않을 지표를
+<li><a href="#ch07">7장. 교육 결과 보고서에는 비용과 함께 평가에 쓰지 않을 지표를
 적는다</a></li>
 </ul></details></li>
-<li><details class="toc-part"><summary><a href="#ch013.xhtml_부.-팀-안의-적용과-육성-제도-접점">4부. 팀 안의 적용과 육성, 제도 접점</a></summary><ul>
-<li><a href="#ch014.xhtml_장.-배운-것이-팀에서-쓰이게-하려면-팀장은-허용과-동료-도움부터-정한다">8장. 배운 것이 팀에서 쓰이게 하려면 팀장은 허용과 동료 도움부터
+<li><details class="toc-part"><summary><a href="#part-4">4부. 팀 안의 적용과 육성, 제도 접점</a></summary><ul>
+<li><a href="#ch08">8장. 배운 것이 팀에서 쓰이게 하려면 팀장은 허용과 동료 도움부터
 정한다</a></li>
-<li><a href="#ch015.xhtml_장.-신입이-배우던-과업이-ai로-넘어가면-팀장은-연습할-과업을-따로-남긴다">9장. 신입이 배우던 과업이 AI로 넘어가면 팀장은 연습할 과업을 따로
+<li><a href="#ch09">9장. 신입이 배우던 과업이 AI로 넘어가면 팀장은 연습할 과업을 따로
 남긴다</a></li>
-<li><a href="#ch016.xhtml_장.-교육-시간과-ai-리터러시-의무는-노무법무에-물을-질문으로-정리한다">10장. 교육 시간과 AI 리터러시 의무는 노무·법무에 물을 질문으로
+<li><a href="#ch10">10장. 교육 시간과 AI 리터러시 의무는 노무·법무에 물을 질문으로
 정리한다</a></li>
 </ul></details></li>
-<li><a href="#ch017.xhtml_맺음말.-교육-부서와-팀의-다음-기록">맺음말. 교육 부서와 팀의 다음 기록</a></li>
-<li><a href="#ch018.xhtml_부록">부록</a><ul>
-<li><a href="#ch018.xhtml_부록">부록 A. 도구 10개와 한 달 작성 시간</a></li>
-<li><a href="#ch018.xhtml_부록">부록 B. 두 독자가 주고받는 기록과 결정 모음</a></li>
-<li><a href="#ch018.xhtml_부록">부록 C. 참고문헌</a></li>
-<li><a href="#ch018.xhtml_저자-소개">저자 소개</a></li>
-<li><a href="#ch018.xhtml_판권">판권</a></li>
+<li><a href="#epilogue">맺음말. 교육 부서와 팀의 다음 기록</a></li>
+<li><a href="#appendix">부록</a><ul>
+<li><a href="#appendix-a">부록 A. 도구 10개와 한 달 작성 시간</a></li>
+<li><a href="#appendix-b">부록 B. 두 독자가 주고받는 기록과 결정 모음</a></li>
+<li><a href="#appendix-c">부록 C. 참고문헌</a></li>
+<li><a href="#author">저자 소개</a></li>
+<li><a href="#colophon">판권</a></li>
 </ul></li>
 </ul>
 <hr />
 </section>
 </section>
 <p><span id="ch002.xhtml"></span></p>
-<section
-id="ch002.xhtml_서문.-교육-결과-보고서-한-쪽과-팀장이-보낸-질문"
-class="level1">
-<h1>서문. 교육 결과 보고서 한 쪽과 팀장이 보낸 질문</h1>
+<section id="preface"
+class="level1"><span id="ch002.xhtml_서문.-교육-결과-보고서-한-쪽과-팀장이-보낸-질문" class="alias"></span>
+<h1>서문. 교육 결과 보고서 한 쪽과 팀장이 보낸 질문<a class="anchor" href="#preface" aria-label="이 제목 주소">#</a></h1>
 <p>가상 장면이다. 교육 부서장이 반기 보고서를 마무리하고 있다. 전 직원
 대상 AI 기본 과정을 두 차례 열었고, 표에는 이수율과 만족도, 과정 뒤 한
 달간의 AI 도구 사용률이 나란히 적혀 있다. 숫자만 보면 나쁘지 않다.
@@ -135,7 +191,7 @@ class="level1">
 묶었다.</p>
 <section id="ch002.xhtml_앞-책-8장이-한-장으로-남긴-질문들"
 class="level2">
-<h2>앞 책 8장이 한 장으로 남긴 질문들</h2>
+<h2>앞 책 8장이 한 장으로 남긴 질문들<a class="anchor" href="#ch002.xhtml_앞-책-8장이-한-장으로-남긴-질문들" aria-label="이 제목 주소">#</a></h2>
 <p>이 책은 공개된 앞 책 「디지털 워커를 맞이하는 HR」의 8장 「AI 교육의
 효과는 이수율에 더해 AI를 뺀 수행으로 측정한다」가 한 장으로 다룬 주제를
 한 권으로 넓힌 것이다. 그 장에서는 교육 보고서에 이수율과 만족도만
@@ -162,10 +218,9 @@ class="level2">
 워커의 시대」의 소유자처럼 앞 책에서 가져온 개념은 이 책 안에서 한두
 문장으로 다시 정의했다. 앞 책을 가리킨 자리는 부록 B-3에 모았다.</p>
 </section>
-<section
-id="ch002.xhtml_교육-부서와-팀장-한-과정을-두-자리에서-보는-사람들"
+<section id="ch002.xhtml_교육-부서와-팀장-한-과정을-두-자리에서-보는-사람들"
 class="level2">
-<h2>교육 부서와 팀장, 한 과정을 두 자리에서 보는 사람들</h2>
+<h2>교육 부서와 팀장, 한 과정을 두 자리에서 보는 사람들<a class="anchor" href="#ch002.xhtml_교육-부서와-팀장-한-과정을-두-자리에서-보는-사람들" aria-label="이 제목 주소">#</a></h2>
 <p>첫째 독자는 교육 담당자와 교육 부서장이다. 이 책에서 교육 부서란 교육
 담당자, L&amp;D, HRD 조직을 통틀어 부르는 말이다. 둘째 독자는 팀원을
 길러 내는 현업 팀장이다. 두 독자를 책의 앞뒤 절반으로 나누지 않고,
@@ -189,7 +244,7 @@ class="level2">
 </section>
 <section id="ch002.xhtml_이-책에서-디지털-워커와-ai-도구라고-부르는-것"
 class="level2">
-<h2>이 책에서 디지털 워커와 AI 도구라고 부르는 것</h2>
+<h2>이 책에서 디지털 워커와 AI 도구라고 부르는 것<a class="anchor" href="#ch002.xhtml_이-책에서-디지털-워커와-ai-도구라고-부르는-것" aria-label="이 제목 주소">#</a></h2>
 <p>이 책에서 디지털 워커는 조직의 일원으로 들인 AI 에이전트를 뜻한다.
 정해진 업무를 맡아 스스로 처리하고, 사람은 그 결과를 감독한다. 「디지털
 워커의 시대」에서 쓴 것과 같은 뜻이다. 반면 사람이 자기 일에 쓰는
@@ -208,7 +263,7 @@ class="level2">
 </section>
 <section id="ch002.xhtml_연구에서-온-문장과-이-책이-제안하는-문장"
 class="level2">
-<h2>연구에서 온 문장과 이 책이 제안하는 문장</h2>
+<h2>연구에서 온 문장과 이 책이 제안하는 문장<a class="anchor" href="#ch002.xhtml_연구에서-온-문장과-이-책이-제안하는-문장" aria-label="이 제목 주소">#</a></h2>
 <p>이 책은 공개된 자료만으로 썼다. 연구 논문과 작업논문, 정부와
 공공기관의 평가 보고서, 법령과 공개 가이드, 회사가 스스로 낸 발표,
 협회와 매체의 조사, 기사와 기고에 실린 실무자의 증언이 그 재료다. 저자가
@@ -230,7 +285,7 @@ class="level2">
 법률 자문이 아니다.</p>
 </section>
 <section id="ch002.xhtml_맡은-일에-따라-먼저-펼칠-장" class="level2">
-<h2>맡은 일에 따라 먼저 펼칠 장</h2>
+<h2>맡은 일에 따라 먼저 펼칠 장<a class="anchor" href="#ch002.xhtml_맡은-일에-따라-먼저-펼칠-장" aria-label="이 제목 주소">#</a></h2>
 <p>처음부터 끝까지 읽는다면 장 순서대로 따라가면 된다. 맡은 일이 정해져
 있다면 표 0-1의 순서로 먼저 펼쳐도 좋다. 오른쪽 열은 그 길에서 근거가
 가장 얇은 자리다.</p>
@@ -293,9 +348,9 @@ class="level2">
 </section>
 </section>
 <p><span id="ch003.xhtml"></span></p>
-<section id="ch003.xhtml_부.-공개된-ai-교육-평가와-학습-연구"
-class="level1">
-<h1>1부. 공개된 AI 교육 평가와 학습 연구</h1>
+<section id="part-1"
+class="level1"><span id="ch003.xhtml_부.-공개된-ai-교육-평가와-학습-연구" class="alias"></span>
+<h1>1부. 공개된 AI 교육 평가와 학습 연구<a class="anchor" href="#part-1" aria-label="이 제목 주소">#</a></h1>
 <p>1부는 지금 손에 있는 것에서 출발한다. 1장은 정부와 기업이 공개한 AI
 교육 평가가 무엇을 세고 무엇을 세지 않는지 읽고, 2장은 교육 담당자가
 흔히 기대는 네 단계 평가 틀의 원문으로 돌아가 행동 평가에 무엇을
@@ -304,11 +359,10 @@ AI를 뺀 뒤 남은 실력을 알 수 없다는 것을 엇갈린 연구들로 �
 팀장도 함께 읽도록 썼다.</p>
 </section>
 <p><span id="ch004.xhtml"></span></p>
-<section
-id="ch004.xhtml_장.-공개된-ai-교육-평가는-대개-이수-인원과-사용률-자기-보고에서-멈춘다"
-class="level1">
+<section id="ch01"
+class="level1"><span id="ch004.xhtml_장.-공개된-ai-교육-평가는-대개-이수-인원과-사용률-자기-보고에서-멈춘다" class="alias"></span>
 <h1>1장. 공개된 AI 교육 평가는 대개 이수 인원과 사용률, 자기 보고에서
-멈춘다</h1>
+멈춘다<a class="anchor" href="#ch01" aria-label="이 제목 주소">#</a></h1>
 <p>영국 사업통상부(DBT)가 2025년 8월에 공개한 Microsoft 365 Copilot 시범
 평가 보고서에는 부처가 마련한 교육을 두고 이런 문장이 실려 있다.</p>
 <blockquote>
@@ -337,10 +391,9 @@ roles”</p>
 적용”은 배운 것을 몇 주, 몇 달 뒤 실제 일에서 쓰는지를, “AI를 뺀 수행”은
 AI 없이도 판단할 수 있는지를 뜻한다. 이 둘은 교육이 끝나고 한참 뒤에,
 누군가 따로 시간을 들여야 알 수 있다.</p>
-<section
-id="ch004.xhtml_영국-정부-부처들의-copilot-평가-보고서에-적힌-교육"
+<section id="ch004.xhtml_영국-정부-부처들의-copilot-평가-보고서에-적힌-교육"
 class="level2">
-<h2>영국 정부 부처들의 Copilot 평가 보고서에 적힌 교육</h2>
+<h2>영국 정부 부처들의 Copilot 평가 보고서에 적힌 교육<a class="anchor" href="#ch004.xhtml_영국-정부-부처들의-copilot-평가-보고서에-적힌-교육" aria-label="이 제목 주소">#</a></h2>
 <p>영국 정부는 같은 AI 도구를 여러 부처에서 시험하고 그 평가를 따로따로
 공개했다. 같은 도구, 같은 정부인데 평가 설계는 제각각이다. 그 차이를
 따라가 보면 교육이 보고서의 어디에 놓이는지가 드러난다.</p>
@@ -391,16 +444,15 @@ desire for more targeted and role-specific training”</p>
 동료에게서 배우는 일을 팀이 어떻게 받칠지는 8장에서 다룰 질문이다.</p>
 <figure>
 <img src="media/media/file0.jpg"
-alt="늦은 오후 넓은 공공기관 사무실, 칸막이 책상 한 곳에서 한 직원이 옆자리로 몸을 기울여 동료의 노트북 화면을 함께 본다. 동료가 화면 한쪽을 손으로 가리키고, 뒤쪽 책상들은 흐릿하게 비어 있다." />
+alt="늦은 오후 넓은 공공기관 사무실, 칸막이 책상 한 곳에서 한 직원이 옆자리로 몸을 기울여 동료의 노트북 화면을 함께 본다. 동료가 화면 한쪽을 손으로 가리키고, 뒤쪽 책상들은 흐릿하게 비어 있다." loading="lazy" decoding="async" width="1400" height="933" />
 <figcaption>삽화. 공식 교육이 있었는데도 공무원들은 대부분 혼자
 시행착오를 겪거나 옆자리 동료에게 물어 AI 도구 쓰는 법을 익혔다.
 상상으로 그린 장면으로, 특정 인물이나 조직이 아니다.</figcaption>
 </figure>
 </section>
-<section
-id="ch004.xhtml_싱가포르와-호주-공공-부문이-공개한-사용률과-확신"
+<section id="ch004.xhtml_싱가포르와-호주-공공-부문이-공개한-사용률과-확신"
 class="level2">
-<h2>싱가포르와 호주 공공 부문이 공개한 사용률과 확신</h2>
+<h2>싱가포르와 호주 공공 부문이 공개한 사용률과 확신<a class="anchor" href="#ch004.xhtml_싱가포르와-호주-공공-부문이-공개한-사용률과-확신" aria-label="이 제목 주소">#</a></h2>
 <p>영국 밖의 공공 부문도 비슷한 숫자를 내놓는다. 싱가포르
 디지털개발정보부는 2025년 11월 의회 질의 답변에서 “a mandatory AI
 literacy course for all public officers”(전 공무원 필수 AI 리터러시
@@ -443,7 +495,7 @@ AI를 자신 있게 쓴다고 느끼는 공무원은 28%뿐)라는 자체 조사
 기록됐지만, 그 요구에 맞춘 교육의 결과는 아직 기록되지 않았다.</p>
 <figure>
 <img src="media/media/file1.svg"
-alt="그림 1-1. 공개 평가의 지표가 멈추는 자리: 이수·사용·자기 보고 확신까지 공개됐고, 현업 적용과 AI를 뺀 수행은 공개 사례가 없다" />
+alt="그림 1-1. 공개 평가의 지표가 멈추는 자리: 이수·사용·자기 보고 확신까지 공개됐고, 현업 적용과 AI를 뺀 수행은 공개 사례가 없다" loading="lazy" decoding="async" width="1000" height="400" />
 <figcaption aria-hidden="true"><b>그림 1-1.</b> 공개 평가의 지표가 멈추는 자리:
 이수·사용·자기 보고 확신까지 공개됐고, 현업 적용과 AI를 뺀 수행은 공개
 사례가 없다</figcaption>
@@ -454,7 +506,7 @@ alt="그림 1-1. 공개 평가의 지표가 멈추는 자리: 이수·사용·�
 </section>
 <section id="ch004.xhtml_ai-이전의-대규모-교육-평가가-스스로-적은-한계"
 class="level2">
-<h2>AI 이전의 대규모 교육 평가가 스스로 적은 한계</h2>
+<h2>AI 이전의 대규모 교육 평가가 스스로 적은 한계<a class="anchor" href="#ch004.xhtml_ai-이전의-대규모-교육-평가가-스스로-적은-한계" aria-label="이 제목 주소">#</a></h2>
 <p>먼저 밝혀 둘 것이 있다. 이 소절의 사례는 AI 교육이 아니라 공무원 혁신
 교육이다. 그래도 여기에 두는 이유는, 대규모 교육을 연 기관이 자기 평가의
 한계를 이만큼 분명하게 적어 공개한 예가 드물기 때문이다.</p>
@@ -500,10 +552,9 @@ improvements”</p>
 준다(「이 책의 추론」). 큰 조직이 전원 교육을 열면 이수 인원과 확신
 응답은 저절로 쌓인다. 그 뒤를 보려면 처음부터 따로 설계해야 한다.</p>
 </section>
-<section
-id="ch004.xhtml_만-명이-받았다는-기초-교육의-정의는-공개되지-않았다"
+<section id="ch004.xhtml_만-명이-받았다는-기초-교육의-정의는-공개되지-않았다"
 class="level2">
-<h2>55만 명이 받았다는 기초 교육의 정의는 공개되지 않았다</h2>
+<h2>55만 명이 받았다는 기초 교육의 정의는 공개되지 않았다<a class="anchor" href="#ch004.xhtml_만-명이-받았다는-기초-교육의-정의는-공개되지-않았다" aria-label="이 제목 주소">#</a></h2>
 <p>기업 쪽의 공개 자료는 대개 교육 규모의 발표다. 가장 큰 숫자를 낸 곳은
 Accenture다. 회장 겸 CEO는 2025년 9월 실적 발표 전화 회의에서 이렇게
 말했다.</p>
@@ -621,10 +672,9 @@ fundamentals of Gen AI.”</p>
 못 함”이다. 측정 방법이 가장 다른 사업통상부와 노동연금부도 그 줄에서는
 차이가 없다.</p>
 </section>
-<section
-id="ch004.xhtml_국내-교육-담당자와-해외-ld-실무자가-꼽은-약한-자리"
+<section id="ch004.xhtml_국내-교육-담당자와-해외-ld-실무자가-꼽은-약한-자리"
 class="level2">
-<h2>국내 교육 담당자와 해외 L&amp;D 실무자가 꼽은 약한 자리</h2>
+<h2>국내 교육 담당자와 해외 L&amp;D 실무자가 꼽은 약한 자리<a class="anchor" href="#ch004.xhtml_국내-교육-담당자와-해외-ld-실무자가-꼽은-약한-자리" aria-label="이 제목 주소">#</a></h2>
 <p>공개 보고서가 멈춘 자리를 교육 담당자 스스로 어떻게 보는지 알려 주는
 국내 자료로는 한국직업능력연구원이 2026년 10월 배포한 보도자료가 가장
 가깝다. 2025년 8월 말부터 11월 말까지 전국 166개 기업의 교육훈련
@@ -705,7 +755,7 @@ Hall Group의 한 임원은 2026년 4월 글에서 조직들이 AI 교육도 늘
 </section>
 <section id="ch004.xhtml_다음-주에-쓸-도구-ai-교육-보고서-지표-목록"
 class="level2">
-<h2>다음 주에 쓸 도구: AI 교육 보고서 지표 목록</h2>
+<h2>다음 주에 쓸 도구: AI 교육 보고서 지표 목록<a class="anchor" href="#ch004.xhtml_다음-주에-쓸-도구-ai-교육-보고서-지표-목록" aria-label="이 제목 주소">#</a></h2>
 <p>지금 손에 있는 가장 최근 AI 교육 보고서 한 부를 펴 놓는다. 그
 보고서에 나오는 지표를 위에서부터 한 줄에 하나씩 옮긴다. 줄마다 다섯
 가지를 적는다. 지표 이름, 그 지표가 무엇을 세는가, 분모는 무엇인가,
@@ -808,11 +858,10 @@ Big Thing 2024의 39.2%는 분모가 대상 공무원 전체로 밝혀져 있다
 </section>
 </section>
 <p><span id="ch005.xhtml"></span></p>
-<section
-id="ch005.xhtml_장.-교육-평가-단계의-원문은-몇-달-뒤-행동을-교육-전과-견주어-보라고-했다"
-class="level1">
+<section id="ch02"
+class="level1"><span id="ch005.xhtml_장.-교육-평가-단계의-원문은-몇-달-뒤-행동을-교육-전과-견주어-보라고-했다" class="alias"></span>
 <h1>2장. 교육 평가 단계의 원문은 몇 달 뒤 행동을 교육 전과 견주어 보라고
-했다</h1>
+했다<a class="anchor" href="#ch02" aria-label="이 제목 주소">#</a></h1>
 <p>교육 담당자 사이에서 이 틀은 흔히 “커크패트릭 4레벨”로 불린다. 반응,
 학습, 행동, 결과. 교육 평가를 처음 배울 때 누구나 한 번은 그리는 네 층의
 그림이다. 그런데 Kirkpatrick의 연재를 다시 실은 재수록본(Training and
@@ -831,7 +880,7 @@ REACTION, Step 2 - LEARNING, Step 3 - BEHAVIOR, Step 4 - RESULTS.”
 연구는 현업 적용을 어떻게 보라고 하는가? 원문부터 펼쳐 읽는다.</p>
 <section id="ch005.xhtml_년-1월-원문의-step과-행동-평가-지침-다섯"
 class="level2">
-<h2>1960년 1월 원문의 Step과 행동 평가 지침 다섯</h2>
+<h2>1960년 1월 원문의 Step과 행동 평가 지침 다섯<a class="anchor" href="#ch005.xhtml_년-1월-원문의-step과-행동-평가-지침-다섯" aria-label="이 제목 주소">#</a></h2>
 <p>Kirkpatrick의 글은 미국 교육 담당자 학회지(Journal of the American
 Society of Training Directors)에 네 편으로 연재됐다. 첫 편은 1959년
 11월에 실린 것으로 알려져 있고, 행동 평가를 다룬 셋째 편은 1960년 1월호
@@ -888,7 +937,7 @@ validity of the study.”</p>
 지침은 교육받지 않은 비교 집단을 두라고 한다.</p>
 <figure>
 <img src="media/media/file2.jpg"
-alt="밤의 작은 자료실, 긴 나무 탁자에 오래된 학회지 묶음이 펼쳐져 있고 한 사람이 손가락으로 쪽의 줄을 따라가며 읽는다. 탁자 위 호박색 스탠드 하나가 종이를 비추고, 뒤로 서가가 어둡게 이어진다." />
+alt="밤의 작은 자료실, 긴 나무 탁자에 오래된 학회지 묶음이 펼쳐져 있고 한 사람이 손가락으로 쪽의 줄을 따라가며 읽는다. 탁자 위 호박색 스탠드 하나가 종이를 비추고, 뒤로 서가가 어둡게 이어진다." loading="lazy" decoding="async" width="1400" height="933" />
 <figcaption>삽화. 1960년 1월에 실린 원문은 행동 평가에 교육 전 기준,
 여러 평가자, 3개월 이상의 간격, 교육받지 않은 대조군을 요구했다.
 상상으로 그린 장면으로, 특정 인물이나 조직이 아니다.</figcaption>
@@ -933,7 +982,7 @@ alt="밤의 작은 자료실, 긴 나무 탁자에 오래된 학회지 묶음이
 평가 계획은 그 목록을 과정을 열기 전에 미리 적어 두려는 도구다.</p>
 <figure>
 <img src="media/media/file3.svg"
-alt="그림 2-1. 원문 행동 평가 지침의 시간선: 교육 전 기준, 3개월 이상 뒤 평가, 이후 재평가, 평가자 넷과 대조군" />
+alt="그림 2-1. 원문 행동 평가 지침의 시간선: 교육 전 기준, 3개월 이상 뒤 평가, 이후 재평가, 평가자 넷과 대조군" loading="lazy" decoding="async" width="1000" height="560" />
 <figcaption aria-hidden="true"><b>그림 2-1.</b> 원문 행동 평가 지침의 시간선:
 교육 전 기준, 3개월 이상 뒤 평가, 이후 재평가, 평가자 넷과
 대조군</figcaption>
@@ -944,7 +993,7 @@ alt="그림 2-1. 원문 행동 평가 지침의 시간선: 교육 전 기준, 3�
 </section>
 <section id="ch005.xhtml_단계-사이에-인과를-가정하지-말라는-비판"
 class="level2">
-<h2>단계 사이에 인과를 가정하지 말라는 비판</h2>
+<h2>단계 사이에 인과를 가정하지 말라는 비판<a class="anchor" href="#ch005.xhtml_단계-사이에-인과를-가정하지-말라는-비판" aria-label="이 제목 주소">#</a></h2>
 <p>네 단계 틀이 오래 쓰인 만큼 비판도 오래됐다. 가장 자주 인용되는
 비판은 Holton이 1996년 HRD 학술지에 실은 글이다. 제목부터 “The flawed
 four-level evaluation model”(결함 있는 네 단계 평가 모델)이다. 초록은
@@ -992,7 +1041,7 @@ project”(적어도 한 가지 방법으로 프로젝트의 효과를 분리하
 </section>
 <section id="ch005.xhtml_메타분석들이-단계마다-보여-준-것"
 class="level2">
-<h2>메타분석들이 단계마다 보여 준 것</h2>
+<h2>메타분석들이 단계마다 보여 준 것<a class="anchor" href="#ch005.xhtml_메타분석들이-단계마다-보여-준-것" aria-label="이 제목 주소">#</a></h2>
 <p>네 단계 틀을 실제 연구 자료에 대 본 메타분석이 몇 편 있다. 이
 연구들은 「디지털 워커를 맞이하는 HR」 8장이 차례로 요약했으니, 여기서는
 되풀이하지 않고 교육 부서가 평가 계획에 옮길 것만 표 2-1에 모은다.</p>
@@ -1107,7 +1156,7 @@ class="level2">
 </section>
 <section id="ch005.xhtml_전이-기준과-전이-궤적을-보라는-처방"
 class="level2">
-<h2>전이 기준과 전이 궤적을 보라는 처방</h2>
+<h2>전이 기준과 전이 궤적을 보라는 처방<a class="anchor" href="#ch005.xhtml_전이-기준과-전이-궤적을-보라는-처방" aria-label="이 제목 주소">#</a></h2>
 <p>현업 적용(전이)은 교육에서 배운 것을 일에 옮겨 쓰고 그 상태를
 유지하는 것을 말한다. 전이 연구를 정리한 2018년
 리뷰(Ford·Baldwin·Prasad)는 앞으로의 연구에 세 가지를 처방했는데, 그
@@ -1196,7 +1245,7 @@ AI 결과를 판단하는 힘이 현업에서 쓰이는지는 교육장 안의 �
 </section>
 <section id="ch005.xhtml_다음-주에-쓸-도구-과정별-평가-계획-한-장"
 class="level2">
-<h2>다음 주에 쓸 도구: 과정별 평가 계획 한 장</h2>
+<h2>다음 주에 쓸 도구: 과정별 평가 계획 한 장<a class="anchor" href="#ch005.xhtml_다음-주에-쓸-도구-과정별-평가-계획-한-장" aria-label="이 제목 주소">#</a></h2>
 <p>다음에 여는 AI 과정 하나를 골라, 개설 공지를 내기 전에 한 장을 쓴다.
 줄은 다섯이다. 앞의 네 줄은 반응·학습·행동·결과 네 단계이고, 다섯째 줄은
 비용이다. 앞의 네 줄에는 항목 넷을 채운다. 무엇을 볼지, 언제 볼지,
@@ -1318,10 +1367,9 @@ class="level2">
 </section>
 </section>
 <p><span id="ch006.xhtml"></span></p>
-<section
-id="ch006.xhtml_장.-ai와-함께-낸-결과로는-ai를-뺀-뒤-남은-실력을-알-수-없다"
-class="level1">
-<h1>3장. AI와 함께 낸 결과로는 AI를 뺀 뒤 남은 실력을 알 수 없다</h1>
+<section id="ch03"
+class="level1"><span id="ch006.xhtml_장.-ai와-함께-낸-결과로는-ai를-뺀-뒤-남은-실력을-알-수-없다" class="alias"></span>
+<h1>3장. AI와 함께 낸 결과로는 AI를 뺀 뒤 남은 실력을 알 수 없다<a class="anchor" href="#ch03" aria-label="이 제목 주소">#</a></h1>
 <p>같은 질문에 두 연구가 정반대로 답했다. 대장내시경을 할 때 AI가
 화면에서 용종 후보를 찾아 표시해 주는 장치가 있다. 의사가 이 장치에
 익숙해진 뒤 장치 없이 검사하면 실력이 떨어질까? 폴란드의 한 관찰 연구는
@@ -1337,7 +1385,7 @@ class="level1">
 상자에 따로 묶었다.</p>
 <section id="ch006.xhtml_같은-질문에-엇갈린-답을-낸-내시경-연구-두-편"
 class="level2">
-<h2>같은 질문에 엇갈린 답을 낸 내시경 연구 두 편</h2>
+<h2>같은 질문에 엇갈린 답을 낸 내시경 연구 두 편<a class="anchor" href="#ch006.xhtml_같은-질문에-엇갈린-답을-낸-내시경-연구-두-편" aria-label="이 제목 주소">#</a></h2>
 <p>먼저 용어 두 개를 풀어 두자. 관찰 연구는 이미 일어난 일을 기록에서
 찾아 비교하는 연구이고, 전향 시험은 연구 계획을 먼저 세운 뒤 같은
 사람들을 앞으로 따라가며 측정하는 연구다. 관찰 연구는 큰 자료를 쓸 수
@@ -1383,7 +1431,7 @@ observed following a period of CADe exposure.”</p>
 </section>
 <section id="ch006.xhtml_컨설턴트-실험의-ai-없는-문항을-판본별로-읽는다"
 class="level2">
-<h2>컨설턴트 실험의 AI 없는 문항을 판본별로 읽는다</h2>
+<h2>컨설턴트 실험의 AI 없는 문항을 판본별로 읽는다<a class="anchor" href="#ch006.xhtml_컨설턴트-실험의-ai-없는-문항을-판본별로-읽는다" aria-label="이 제목 주소">#</a></h2>
 <p>직장인을 대상으로 AI를 쓰게 한 뒤 AI 없이 다시 측정한 실험 가운데
 가장 많이 인용되는 것은 BCG 컨설턴트 실험(Wiles 외)이다. 「디지털 워커를
 맞이하는 HR」 8장도 이 실험을 다뤘다. 그 뒤 2026년 10월 26일 「Nature
@@ -1492,7 +1540,7 @@ BCG 자문을 맡았다. 게재본의 윤리 선언은 제1저자가 BCG 쪽 연
 </section>
 <section id="ch006.xhtml_답을-바로-받은-쪽에서-줄어든-지식"
 class="level2">
-<h2>답을 바로 받은 쪽에서 줄어든 지식</h2>
+<h2>답을 바로 받은 쪽에서 줄어든 지식<a class="anchor" href="#ch006.xhtml_답을-바로-받은-쪽에서-줄어든-지식" aria-label="이 제목 주소">#</a></h2>
 <p>같은 방향의 결과를 낸 실험이 더 있다. 개발자 실험(Shen·Tamkin)은
 개발자 52명을 26명씩 무작위로 나눠, 처음 보는 프로그래밍 도구를 익히게
 했다. 한쪽은 AI의 도움을 받았고 다른 쪽은 받지 않았다. 과제를 마친 뒤
@@ -1541,7 +1589,7 @@ Technology」)도 비슷한 모양을 보였다. ChatGPT를 쓴 쪽은 에세이
 </section>
 <section id="ch006.xhtml_ai를-쓰고도-ai-없는-시험에서-앞선-실험들"
 class="level2">
-<h2>AI를 쓰고도 AI 없는 시험에서 앞선 실험들</h2>
+<h2>AI를 쓰고도 AI 없는 시험에서 앞선 실험들<a class="anchor" href="#ch006.xhtml_ai를-쓰고도-ai-없는-시험에서-앞선-실험들" aria-label="이 제목 주소">#</a></h2>
 <p>반대 방향의 결과도 비슷한 수만큼 있다. 이 소절을 건너뛰면 앞 소절만
 읽은 독자가 한쪽 결론만 들고 가게 된다.</p>
 <p>한 대학의 학부생 실험(Contractor·Reyes, arXiv 제2판 2026-10)은 35분
@@ -1585,7 +1633,7 @@ class="level2">
 </section>
 <section id="ch006.xhtml_도구의-설계와-묻는-방식에-따라-갈린-결과"
 class="level2">
-<h2>도구의 설계와 묻는 방식에 따라 갈린 결과</h2>
+<h2>도구의 설계와 묻는 방식에 따라 갈린 결과<a class="anchor" href="#ch006.xhtml_도구의-설계와-묻는-방식에-따라-갈린-결과" aria-label="이 제목 주소">#</a></h2>
 <p>두 묶음을 나란히 놓으면 수가 비슷하다. “AI와 함께 배우면 덜 남는다”고
 말할 근거도, “AI와 함께 배워도 남는다”고 말할 근거도 있다. 남는 질문은
 무엇이 결과를 갈랐느냐다.</p>
@@ -1753,7 +1801,7 @@ class="level2">
 도구였는가, 사람들은 그 도구를 어떻게 썼는가.</p>
 <figure>
 <img src="media/media/file4.svg"
-alt="그림 3-1. 결과가 갈린 두 조건: 도구 설계와 쓰는 방식에 표 3-2의 연구를 놓았다" />
+alt="그림 3-1. 결과가 갈린 두 조건: 도구 설계와 쓰는 방식에 표 3-2의 연구를 놓았다" loading="lazy" decoding="async" width="1000" height="890" />
 <figcaption aria-hidden="true"><b>그림 3-1.</b> 결과가 갈린 두 조건: 도구
 설계와 쓰는 방식에 표 3-2의 연구를 놓았다</figcaption>
 </figure>
@@ -1780,7 +1828,7 @@ alt="그림 3-1. 결과가 갈린 두 조건: 도구 설계와 쓰는 방식에 
 문제를 그대로 보여 준다(「이 책의 추론」).</p>
 <figure>
 <img src="media/media/file5.jpg"
-alt="오전 교육장, 긴 책상에 수강생 여섯 명이 나란히 앉아 있다. 앞줄 두 사람은 노트북 옆에 인쇄한 녹취록을 펼쳐 펜으로 줄을 긋고 비교하며, 뒤쪽 사람들도 종이와 화면을 번갈아 본다." />
+alt="오전 교육장, 긴 책상에 수강생 여섯 명이 나란히 앉아 있다. 앞줄 두 사람은 노트북 옆에 인쇄한 녹취록을 펼쳐 펜으로 줄을 긋고 비교하며, 뒤쪽 사람들도 종이와 화면을 번갈아 본다." loading="lazy" decoding="async" width="1400" height="933" />
 <figcaption>삽화. 회의록 요약 실습을 ’AI 요약본에서 녹취록과 다른 결정
 사항을 찾아 고치라’로 바꾸면 시간은 두 배쯤 걸리고 제출물도 덜
 깔끔해진다. 상상으로 그린 장면으로, 특정 인물이나 조직이
@@ -1856,7 +1904,7 @@ alt="오전 교육장, 긴 책상에 수강생 여섯 명이 나란히 앉아 �
 </section>
 <section id="ch006.xhtml_다음-주에-쓸-도구-ai-학습-연구-읽기-카드"
 class="level2">
-<h2>다음 주에 쓸 도구: AI 학습 연구 읽기 카드</h2>
+<h2>다음 주에 쓸 도구: AI 학습 연구 읽기 카드<a class="anchor" href="#ch006.xhtml_다음-주에-쓸-도구-ai-학습-연구-읽기-카드" aria-label="이 제목 주소">#</a></h2>
 <p>외부 교육 벤더의 제안서, 경영진이 공유한 기사, 사내 보고서 초안에
 “연구에 따르면 AI로 배우면 실력이 ○% 줄어든다(또는 늘어난다)”는 문장이
 들어오면, 그 연구 하나에 카드 한 장을 쓴다. 줄은 여섯이다(「이 책의
@@ -1961,8 +2009,8 @@ class="level2">
 </section>
 </section>
 <p><span id="ch007.xhtml"></span></p>
-<section id="ch007.xhtml_부.-교육-요청과-과정-설계" class="level1">
-<h1>2부. 교육 요청과 과정 설계</h1>
+<section id="part-2" class="level1"><span id="ch007.xhtml_부.-교육-요청과-과정-설계" class="alias"></span>
+<h1>2부. 교육 요청과 과정 설계<a class="anchor" href="#part-2" aria-label="이 제목 주소">#</a></h1>
 <p>2부는 과정을 열기 전과 과정 안을 다룬다. 4장에서 팀장은 과정 이름
 대신 풀 문제를 적어 교육을 요청하고, 교육 부서는 교육으로 풀 수 없는
 걸림돌을 먼저 가려 받을 곳으로 넘긴다. 5장은 그 요청으로 열 과정에
@@ -1971,11 +2019,10 @@ class="level2">
 나눈다.</p>
 </section>
 <p><span id="ch008.xhtml"></span></p>
-<section
-id="ch008.xhtml_장.-교육-요청에는-풀-문제를-적고-교육으로-풀-수-없는-걸림돌은-먼저-가린다"
-class="level1">
+<section id="ch04"
+class="level1"><span id="ch008.xhtml_장.-교육-요청에는-풀-문제를-적고-교육으로-풀-수-없는-걸림돌은-먼저-가린다" class="alias"></span>
 <h1>4장. 교육 요청에는 풀 문제를 적고, 교육으로 풀 수 없는 걸림돌은 먼저
-가린다</h1>
+가린다<a class="anchor" href="#ch04" aria-label="이 제목 주소">#</a></h1>
 <p>가상 장면이다. 월요일 오전, 교육 부서 공용 메일함에 영업지원팀 팀장의
 메일이 한 통 들어온다. 본문은 단 한 줄이다. “저희 팀도 AI 교육 좀 해
 주세요.” 교육 담당자는 지난 분기에 열었던 전 직원 AI 기본 과정 일정표를
@@ -1984,7 +2031,7 @@ class="level1">
 충분하다. “다음 달 셋째 주 차수에 등록해 드리겠습니다.”</p>
 <figure>
 <img src="media/media/file6.jpg"
-alt="이른 아침 교육 부서 사무실, 한 담당자가 커피잔을 든 채 모니터 앞에 서서 화면을 내려다본다. 화면에는 짧은 한 줄만 있는 흐릿한 상자가 보이고, 책상 위에는 일정표 종이와 탁상 달력이 놓여 있다." />
+alt="이른 아침 교육 부서 사무실, 한 담당자가 커피잔을 든 채 모니터 앞에 서서 화면을 내려다본다. 화면에는 짧은 한 줄만 있는 흐릿한 상자가 보이고, 책상 위에는 일정표 종이와 탁상 달력이 놓여 있다." loading="lazy" decoding="async" width="1400" height="933" />
 <figcaption>삽화. 월요일 오전 교육 부서 공용 메일함에 ’저희 팀도 AI 교육
 좀 해 주세요’라는 한 줄짜리 요청 메일이 들어온다. 상상으로 그린
 장면으로, 특정 인물이나 조직이 아니다.</figcaption>
@@ -2006,7 +2053,7 @@ alt="이른 아침 교육 부서 사무실, 한 담당자가 커피잔을 든 �
 부서와 팀장이 이번에는 같은 문서를 함께 작성하는 셈이다.</p>
 <section id="ch008.xhtml_과정-이름으로-온-요청에-빠진-원래-문제"
 class="level2">
-<h2>과정 이름으로 온 요청에 빠진 원래 문제</h2>
+<h2>과정 이름으로 온 요청에 빠진 원래 문제<a class="anchor" href="#ch008.xhtml_과정-이름으로-온-요청에-빠진-원래-문제" aria-label="이 제목 주소">#</a></h2>
 <p>교육 요청은 대개 과정 이름으로 들어온다. “AI 기본 과정”, “프롬프트
 실습”, “보고서 작성에 AI 쓰기”, “회의록 요약 실습” 같은 식이다. 요청하는
 쪽이 교육 부서의 과정 목록을 보고 고르기 때문이다. 목록에 있는 이름을
@@ -2072,11 +2119,10 @@ class="level2">
 있다. 앞의 이유는 교육 부서가 풀 수 있지만 뒤의 이유는 교육으로 풀 수
 없다. 이 갈림을 가려내는 일이 나머지 세 절의 몫이다.</p>
 </section>
-<section
-id="ch008.xhtml_교육이-필요하다는-42-회사가-막는다는-36-정보만으로는-바뀌지-않은-사용"
+<section id="ch008.xhtml_교육이-필요하다는-42-회사가-막는다는-36-정보만으로는-바뀌지-않은-사용"
 class="level2">
 <h2>교육이 필요하다는 42%, 회사가 막는다는 36%, 정보만으로는 바뀌지 않은
-사용</h2>
+사용<a class="anchor" href="#ch008.xhtml_교육이-필요하다는-42-회사가-막는다는-36-정보만으로는-바뀌지-않은-사용" aria-label="이 제목 주소">#</a></h2>
 <p>사람들이 AI 도구를 쓰지 않는 이유를 큰 표본으로 물은 연구가 있다.
 Humlum과 Vestergaard는 2023년 11월부터 2024년 1월 사이, ChatGPT에 노출
 정도가 높은 11개 직업의 덴마크 근로자 10만 명을 초청해 조사했고 약 1만
@@ -2136,7 +2182,7 @@ Humlum과 Vestergaard는 2023년 11월부터 2024년 1월 사이, ChatGPT에 노
 </section>
 <section id="ch008.xhtml_짧은-교육과-써-본-경험이-채택을-바꾼-실험"
 class="level2">
-<h2>짧은 교육과 써 본 경험이 채택을 바꾼 실험</h2>
+<h2>짧은 교육과 써 본 경험이 채택을 바꾼 실험<a class="anchor" href="#ch008.xhtml_짧은-교육과-써-본-경험이-채택을-바꾼-실험" aria-label="이 제목 주소">#</a></h2>
 <p>교육 자체를 무작위로 배정한 실험은 드물다. 그 가운데 하나가 법학 학생
 164명을 대상으로 한 Chen과 Bao의 실험이다(arXiv 작업논문, 2026년 6월
 갱신). 연구진은 75분짜리 쟁점 찾기 모의시험을 세 집단에 냈다. 첫 집단은
@@ -2196,7 +2242,7 @@ Humlum과 Vestergaard의 정보 처치는 사용을 바꾸지 못했고, Noy와 
 </section>
 <section id="ch008.xhtml_교육으로-풀-수-없어-넘길-걸림돌과-넘길-곳"
 class="level2">
-<h2>교육으로 풀 수 없어 넘길 걸림돌과 넘길 곳</h2>
+<h2>교육으로 풀 수 없어 넘길 걸림돌과 넘길 곳<a class="anchor" href="#ch008.xhtml_교육으로-풀-수-없어-넘길-걸림돌과-넘길-곳" aria-label="이 제목 주소">#</a></h2>
 <p>요청서가 들어오면 교육 부서는 과정을 설계하기 전에 한 가지를 먼저
 확인한다. 이 팀이 AI 도구를 쓰지 않는 이유, 또는 써도 원래 문제가 풀리지
 않는 이유 가운데 교육으로 풀 수 없는 것이 있는지 살펴보는 일이다. 있다면
@@ -2212,7 +2258,7 @@ class="level2">
 시간이다.</p>
 <figure>
 <img src="media/media/file7.svg"
-alt="그림 4-1. 요청서 한 장이 과정이 되기까지: 팀장의 다섯 줄, 교육 부서의 세 줄, 넘길 줄과 남은 줄" />
+alt="그림 4-1. 요청서 한 장이 과정이 되기까지: 팀장의 다섯 줄, 교육 부서의 세 줄, 넘길 줄과 남은 줄" loading="lazy" decoding="async" width="1000" height="640" />
 <figcaption aria-hidden="true"><b>그림 4-1.</b> 요청서 한 장이 과정이 되기까지:
 팀장의 다섯 줄, 교육 부서의 세 줄, 넘길 줄과 남은 줄</figcaption>
 </figure>
@@ -2343,10 +2389,9 @@ Noy와 Zhang 실험에서는 써 본 경험이 2주 뒤, 2달 뒤의 사용 보�
 정하는 편이 낫다. 미룬 이유가 요청서에 적혀 있으면 석 달 뒤 결과를 읽을
 때 그 사정도 함께 읽힌다.</p>
 </section>
-<section
-id="ch008.xhtml_다음-주에-쓸-도구-교육-요청서와-걸림돌-확인-한-장"
+<section id="ch008.xhtml_다음-주에-쓸-도구-교육-요청서와-걸림돌-확인-한-장"
 class="level2">
-<h2>다음 주에 쓸 도구: 교육 요청서와 걸림돌 확인 한 장</h2>
+<h2>다음 주에 쓸 도구: 교육 요청서와 걸림돌 확인 한 장<a class="anchor" href="#ch008.xhtml_다음-주에-쓸-도구-교육-요청서와-걸림돌-확인-한-장" aria-label="이 제목 주소">#</a></h2>
 <p>도구에 들어가기 전에 세 쪽이 나눠 맡을 일을 표로 먼저 정리해 두자.
 오른쪽 열에 적은 것은 교육 부서도 팀장도 정할 수 없는 사안이다. 책
 전체의 같은 열은 부록 B-2에 모았다.</p>
@@ -2536,11 +2581,10 @@ class="level2">
 </section>
 </section>
 <p><span id="ch009.xhtml"></span></p>
-<section
-id="ch009.xhtml_장.-ai-과정에는-현업에서-모은-틀린-사례를-넣고-갈래는-맡은-일로-나눈다"
-class="level1">
+<section id="ch05"
+class="level1"><span id="ch009.xhtml_장.-ai-과정에는-현업에서-모은-틀린-사례를-넣고-갈래는-맡은-일로-나눈다" class="alias"></span>
 <h1>5장. AI 과정에는 현업에서 모은 틀린 사례를 넣고, 갈래는 맡은 일로
-나눈다</h1>
+나눈다<a class="anchor" href="#ch05" aria-label="이 제목 주소">#</a></h1>
 <p>4장의 요청서가 교육 부서에 닿는 날, 9줄 “틀린 사례 카드”는 비어 있다.
 팀장이 원래 문제와 팀이 해 볼 과제를 적었고, 교육 부서가 도구 접근과
 업무 자료 입력 범위를 확인했다. 이제 과정을 설계할 차례인데, 그 과정의
@@ -2555,10 +2599,9 @@ class="level1">
 따로 열지를 정한다. 앞의 것은 교육 부서와 팀장이 함께 하고, 뒤의 것은
 교육 부서가 정한다. 팀장이라면 셋째 절과 마지막 도구만 읽어도 이 장에서
 맡을 몫은 다 보인다.</p>
-<section
-id="ch009.xhtml_사용법-개요를-받은-조건의-정답률-60를-짧게-다시-본다"
+<section id="ch009.xhtml_사용법-개요를-받은-조건의-정답률-60를-짧게-다시-본다"
 class="level2">
-<h2>사용법 개요를 받은 조건의 정답률 60%를 짧게 다시 본다</h2>
+<h2>사용법 개요를 받은 조건의 정답률 60%를 짧게 다시 본다<a class="anchor" href="#ch009.xhtml_사용법-개요를-받은-조건의-정답률-60를-짧게-다시-본다" aria-label="이 제목 주소">#</a></h2>
 <p>출발점은 이미 잘 알려진 실험 하나다. BCG 컨설턴트 758명을 세 조건으로
 나눈 Dell’Acqua 외의 실험은 AI 없는 조건, GPT-4만 쓰게 한 조건, GPT-4에
 사용법 개요(prompt engineering overview)를 더한 조건을
@@ -2578,11 +2621,10 @@ AI가 틀리는 과제에서 가장 많이 틀렸다.</p>
 장의 새 몫이다. 물론 한 실험의 한 과제라는 점은 잊지 말아야 한다. 교육
 내용을 바꾼 다른 실험들을 먼저 나란히 놓아 보자.</p>
 </section>
-<section
-id="ch009.xhtml_정해진-절차로-쓰게-한-교육-생각-상대로-보게-한-교육-검증하라는-지시"
+<section id="ch009.xhtml_정해진-절차로-쓰게-한-교육-생각-상대로-보게-한-교육-검증하라는-지시"
 class="level2">
 <h2>정해진 절차로 쓰게 한 교육, 생각 상대로 보게 한 교육, 검증하라는
-지시</h2>
+지시<a class="anchor" href="#ch009.xhtml_정해진-절차로-쓰게-한-교육-생각-상대로-보게-한-교육-검증하라는-지시" aria-label="이 제목 주소">#</a></h2>
 <p>교육의 내용을 처치로 두고 비교한 직장 실험은 손에 꼽는다. 그 가운데
 2026년에 나온 두 편은 설계의 한계부터 짚고 읽어야 한다.</p>
 <p>첫째는 미국의 한 대형 소매기업 직원 388명을 하루 세션에서 나눈 현장
@@ -2697,7 +2739,7 @@ Parasuraman과 Manzey는 자동화 연구를 정리하면서, 자동화가 내�
 </section>
 <section id="ch009.xhtml_현업에서-틀린-사례를-모으고-고르는-절차"
 class="level2">
-<h2>현업에서 틀린 사례를 모으고 고르는 절차</h2>
+<h2>현업에서 틀린 사례를 모으고 고르는 절차<a class="anchor" href="#ch009.xhtml_현업에서-틀린-사례를-모으고-고르는-절차" aria-label="이 제목 주소">#</a></h2>
 <p>교육 부서가 공개 자료로 만든 “AI가 틀리는 예”는 대개 누구나 알아볼 수
 있는 실수다. 존재하지 않는 논문을 인용하거나, 날짜 계산을 틀리거나,
 유명한 사실을 잘못 적거나, 단위를 바꿔 쓰는 것들이다. 수강생은 그런 예를
@@ -2747,7 +2789,7 @@ class="level2">
 것이다.</p>
 <figure>
 <img src="media/media/file8.jpg"
-alt="해 질 녘 영업지원팀 자리, 선임 한 명이 두 개의 두꺼운 서류철을 나란히 펼쳐 놓고 한 손가락으로 한쪽 쪽을 짚은 채 모니터의 초안과 견준다. 옆에서 젊은 팀원 한 명이 서서 지켜본다." />
+alt="해 질 녘 영업지원팀 자리, 선임 한 명이 두 개의 두꺼운 서류철을 나란히 펼쳐 놓고 한 손가락으로 한쪽 쪽을 짚은 채 모니터의 초안과 견준다. 옆에서 젊은 팀원 한 명이 서서 지켜본다." loading="lazy" decoding="async" width="1400" height="933" />
 <figcaption>삽화. 영업지원팀 선임이 AI 답변 초안의 조항이 법인 계약서 쪽
 번호라는 것을 알아보고 개인 고객 약관 원문과 대조한다. 상상으로 그린
 장면으로, 특정 인물이나 조직이 아니다.</figcaption>
@@ -2780,10 +2822,9 @@ alt="해 질 녘 영업지원팀 자리, 선임 한 명이 두 개의 두꺼운 
 틀리는지를 알게 된다. 4장 요청서의 첫 줄을 다음 분기에 고쳐 쓸 때 그
 기록이 쓸모 있다.</p>
 </section>
-<section
-id="ch009.xhtml_쓰는-사람과-만드는-사람-옆에-관리자-과정을-둔다"
+<section id="ch009.xhtml_쓰는-사람과-만드는-사람-옆에-관리자-과정을-둔다"
 class="level2">
-<h2>쓰는 사람과 만드는 사람 옆에 관리자 과정을 둔다</h2>
+<h2>쓰는 사람과 만드는 사람 옆에 관리자 과정을 둔다<a class="anchor" href="#ch009.xhtml_쓰는-사람과-만드는-사람-옆에-관리자-과정을-둔다" aria-label="이 제목 주소">#</a></h2>
 <p>과정의 갈래를 어떻게 나눌지도 앞의 책이 출발점을 놓았다. 「디지털
 워커를 맞이하는 HR」 8장은 자기 업무에 AI 도구를 쓰는 사람의 과정과
 자동화나 에이전트를 만드는 사람의 과정을 나누고, 누가 어느 과정에 갈지를
@@ -2853,7 +2894,7 @@ AI 도우미는 생산성을 평균 15% 높였다(Quarterly Journal of Economics
 때문이다.</p>
 <figure>
 <img src="media/media/file9.svg"
-alt="그림 5-1. 네 갈래 과정의 실습 순서: 같은 공통 실습에서 시작해 갈래별 실습을 거쳐 AI를 뺀 짧은 과제로 모인다" />
+alt="그림 5-1. 네 갈래 과정의 실습 순서: 같은 공통 실습에서 시작해 갈래별 실습을 거쳐 AI를 뺀 짧은 과제로 모인다" loading="lazy" decoding="async" width="1000" height="594" />
 <figcaption aria-hidden="true"><b>그림 5-1.</b> 네 갈래 과정의 실습 순서: 같은
 공통 실습에서 시작해 갈래별 실습을 거쳐 AI를 뺀 짧은 과제로
 모인다</figcaption>
@@ -2864,10 +2905,9 @@ AI를 뺀 짧은 과제를 하나씩 둔다(「이 책의 제안」). 시작이 
 달라도 같은 사례를 두고 이야기할 수 있고, 끝이 같으면 6장에서 다룰 확인
 과제를 갈래마다 따로 설계하는 수고가 준다.</p>
 </section>
-<section
-id="ch009.xhtml_디지털-워커-운영자-과정은-아직-근거보다-제안이-많다"
+<section id="ch009.xhtml_디지털-워커-운영자-과정은-아직-근거보다-제안이-많다"
 class="level2">
-<h2>디지털 워커 운영자 과정은 아직 근거보다 제안이 많다</h2>
+<h2>디지털 워커 운영자 과정은 아직 근거보다 제안이 많다<a class="anchor" href="#ch009.xhtml_디지털-워커-운영자-과정은-아직-근거보다-제안이-많다" aria-label="이 제목 주소">#</a></h2>
 <p>먼저 근거의 상태부터 밝힌다. 디지털 워커를 운영하고 감독하는 사람에게
 무엇을 가르치고 어떻게 확인할지에 대해서는 학술 실증이 없고, 벤더 인증
 두 개, 자문사 초록, 시민 개발 연구 두 편이 전부다.</p>
@@ -2993,7 +3033,7 @@ class="level2">
 </section>
 <section id="ch009.xhtml_다음-주에-쓸-도구-ai가-틀린-업무-사례-카드"
 class="level2">
-<h2>다음 주에 쓸 도구: AI가 틀린 업무 사례 카드</h2>
+<h2>다음 주에 쓸 도구: AI가 틀린 업무 사례 카드<a class="anchor" href="#ch009.xhtml_다음-주에-쓸-도구-ai가-틀린-업무-사례-카드" aria-label="이 제목 주소">#</a></h2>
 <p>도구 앞에 세 쪽이 맡을 일을 먼저 정리한다. 오른쪽 열의 결정은 부록
 B-2에 모았다.</p>
 <p class="tcap"><b>표 5-3.</b> 과정 내용과 갈래에서 교육 부서, 팀장,
@@ -3120,8 +3160,8 @@ B-2에 모았다.</p>
 </section>
 </section>
 <p><span id="ch010.xhtml"></span></p>
-<section id="ch010.xhtml_부.-수료-뒤의-확인과-보고" class="level1">
-<h1>3부. 수료 뒤의 확인과 보고</h1>
+<section id="part-3" class="level1"><span id="ch010.xhtml_부.-수료-뒤의-확인과-보고" class="alias"></span>
+<h1>3부. 수료 뒤의 확인과 보고<a class="anchor" href="#part-3" aria-label="이 제목 주소">#</a></h1>
 <p>3부는 교육 부서가 수료 뒤에 할 일이다. 6장은 AI를 뺀 확인 과제를
 설계한다. 무엇과 견줄지(기준점), 언제 낼지(수료 직후와 3개월 뒤), 두
 회차의 난도를 어떻게 맞출지, 누가 채점할지, 그사이 빠진 사람을 어떻게
@@ -3130,11 +3170,10 @@ B-2에 모았다.</p>
 4부로 가도 된다.</p>
 </section>
 <p><span id="ch011.xhtml"></span></p>
-<section
-id="ch011.xhtml_장.-ai를-뺀-확인-과제는-기준점을-정하고-수료-직후와-몇-달-뒤-두-번-낸다"
-class="level1">
+<section id="ch06"
+class="level1"><span id="ch011.xhtml_장.-ai를-뺀-확인-과제는-기준점을-정하고-수료-직후와-몇-달-뒤-두-번-낸다" class="alias"></span>
 <h1>6장. AI를 뺀 확인 과제는 기준점을 정하고 수료 직후와 몇 달 뒤 두 번
-낸다</h1>
+낸다<a class="anchor" href="#ch06" aria-label="이 제목 주소">#</a></h1>
 <p>16개 가운데 13개. 2024년에 나온 한 체계적 문헌 고찰이 검토한 AI
 리터러시 척도 16개 가운데 13개가 자기 보고형이었다. 응답자가 스스로
 “나는 AI 결과를 비판적으로 평가할 수 있다”에 몇 점을 주는지로 리터러시를
@@ -3153,11 +3192,10 @@ class="level1">
 두 판을 맞추는 일, 누가 채점할지는 교차 채점이다. 여기에 하나를 더한다.
 석 달 사이에 빠지는 사람을 어떻게 다룰지다. 이 다섯 가지가 「디지털
 워커를 맞이하는 HR」 8장의 확인 과제에 이 책이 새로 더하는 부분이다.</p>
-<section
-id="ch011.xhtml_한-고찰이-다룬-ai-리터러시-척도-16개-가운데-13개가-자기-보고형이다"
+<section id="ch011.xhtml_한-고찰이-다룬-ai-리터러시-척도-16개-가운데-13개가-자기-보고형이다"
 class="level2">
 <h2>한 고찰이 다룬 AI 리터러시 척도 16개 가운데 13개가 자기
-보고형이다</h2>
+보고형이다<a class="anchor" href="#ch011.xhtml_한-고찰이-다룬-ai-리터러시-척도-16개-가운데-13개가-자기-보고형이다" aria-label="이 제목 주소">#</a></h2>
 <p>자기 보고형 척도가 많은 데에는 이유가 있다. 만들기 쉽고, 많은
 사람에게 돌리기 쉽고, 점수 계산도 간단하다. Lintner의 고찰은 다른 한계도
 짚었다. 검토한 척도 가운데 문화가 다른 집단에서도 같은 뜻으로
@@ -3209,10 +3247,9 @@ Contractor와 Reyes의 실험은 실력의 차이가 자기 평가에 잡히지 
 데 쓸 설문은 여전히 쓸모가 있다. 다만 “교육 뒤 AI 없이 판단할 수 있게
 됐는가”라는 물음에는 과제의 점수로 답한다.</p>
 </section>
-<section
-id="ch011.xhtml_수료-직후에-한-번-원문의-행동-평가-시점에-한-번"
+<section id="ch011.xhtml_수료-직후에-한-번-원문의-행동-평가-시점에-한-번"
 class="level2">
-<h2>수료 직후에 한 번, 원문의 행동 평가 시점에 한 번</h2>
+<h2>수료 직후에 한 번, 원문의 행동 평가 시점에 한 번<a class="anchor" href="#ch011.xhtml_수료-직후에-한-번-원문의-행동-평가-시점에-한-번" aria-label="이 제목 주소">#</a></h2>
 <p>먼저 시점이다. 한 번만 낸다면 수료 직후가 가장 편하다. 수강생이 아직
 교육장에 있고, 과제를 푸는 시간도 과정 안에 들어간다. 3장에서 본 BCG
 컨설턴트 실험(Wiles 외)도 AI 없는 문항을 실험 직후에 물었다. 그런데
@@ -3268,7 +3305,7 @@ AI 과정을 배정해 몇 달 뒤 측정한 연구도 없다. 15분 과제, 표
 </blockquote>
 <figure>
 <img src="media/media/file10.svg"
-alt="그림 6-1. 기준점과 두 회차의 시간선: 교육 전 기준점, 직후판, 3개월판과 팀장 기록, 그사이 빠진 사람" />
+alt="그림 6-1. 기준점과 두 회차의 시간선: 교육 전 기준점, 직후판, 3개월판과 팀장 기록, 그사이 빠진 사람" loading="lazy" decoding="async" width="1000" height="600" />
 <figcaption aria-hidden="true"><b>그림 6-1.</b> 기준점과 두 회차의 시간선: 교육
 전 기준점, 직후판, 3개월판과 팀장 기록, 그사이 빠진 사람</figcaption>
 </figure>
@@ -3284,11 +3321,10 @@ alt="그림 6-1. 기준점과 두 회차의 시간선: 교육 전 기준점, 직
 점수끼리, 예를 들어 지난 분기의 6주 점수와 이번 분기의 3개월 점수를 직접
 견주지는 않는다(「이 책의 제안」).</p>
 </section>
-<section
-id="ch011.xhtml_사전-과제를-낼지-대기-집단을-둘지-둘-다-없으면-무엇을-포기하는지"
+<section id="ch011.xhtml_사전-과제를-낼지-대기-집단을-둘지-둘-다-없으면-무엇을-포기하는지"
 class="level2">
 <h2>사전 과제를 낼지 대기 집단을 둘지, 둘 다 없으면 무엇을
-포기하는지</h2>
+포기하는지<a class="anchor" href="#ch011.xhtml_사전-과제를-낼지-대기-집단을-둘지-둘-다-없으면-무엇을-포기하는지" aria-label="이 제목 주소">#</a></h2>
 <p>직후와 3개월 두 점수가 있어도 가를 수 없는 것이 남는다. 3개월 점수가
 교육 덕분인지, 수강생이 원래 그 정도는 할 줄 알았는지, 석 달 동안
 일하면서 저절로 익혔는지는 두 점수만으로 알 수 없다. Kirkpatrick의
@@ -3333,7 +3369,7 @@ class="level2">
 보고할 수 없다. 설계서의 기준점 줄에는 그렇게 적는다.</p>
 <figure>
 <img src="media/media/file11.jpg"
-alt="오후의 넓은 회의실, 열 명 남짓한 사람이 긴 탁자 두 줄에 흩어져 앉아 노트북을 덮어 둔 채 종이 과제에 펜으로 답을 적는다. 벽 쪽에 놓인 작은 탁상시계 옆에서 교육 담당자 한 명이 서서 지켜본다." />
+alt="오후의 넓은 회의실, 열 명 남짓한 사람이 긴 탁자 두 줄에 흩어져 앉아 노트북을 덮어 둔 채 종이 과제에 펜으로 답을 적는다. 벽 쪽에 놓인 작은 탁상시계 옆에서 교육 담당자 한 명이 서서 지켜본다." loading="lazy" decoding="async" width="1400" height="933" />
 <figcaption>삽화. 다음 분기에 같은 과정을 받을 고객센터 팀원 열 명이
 영업지원팀과 같은 날 AI 없이 푸는 15분 과제를 함께 푼다. 상상으로 그린
 장면으로, 특정 인물이나 조직이 아니다.</figcaption>
@@ -3397,10 +3433,9 @@ alt="오후의 넓은 회의실, 열 명 남짓한 사람이 긴 탁자 두 줄�
 이것은 과제 점수보다 4장 요청서 첫 줄의 원래 문제 지표에 어울린다.
 추세로 효과를 가르는 법은 7장에서 다룰 효과 분리 방법과 함께 본다.</p>
 </section>
-<section
-id="ch011.xhtml_같은-사례에서-두-판을-만들고-두-사람이-교차-채점한다"
+<section id="ch011.xhtml_같은-사례에서-두-판을-만들고-두-사람이-교차-채점한다"
 class="level2">
-<h2>같은 사례에서 두 판을 만들고 두 사람이 교차 채점한다</h2>
+<h2>같은 사례에서 두 판을 만들고 두 사람이 교차 채점한다<a class="anchor" href="#ch011.xhtml_같은-사례에서-두-판을-만들고-두-사람이-교차-채점한다" aria-label="이 제목 주소">#</a></h2>
 <p>과제의 기본 모양은 앞의 책이 정해 두었다. 「디지털 워커를 맞이하는
 HR」 8장의 도구는 AI 없이 푸는 15분 과제 하나, 찾아야 할 것과 부분
 점수와 놓치면 위험한 것을 적는 채점 기준 세 줄, 표본 10명, 설계 60분과
@@ -3461,7 +3496,7 @@ HR」 8장의 도구는 AI 없이 푸는 15분 과제 하나, 찾아야 할 것�
 </section>
 <section id="ch011.xhtml_개월-사이에-빠진-사람과-점수에-섞인-연습"
 class="level2">
-<h2>3개월 사이에 빠진 사람과 점수에 섞인 연습</h2>
+<h2>3개월 사이에 빠진 사람과 점수에 섞인 연습<a class="anchor" href="#ch011.xhtml_개월-사이에-빠진-사람과-점수에-섞인-연습" aria-label="이 제목 주소">#</a></h2>
 <p>3개월 점수를 읽을 때 붙여 둘 경고가 둘 있다(「이 책의 제안」).</p>
 <p>첫째, 3개월 점수에는 교육에서 익힌 것이 얼마나 남았는지와 석 달 동안
 현업에서 연습한 것이 함께 섞인다. 4장 요청서의 다섯째 줄에서 팀장이 수료
@@ -3525,7 +3560,7 @@ AI를 뺀 판단이 서지 않았다는 뜻이니 과정 안의 실습 시간과
 </section>
 <section id="ch011.xhtml_다음-주에-쓸-도구-ai를-뺀-확인-과제-설계서"
 class="level2">
-<h2>다음 주에 쓸 도구: AI를 뺀 확인 과제 설계서</h2>
+<h2>다음 주에 쓸 도구: AI를 뺀 확인 과제 설계서<a class="anchor" href="#ch011.xhtml_다음-주에-쓸-도구-ai를-뺀-확인-과제-설계서" aria-label="이 제목 주소">#</a></h2>
 <p>세 쪽이 맡을 일을 먼저 정리한다. 오른쪽 열의 결정은 부록 B-2에
 모았다.</p>
 <p class="tcap"><b>표 6-2.</b> AI를 뺀 확인 과제에서 교육 부서, 팀장,
@@ -3702,11 +3737,10 @@ A에 모았다.</li>
 </section>
 </section>
 <p><span id="ch012.xhtml"></span></p>
-<section
-id="ch012.xhtml_장.-교육-결과-보고서에는-비용과-함께-평가에-쓰지-않을-지표를-적는다"
-class="level1">
+<section id="ch07"
+class="level1"><span id="ch012.xhtml_장.-교육-결과-보고서에는-비용과-함께-평가에-쓰지-않을-지표를-적는다" class="alias"></span>
 <h1>7장. 교육 결과 보고서에는 비용과 함께 평가에 쓰지 않을 지표를
-적는다</h1>
+적는다<a class="anchor" href="#ch07" aria-label="이 제목 주소">#</a></h1>
 <p>교육 이수 내역을 성과평가에 넣으면, 회사는 결국 무엇을 평가하게 될까?
 이수 내역은 누가 어떤 과정을 끝까지 들었는지 남겨 둔 기록이다. 이 기록을
 평가에 반영하면 회사는 과정을 끝까지 들은 행동을 평가하는 셈이 된다. AI
@@ -3721,7 +3755,7 @@ class="level1">
 때, 교육 부서는 무엇을 증거로 내밀고 무엇을 빼 달라고 말해야 하는가.</p>
 <figure>
 <img src="media/media/file12.jpg"
-alt="저녁 임원 회의실, 둥근 탁자에 세 사람이 앉아 있다. 벽 화면에는 막대와 선 모양의 흐릿한 도형만 떠 있고, 한 사람이 화면을 가리키며, 탁자 반대편의 교육 부서장은 뒷모습으로 종이 한 장을 앞에 두고 앉아 있다." />
+alt="저녁 임원 회의실, 둥근 탁자에 세 사람이 앉아 있다. 벽 화면에는 막대와 선 모양의 흐릿한 도형만 떠 있고, 한 사람이 화면을 가리키며, 탁자 반대편의 교육 부서장은 뒷모습으로 종이 한 장을 앞에 두고 앉아 있다." loading="lazy" decoding="async" width="1400" height="933" />
 <figcaption>삽화. 경영진은 AI 교육을 평가에 반영하자고 하고, HR은 이수
 내역과 사용량 대시보드를 평가 자료로 써도 되는지 교육 부서장에게 묻는다.
 상상으로 그린 장면으로, 특정 인물이나 조직이 아니다.</figcaption>
@@ -3732,7 +3766,7 @@ alt="저녁 임원 회의실, 둥근 탁자에 세 사람이 앉아 있다. 벽 
 길은 교육 평가 방법론이 오래전부터 원칙으로 세워 둔 길이다.</p>
 <section id="ch012.xhtml_교육-이수-내역을-성과평가에-반영한다는-응답-32"
 class="level2">
-<h2>교육 이수 내역을 성과평가에 반영한다는 응답 32%</h2>
+<h2>교육 이수 내역을 성과평가에 반영한다는 응답 32%<a class="anchor" href="#ch012.xhtml_교육-이수-내역을-성과평가에-반영한다는-응답-32" aria-label="이 제목 주소">#</a></h2>
 <p>국내에서는 첫 번째 길이 이미 꽤 열려 있다. 국내 한 교육 기관이 교육
 담당자 564명을 대상으로 벌인 조사에서 교육 이수 내역을 성과평가에
 반영한다는 응답은 32%였고, 공공부문에서는 53%에 달했다(교육 기관 자체
@@ -3783,7 +3817,7 @@ class="level2">
 </section>
 <section id="ch012.xhtml_사용량으로-평가하겠다던-메모와-그-뒤의-보도"
 class="level2">
-<h2>사용량으로 평가하겠다던 메모와 그 뒤의 보도</h2>
+<h2>사용량으로 평가하겠다던 메모와 그 뒤의 보도<a class="anchor" href="#ch012.xhtml_사용량으로-평가하겠다던-메모와-그-뒤의-보도" aria-label="이 제목 주소">#</a></h2>
 <p>두 번째 길에는 이미 공개된 경과가 남아 있다. 보도에 따르면 해외 몇몇
 기업은 2025년에 AI 사용을 평가 기준에 넣겠다고 했다가 1년 안팎 만에 그
 기준을 거둬들이거나 손질했다. Duolingo CEO는 2025년 4월 전 직원 메모에서
@@ -3887,7 +3921,7 @@ be supported by AI or other means”, 즉 AI로든 다른 방법으로든 낼 �
 제안한다(「이 책의 제안」).</p>
 <figure>
 <img src="media/media/file13.svg"
-alt="그림 7-1. 지표의 세 용도: 도입 파악용과 교육 개선용 숫자는 인사평가용으로 넘기지 않는다" />
+alt="그림 7-1. 지표의 세 용도: 도입 파악용과 교육 개선용 숫자는 인사평가용으로 넘기지 않는다" loading="lazy" decoding="async" width="1000" height="520" />
 <figcaption aria-hidden="true"><b>그림 7-1.</b> 지표의 세 용도: 도입 파악용과
 교육 개선용 숫자는 인사평가용으로 넘기지 않는다</figcaption>
 </figure>
@@ -3901,10 +3935,9 @@ alt="그림 7-1. 지표의 세 용도: 도입 파악용과 교육 개선용 숫�
 정한다. 교육 부서가 할 일은 앞의 두 용도로 모은 숫자가 세 번째 용도로
 넘어가지 않도록 보고서에 그 경계를 분명히 적어 두는 것이다.</p>
 </section>
-<section
-id="ch012.xhtml_효과를-분리하지-못하면-개선이-없었다고-보는-원칙"
+<section id="ch012.xhtml_효과를-분리하지-못하면-개선이-없었다고-보는-원칙"
 class="level2">
-<h2>효과를 분리하지 못하면 개선이 없었다고 보는 원칙</h2>
+<h2>효과를 분리하지 못하면 개선이 없었다고 보는 원칙<a class="anchor" href="#ch012.xhtml_효과를-분리하지-못하면-개선이-없었다고-보는-원칙" aria-label="이 제목 주소">#</a></h2>
 <p>세 번째 길은 교육 평가 방법론이 이미 원칙으로 정리해 둔 길이다. 교육
 투자 수익(ROI)을 측정하는 Phillips 방법론을 보급하는 ROI Institute는
 방법론 소개 문서에 12개 원칙을 싣고 있다(Jack J. Phillips·Patti P.
@@ -3955,7 +3988,7 @@ costs”로, 모든 비용을 빠짐없이 싣자는 원칙이다. AI 교육에�
 </section>
 <section id="ch012.xhtml_교육-비용과-인력-결정이-한-문장에-묶일-때"
 class="level2">
-<h2>교육 비용과 인력 결정이 한 문장에 묶일 때</h2>
+<h2>교육 비용과 인력 결정이 한 문장에 묶일 때<a class="anchor" href="#ch012.xhtml_교육-비용과-인력-결정이-한-문장에-묶일-때" aria-label="이 제목 주소">#</a></h2>
 <p>교육 결과 보고서가 다루기 가장 까다로운 대목은 교육과 고용이 한
 문장에 묶여 나올 때다. Accenture CEO는 2025년 9월 25일 실적 발표에서 두
 문장을 연달아 말했다. “We are investing in upskilling our reinventors,
@@ -4036,7 +4069,7 @@ is not a viable path for the skills we need.”(Accenture 실적 발표
 </section>
 <section id="ch012.xhtml_다음-주에-쓸-도구-교육-결과-보고-한-쪽"
 class="level2">
-<h2>다음 주에 쓸 도구: 교육 결과 보고 한 쪽</h2>
+<h2>다음 주에 쓸 도구: 교육 결과 보고 한 쪽<a class="anchor" href="#ch012.xhtml_다음-주에-쓸-도구-교육-결과-보고-한-쪽" aria-label="이 제목 주소">#</a></h2>
 <p>교육 결과 보고 한 쪽은 반기에 한 번, 측정을 마친 과정 하나를 두고
 작성한다. 2장의 과정별 평가 계획 한 장을 입력으로 받으므로, 평가 계획에
 이미 적은 단계별 측정 항목은 되풀이하지 않고 그 장을 뒤에 붙인다. 교육
@@ -4129,9 +4162,9 @@ class="level2">
 </section>
 </section>
 <p><span id="ch013.xhtml"></span></p>
-<section id="ch013.xhtml_부.-팀-안의-적용과-육성-제도-접점"
-class="level1">
-<h1>4부. 팀 안의 적용과 육성, 제도 접점</h1>
+<section id="part-4"
+class="level1"><span id="ch013.xhtml_부.-팀-안의-적용과-육성-제도-접점" class="alias"></span>
+<h1>4부. 팀 안의 적용과 육성, 제도 접점<a class="anchor" href="#part-4" aria-label="이 제목 주소">#</a></h1>
 <p>4부는 과정이 끝난 뒤의 팀으로 돌아간다. 8장은 배운 것이 팀에서 쓰이게
 하려고 팀장이 정할 허용과 동료 도움, 3개월 뒤 팀장이 적어 보내는 기록과
 교육 부서의 회신을 다룬다. 9장은 아직 과정을 듣기 전에 팀에 들어온
@@ -4140,11 +4173,10 @@ class="level1">
 법무에 물을 질문으로 정리하고 책을 닫는다.</p>
 </section>
 <p><span id="ch014.xhtml"></span></p>
-<section
-id="ch014.xhtml_장.-배운-것이-팀에서-쓰이게-하려면-팀장은-허용과-동료-도움부터-정한다"
-class="level1">
+<section id="ch08"
+class="level1"><span id="ch014.xhtml_장.-배운-것이-팀에서-쓰이게-하려면-팀장은-허용과-동료-도움부터-정한다" class="alias"></span>
 <h1>8장. 배운 것이 팀에서 쓰이게 하려면 팀장은 허용과 동료 도움부터
-정한다</h1>
+정한다<a class="anchor" href="#ch08" aria-label="이 제목 주소">#</a></h1>
 <p>가상 장면이다. 영업지원팀 팀장에게 교육 담당자의 메일이 도착했다.
 지난 분기 AI 과정을 마친 지 꼭 3개월이 되는 날이다. “팀원분들, 과정 뒤에
 달라졌나요? 한 분에 세 줄 정도면 충분합니다.” 팀장은 답장 창을 열었다가
@@ -4170,10 +4202,9 @@ class="level1">
 세 줄에 적을 내용이 생기게 하는 일은 수료 다음 날부터 시작된다. 팀장이
 먼저 정해야 할 것은 허용과 동료 도움이고, 기록은 그 둘이 남긴 흔적을
 정리하는 일이다.</p>
-<section
-id="ch014.xhtml_동료-지원이-현업-적용을-가장-크게-설명했다는-메타분석"
+<section id="ch014.xhtml_동료-지원이-현업-적용을-가장-크게-설명했다는-메타분석"
 class="level2">
-<h2>동료 지원이 현업 적용을 가장 크게 설명했다는 메타분석</h2>
+<h2>동료 지원이 현업 적용을 가장 크게 설명했다는 메타분석<a class="anchor" href="#ch014.xhtml_동료-지원이-현업-적용을-가장-크게-설명했다는-메타분석" aria-label="이 제목 주소">#</a></h2>
 <p>교육에서 배운 것을 일터에서 쓰고 유지하는 현상을 교육학에서는 현업
 적용(전이)이라고 부른다. 어떤 조건에서 현업 적용이 잘 일어나는지는 AI
 이전부터 오래 연구되어 온 주제다. 그 가운데 일터의 지원을 종합해 본
@@ -4243,7 +4274,7 @@ learned”였다. 배운 것을 실제로 써 볼 기회를 주기 위해서라�
 가자.</p>
 </section>
 <section id="ch014.xhtml_교육-뒤에도-팀이-막는-자리" class="level2">
-<h2>교육 뒤에도 팀이 막는 자리</h2>
+<h2>교육 뒤에도 팀이 막는 자리<a class="anchor" href="#ch014.xhtml_교육-뒤에도-팀이-막는-자리" aria-label="이 제목 주소">#</a></h2>
 <p>교육이 끝난 뒤 팀에서는 실제로 무슨 일이 벌어질까. 공개된 공공 평가에
 그 단서가 하나 담겨 있다. 영국 노동연금부는 Copilot 시범
 평가(2026-01)에서 교육과 온보딩이 사람마다 달랐다고 적고 이렇게 이었다.
@@ -4306,7 +4337,7 @@ through trial and error, online resources, and peer support.” 교육은
 이유가 여기 있다.</p>
 <figure>
 <img src="media/media/file14.jpg"
-alt="밤늦은 회계팀 사무실, 한 팀원이 혼자 남아 스탠드 불빛 아래 계약서 묶음과 손으로 적은 보고서 양식을 번갈아 보며 펜으로 옮겨 적는다. 옆 노트북 화면은 흐릿하게 켜져 있고, 주변 자리는 모두 어둡다." />
+alt="밤늦은 회계팀 사무실, 한 팀원이 혼자 남아 스탠드 불빛 아래 계약서 묶음과 손으로 적은 보고서 양식을 번갈아 보며 펜으로 옮겨 적는다. 옆 노트북 화면은 흐릿하게 켜져 있고, 주변 자리는 모두 어둡다." loading="lazy" decoding="async" width="1400" height="933" />
 <figcaption>삽화. 과정에서 계약서 요약 실습을 한 회계팀 팀원이 팀에
 돌아와 쓸지 말지 물을 사람이 없어 AI 요약을 손으로 다시 옮겨 적는다.
 상상으로 그린 장면으로, 특정 인물이나 조직이 아니다.</figcaption>
@@ -4318,7 +4349,7 @@ alt="밤늦은 회계팀 사무실, 한 팀원이 혼자 남아 스탠드 불빛
 </section>
 <section id="ch014.xhtml_팀장이-허용할-것-동료에게-맡길-것-기록할-것"
 class="level2">
-<h2>팀장이 허용할 것, 동료에게 맡길 것, 기록할 것</h2>
+<h2>팀장이 허용할 것, 동료에게 맡길 것, 기록할 것<a class="anchor" href="#ch014.xhtml_팀장이-허용할-것-동료에게-맡길-것-기록할-것" aria-label="이 제목 주소">#</a></h2>
 <p>여기서부터는 이 책의 제안이다. 팀장이 수료 직후 정할 것은 허용과 동료
 도움 두 가지이고, 3개월 뒤 할 일은 기록이다(「이 책의 제안」). (AI 교육
 뒤 팀장의 허용이나 동료 지정을 바꿔 현업 적용을 비교한 연구는 찾지
@@ -4425,7 +4456,7 @@ class="level2">
 들어가는 재료가 된다.</p>
 <figure>
 <img src="media/media/file15.svg"
-alt="그림 8-1. 교육 부서와 팀장이 주고받는 기록의 순환: 요청서에서 과정 수정까지" />
+alt="그림 8-1. 교육 부서와 팀장이 주고받는 기록의 순환: 요청서에서 과정 수정까지" loading="lazy" decoding="async" width="1000" height="660" />
 <figcaption aria-hidden="true"><b>그림 8-1.</b> 교육 부서와 팀장이 주고받는
 기록의 순환: 요청서에서 과정 수정까지</figcaption>
 </figure>
@@ -4479,10 +4510,9 @@ alt="그림 8-1. 교육 부서와 팀장이 주고받는 기록의 순환: 요�
 </tbody>
 </table></div>
 </section>
-<section
-id="ch014.xhtml_다음-주에-쓸-도구-팀-현업-적용-기록과-결과-회신"
+<section id="ch014.xhtml_다음-주에-쓸-도구-팀-현업-적용-기록과-결과-회신"
 class="level2">
-<h2>다음 주에 쓸 도구: 팀 현업 적용 기록과 결과 회신</h2>
+<h2>다음 주에 쓸 도구: 팀 현업 적용 기록과 결과 회신<a class="anchor" href="#ch014.xhtml_다음-주에-쓸-도구-팀-현업-적용-기록과-결과-회신" aria-label="이 제목 주소">#</a></h2>
 <p>팀 현업 적용 기록과 결과 회신은 한 장에 팀장의 줄과 교육 부서의 줄을
 함께 둔다. 팀장은 수료 3개월 뒤 한 번, 팀원 한 사람당 5분씩 쓴다. 한
 장에 적는 팀원은 10명까지로 제한하고, 10명이 넘는 팀은 파트장과 나눠
@@ -4608,11 +4638,10 @@ class="level2">
 </section>
 </section>
 <p><span id="ch015.xhtml"></span></p>
-<section
-id="ch015.xhtml_장.-신입이-배우던-과업이-ai로-넘어가면-팀장은-연습할-과업을-따로-남긴다"
-class="level1">
+<section id="ch09"
+class="level1"><span id="ch015.xhtml_장.-신입이-배우던-과업이-ai로-넘어가면-팀장은-연습할-과업을-따로-남긴다" class="alias"></span>
 <h1>9장. 신입이 배우던 과업이 AI로 넘어가면 팀장은 연습할 과업을 따로
-남긴다</h1>
+남긴다<a class="anchor" href="#ch09" aria-label="이 제목 주소">#</a></h1>
 <p>AI 도구를 팀에 들인 지 4개월쯤 지났을 때, 운영 중인 서비스에 장애가
 났다. 두 달 전 바로 그 서비스에 기능을 넣은 사람은 팀의 주니어
 엔지니어였다. 그런데 그 주니어는 장애의 원인을 조사하지 못했다. 자기
@@ -4625,7 +4654,7 @@ features shipped, zero mental models built.” 속도가 이해의 빈틈을 가
 대한 머릿속 그림은 하나도 생기지 않았다.</p>
 <figure>
 <img src="media/media/file16.jpg"
-alt="새벽 개발팀 자리, 젊은 엔지니어 한 명이 모니터 세 대 앞에 앉아 손을 키보드에서 뗀 채 화면을 바라본다. 화면에는 붉은 띠와 흐릿한 선만 보이고, 뒤에서 팀 리더 한 명이 팔짱을 끼고 서 있다." />
+alt="새벽 개발팀 자리, 젊은 엔지니어 한 명이 모니터 세 대 앞에 앉아 손을 키보드에서 뗀 채 화면을 바라본다. 화면에는 붉은 띠와 흐릿한 선만 보이고, 뒤에서 팀 리더 한 명이 팔짱을 끼고 서 있다." loading="lazy" decoding="async" width="1400" height="933" />
 <figcaption>삽화. 운영 중인 서비스에 장애가 났을 때, 두 달 전 그
 서비스에 기능을 넣은 주니어 엔지니어는 원인을 조사하지 못했다. 상상으로
 그린 장면으로, 특정 인물이나 조직이 아니다.</figcaption>
@@ -4644,7 +4673,7 @@ alt="새벽 개발팀 자리, 젊은 엔지니어 한 명이 모니터 세 대 �
 과정보다 팀의 첫 3개월이 먼저 찾아온다.</p>
 <section id="ch015.xhtml_기능-14개를-냈지만-장애를-조사하지-못한-주니어"
 class="level2">
-<h2>기능 14개를 냈지만 장애를 조사하지 못한 주니어</h2>
+<h2>기능 14개를 냈지만 장애를 조사하지 못한 주니어<a class="anchor" href="#ch015.xhtml_기능-14개를-냈지만-장애를-조사하지-못한-주니어" aria-label="이 제목 주소">#</a></h2>
 <p>앞의 기고를 조금 더 따라가 보자. 필자가 장애 뒤에 돌아본 것은
 주니어의 지난 몇 달이었다. 주니어는 맡은 기능을 제때 냈고, 일의 속도로만
 보면 나무랄 데 없이 잘하고 있었다. 필자가 짚어 낸 문제는 일하는 방식에
@@ -4696,10 +4725,9 @@ decisions.” AI가 만든 결과에서 바뀐 부분만 확인하고 있었을 
 다룬다. HR이 직무 기술서에 표시를 남겨 두어도, 신입이 매일 실제로 하는
 일을 정하는 사람은 팀장이다.</p>
 </section>
-<section
-id="ch015.xhtml_신입-공고에서-빠지는-ai-노출-과업과-줄어든-직접-멘토링"
+<section id="ch015.xhtml_신입-공고에서-빠지는-ai-노출-과업과-줄어든-직접-멘토링"
 class="level2">
-<h2>신입 공고에서 빠지는 AI 노출 과업과 줄어든 직접 멘토링</h2>
+<h2>신입 공고에서 빠지는 AI 노출 과업과 줄어든 직접 멘토링<a class="anchor" href="#ch015.xhtml_신입-공고에서-빠지는-ai-노출-과업과-줄어든-직접-멘토링" aria-label="이 제목 주소">#</a></h2>
 <p>신입이 맡던 과업이 AI로 넘어가는 흔적은 노동시장 자료에서도 확인된다.
 Hosseini·Lichtinger의 작업논문(2026년 5월판)은 2015~2025년 28만여 기업의
 6,500만 명 이력서 자료를 분석했다. 생성형 AI를 도입한 기업의 주니어
@@ -4759,10 +4787,9 @@ AI 도구로 자기 일을 빨리 끝내게 되면, 신입에게 보여 주던 �
 신입의 첫 3개월에 무엇을 맡기고, 그 가운데 무엇을 연습으로
 남기느냐다.</p>
 </section>
-<section
-id="ch015.xhtml_금지령-관리자-허가제-감독이-부족한-자리의-소수-수련의"
+<section id="ch015.xhtml_금지령-관리자-허가제-감독이-부족한-자리의-소수-수련의"
 class="level2">
-<h2>금지령, 관리자 허가제, 감독이 부족한 자리의 소수 수련의</h2>
+<h2>금지령, 관리자 허가제, 감독이 부족한 자리의 소수 수련의<a class="anchor" href="#ch015.xhtml_금지령-관리자-허가제-감독이-부족한-자리의-소수-수련의" aria-label="이 제목 주소">#</a></h2>
 <p>신입과 AI 도구 사이에서 팀이 고를 수 있는 길은 여럿이다. 공개된
 장면에서는 크게 세 가지가 보인다.</p>
 <p>첫째는 금지다. 8장에서 본 국내 IT 회사 6개월 차 직원은 AI로 만든
@@ -4827,10 +4854,9 @@ HR」 8장은 이 연구를 공식 교육만으로 숙련이 생기지 않을 �
 정해 표로 남기고, AI 없이 먼저 해 본 뒤 차이를 적게 하고, 그 차이를
 선배가 주 1회 듣는다.</p>
 </section>
-<section
-id="ch015.xhtml_학습-과제와-산출-과제를-나누고-풀이를-말로-설명하게-한다"
+<section id="ch015.xhtml_학습-과제와-산출-과제를-나누고-풀이를-말로-설명하게-한다"
 class="level2">
-<h2>학습 과제와 산출 과제를 나누고 풀이를 말로 설명하게 한다</h2>
+<h2>학습 과제와 산출 과제를 나누고 풀이를 말로 설명하게 한다<a class="anchor" href="#ch015.xhtml_학습-과제와-산출-과제를-나누고-풀이를-말로-설명하게-한다" aria-label="이 제목 주소">#</a></h2>
 <p>이 절의 운영값은 한 팀의 기고 하나에서 왔다. 장 첫머리의 테크 리더가
 장애 뒤에 자기 팀의 신입 온보딩을 바꾼 내용이다. 필자는 방식을 바꾼
 이유를 이렇게 적었다. “The fix comes down to restructuring onboarding,
@@ -4881,7 +4907,7 @@ not restricting AI.” 해법은 AI를 막는 데 있지 않고 신입이 일을
 팀장이라는 점이다.</p>
 <figure>
 <img src="media/media/file17.svg"
-alt="그림 9-1. 신입 학습 과제 한 건의 흐름: AI 없이 먼저, AI로, 차이를 적고, 선배에게 설명한다" />
+alt="그림 9-1. 신입 학습 과제 한 건의 흐름: AI 없이 먼저, AI로, 차이를 적고, 선배에게 설명한다" loading="lazy" decoding="async" width="1000" height="400" />
 <figcaption aria-hidden="true"><b>그림 9-1.</b> 신입 학습 과제 한 건의 흐름: AI
 없이 먼저, AI로, 차이를 적고, 선배에게 설명한다</figcaption>
 </figure>
@@ -4954,10 +4980,9 @@ alt="그림 9-1. 신입 학습 과제 한 건의 흐름: AI 없이 먼저, AI로
 </table></div>
 <p>어느 방식이 더 나은지 비교한 연구는 아직 없다.</p>
 </section>
-<section
-id="ch015.xhtml_주니어가-선배에게-ai를-가르치게-할-때-생기는-일"
+<section id="ch015.xhtml_주니어가-선배에게-ai를-가르치게-할-때-생기는-일"
 class="level2">
-<h2>주니어가 선배에게 AI를 가르치게 할 때 생기는 일</h2>
+<h2>주니어가 선배에게 AI를 가르치게 할 때 생기는 일<a class="anchor" href="#ch015.xhtml_주니어가-선배에게-ai를-가르치게-할-때-생기는-일" aria-label="이 제목 주소">#</a></h2>
 <p>신입 육성 이야기에는 반대 방향의 제안도 자주 붙는다. 신입이 AI 도구를
 더 잘 다루니, 신입이 선배에게 AI를 가르치게 하자는 것이다. 국내 연재에는
 상품기획을 맡은 한 직장인이 후배에게서 “선배보다 AI에게 더 잘 배운다”는
@@ -5040,7 +5065,7 @@ AX 리더십 완성」 17장)</td>
 </section>
 <section id="ch015.xhtml_다음-주에-쓸-도구-신입-학습-과제-나눔표"
 class="level2">
-<h2>다음 주에 쓸 도구: 신입 학습 과제 나눔표</h2>
+<h2>다음 주에 쓸 도구: 신입 학습 과제 나눔표<a class="anchor" href="#ch015.xhtml_다음-주에-쓸-도구-신입-학습-과제-나눔표" aria-label="이 제목 주소">#</a></h2>
 <p>신입 학습 과제 나눔표는 신입이 입사할 때 팀장이 쓰고, 3개월 뒤 한 번
 고친다. 신입 한 명에 30분, 10행을 넘기지 않는다. 행마다 신입이 첫
 3개월에 맡을 과업 하나를 적는다. 표의 기본값인 주 1회 15분 설명과 첫
@@ -5140,11 +5165,10 @@ class="level2">
 </section>
 </section>
 <p><span id="ch016.xhtml"></span></p>
-<section
-id="ch016.xhtml_장.-교육-시간과-ai-리터러시-의무는-노무법무에-물을-질문으로-정리한다"
-class="level1">
+<section id="ch10"
+class="level1"><span id="ch016.xhtml_장.-교육-시간과-ai-리터러시-의무는-노무법무에-물을-질문으로-정리한다" class="alias"></span>
 <h1>10장. 교육 시간과 AI 리터러시 의무는 노무·법무에 물을 질문으로
-정리한다</h1>
+정리한다<a class="anchor" href="#ch10" aria-label="이 제목 주소">#</a></h1>
 <p>2026년 7월, EU AI Act 제4조의 문구가 바뀌었다(Regulation (EU)
 2026/1744). 2025년 2월부터 2026년 7월까지 적용된 원래 문구는 AI 시스템의
 제공자와 배포자에게 직원들이 “sufficient level of AI literacy”를
@@ -5170,7 +5194,7 @@ individual”이라고 풀어 적었다. 어느 개인에게도 특정 수준을
 맡을 사람을 주어로 둔다.</p>
 <section id="ch016.xhtml_eu-제4조가-보장에서-지원으로-바뀐-개정-문구"
 class="level2">
-<h2>EU 제4조가 ’보장’에서 ’지원’으로 바뀐 개정 문구</h2>
+<h2>EU 제4조가 ’보장’에서 ’지원’으로 바뀐 개정 문구<a class="anchor" href="#ch016.xhtml_eu-제4조가-보장에서-지원으로-바뀐-개정-문구" aria-label="이 제목 주소">#</a></h2>
 <p>공개된 문구부터 살펴보자. 집행위가 낸 「AI Literacy: Questions &amp;
 Answers」(최종 갱신 2026-11-26)는 개정 제4조의 첫 문장을 이렇게
 인용한다. 제공자와 배포자는 “take measures to support the development of
@@ -5221,7 +5245,7 @@ not automatically grant presumption of compliance with Article 4”).</p>
 </section>
 <section id="ch016.xhtml_국내-ai-기본법의-교육-조문은-정부-시책에-있다"
 class="level2">
-<h2>국내 AI 기본법의 교육 조문은 정부 시책에 있다</h2>
+<h2>국내 AI 기본법의 교육 조문은 정부 시책에 있다<a class="anchor" href="#ch016.xhtml_국내-ai-기본법의-교육-조문은-정부-시책에-있다" aria-label="이 제목 주소">#</a></h2>
 <p>국내 「인공지능 발전과 신뢰 기반 조성 등에 관한 기본법」(이하 AI
 기본법)은 2026년 1월 22일 시행됐다. 이 법의 교육 관련 조문은 대부분
 정부가 할 일을 적은 내용이다. 기본계획에 담을 사항으로 “인공지능기술의
@@ -5263,7 +5287,7 @@ class="level2">
 </section>
 <section id="ch016.xhtml_사업주훈련-지원과-국민-평생-직업능력-개발법"
 class="level2">
-<h2>사업주훈련 지원과 「국민 평생 직업능력 개발법」</h2>
+<h2>사업주훈련 지원과 「국민 평생 직업능력 개발법」<a class="anchor" href="#ch016.xhtml_사업주훈련-지원과-국민-평생-직업능력-개발법" aria-label="이 제목 주소">#</a></h2>
 <p>비용 쪽 제도도 살펴볼 필요가 있다. 회사가 직원에게 실시하는
 직업능력개발훈련, 줄여서 사업주훈련은 오래전부터 정부 지원을 받을 수
 있는 제도가 마련돼 있다. 근거 법은 「국민 평생 직업능력 개발법」이다.
@@ -5300,7 +5324,7 @@ class="level2">
 자료는 이 책이 찾은 범위에서 없었다(2026-11 기준).</p>
 </section>
 <section id="ch016.xhtml_교육-시간과-노사-협의" class="level2">
-<h2>교육 시간과 노사 협의</h2>
+<h2>교육 시간과 노사 협의<a class="anchor" href="#ch016.xhtml_교육-시간과-노사-협의" aria-label="이 제목 주소">#</a></h2>
 <p>교육 시간과 관련해 공개된 문구는 고용노동부 누리집에 올라와 있다.
 「근로시간 판단 기준」 페이지는 교육시간에 관해 “의무적으로 강제하거나,
 직무와 관련된 교육시간은 근로시간에 해당”한다고 적고, “근로자가 개인적
@@ -5329,7 +5353,7 @@ class="level2">
 부서는 그 답을 과정 안내문에 그대로 옮길 수 있다.</p>
 <figure>
 <img src="media/media/file18.jpg"
-alt="흐린 날 정오 무렵 작은 상담실, 창가의 좁은 탁자를 사이에 두고 두 사람이 마주 앉아 있다. 한 사람이 칸으로 나뉜 표 한 장을 상대 쪽으로 밀어 건네고, 상대는 안경을 쓴 채 옆모습으로 그 종이를 내려다본다." />
+alt="흐린 날 정오 무렵 작은 상담실, 창가의 좁은 탁자를 사이에 두고 두 사람이 마주 앉아 있다. 한 사람이 칸으로 나뉜 표 한 장을 상대 쪽으로 밀어 건네고, 상대는 안경을 쓴 채 옆모습으로 그 종이를 내려다본다." loading="lazy" decoding="async" width="1400" height="933" />
 <figcaption>삽화. 교육 부서가 과정의 활동마다 걸리는 시간과 필수 여부를
 한 표로 적어 노무 담당자에게 질문과 함께 건넨다. 상상으로 그린 장면으로,
 특정 인물이나 조직이 아니다.</figcaption>
@@ -5413,7 +5437,7 @@ AI 교육에 어떻게 걸리는지는 이 책이 확인하지 못했다. 도입
 </table></div>
 <figure>
 <img src="media/media/file19.svg"
-alt="그림 10-1. 교육 부서와 팀장이 질문을 넘기는 구조: 누가 누구에게 무엇을 묻는가" />
+alt="그림 10-1. 교육 부서와 팀장이 질문을 넘기는 구조: 누가 누구에게 무엇을 묻는가" loading="lazy" decoding="async" width="1000" height="720" />
 <figcaption aria-hidden="true"><b>그림 10-1.</b> 교육 부서와 팀장이 질문을
 넘기는 구조: 누가 누구에게 무엇을 묻는가</figcaption>
 </figure>
@@ -5456,10 +5480,9 @@ alt="그림 10-1. 교육 부서와 팀장이 질문을 넘기는 구조: 누가 
 </tbody>
 </table></div>
 </section>
-<section
-id="ch016.xhtml_다음-주에-쓸-도구-교육-과정-제도-확인-질문-다섯"
+<section id="ch016.xhtml_다음-주에-쓸-도구-교육-과정-제도-확인-질문-다섯"
 class="level2">
-<h2>다음 주에 쓸 도구: 교육 과정 제도 확인 질문 다섯</h2>
+<h2>다음 주에 쓸 도구: 교육 과정 제도 확인 질문 다섯<a class="anchor" href="#ch016.xhtml_다음-주에-쓸-도구-교육-과정-제도-확인-질문-다섯" aria-label="이 제목 주소">#</a></h2>
 <p>교육 과정 제도 확인 질문 다섯은 새 과정을 열 때마다 교육 부서가 쓴다.
 한 과정에 15분, 질문은 다섯 개를 넘기지 않는다(「이 책의 설정」). 이
 문서에 교육 부서가 스스로 내린 답은 적지 않는다. 질문마다 물을 사람과
@@ -5553,9 +5576,9 @@ class="level2">
 </section>
 </section>
 <p><span id="ch017.xhtml"></span></p>
-<section id="ch017.xhtml_맺음말.-교육-부서와-팀의-다음-기록"
-class="level1">
-<h1>맺음말. 교육 부서와 팀의 다음 기록</h1>
+<section id="epilogue"
+class="level1"><span id="ch017.xhtml_맺음말.-교육-부서와-팀의-다음-기록" class="alias"></span>
+<h1>맺음말. 교육 부서와 팀의 다음 기록<a class="anchor" href="#epilogue" aria-label="이 제목 주소">#</a></h1>
 <p>이 책은 교육 결과 보고서의 빈 줄 하나에서 시작했다. 교육받은 사람이
 AI 없이도 판단하는가. 열 장을 지나는 동안 그 줄을 채울 방법은 여럿
 제안했지만, 그 줄을 채운 공개 기록은 끝내 찾지 못했다. 맺음말에서는 이
@@ -5563,7 +5586,7 @@ AI 없이도 판단하는가. 열 장을 지나는 동안 그 줄을 채울 방�
 나와야 하는지를 정리한다.</p>
 <section id="ch017.xhtml_교육-담당자들이-조사에서-털어놓은-것"
 class="level2">
-<h2>교육 담당자들이 조사에서 털어놓은 것</h2>
+<h2>교육 담당자들이 조사에서 털어놓은 것<a class="anchor" href="#ch017.xhtml_교육-담당자들이-조사에서-털어놓은-것" aria-label="이 제목 주소">#</a></h2>
 <p>교육 담당자들은 자기 평가의 약한 자리를 이미 알고 있었다. 1장에서 본
 한국직업능력연구원의 166개 기업 조사에서 교육훈련 담당자들이 가장
 약하다고 답한 단계는 현업 전이 촉진이었고, 평가 단계의 문항 가운데서는
@@ -5586,7 +5609,7 @@ class="level2">
 </section>
 <section id="ch017.xhtml_신입을-맡은-팀장들이-기사와-기고에서-말한-것"
 class="level2">
-<h2>신입을 맡은 팀장들이 기사와 기고에서 말한 것</h2>
+<h2>신입을 맡은 팀장들이 기사와 기고에서 말한 것<a class="anchor" href="#ch017.xhtml_신입을-맡은-팀장들이-기사와-기고에서-말한-것" aria-label="이 제목 주소">#</a></h2>
 <p>팀장 쪽의 목소리는 조사보다 기사와 기고에서 더 자주 들렸다. 9장의
 백엔드 테크 리더는 기능 14개를 낸 주니어가 자기가 기능을 넣은 서비스의
 장애 원인을 조사하지 못한 장면을 적었다. 국내 연재에 실린 한 직장인은
@@ -5607,7 +5630,7 @@ class="level2">
 </section>
 <section id="ch017.xhtml_이-책이-측정-방법을-제안만-하고-멈춘-자리"
 class="level2">
-<h2>이 책이 측정 방법을 제안만 하고 멈춘 자리</h2>
+<h2>이 책이 측정 방법을 제안만 하고 멈춘 자리<a class="anchor" href="#ch017.xhtml_이-책이-측정-방법을-제안만-하고-멈춘-자리" aria-label="이 제목 주소">#</a></h2>
 <p>이 책이 찾은 것도 분명히 있다. 공개된 AI 교육 평가는 대개 이수 인원과
 사용률, 자기 보고에서 멈췄다(1장). 교육 평가 단계의 원문은 행동 평가에
 교육 전과의 비교, 3개월 이상의 간격, 하나 이상의 평가자(많을수록 좋다고
@@ -5634,7 +5657,7 @@ Act 제4조의 문구는 리터러시 수준을 보장하는 조치에서 그 �
 </section>
 <section id="ch017.xhtml_두-회차의-점수와-팀장의-세-줄이-쌓인-뒤"
 class="level2">
-<h2>두 회차의 점수와 팀장의 세 줄이 쌓인 뒤</h2>
+<h2>두 회차의 점수와 팀장의 세 줄이 쌓인 뒤<a class="anchor" href="#ch017.xhtml_두-회차의-점수와-팀장의-세-줄이-쌓인-뒤" aria-label="이 제목 주소">#</a></h2>
 <p>다음 근거는 연구실보다 이 도구들을 써 본 교육 부서와 팀에서 나올
 가능성이 크다(「이 책의 추론」). 한 과정의 요청서, 사례 카드, 수료
 직후판과 3개월판의 점수, 팀장의 세 줄과 교육 부서의 회신이 두세 분기
@@ -5662,17 +5685,17 @@ class="level2">
 </section>
 </section>
 <p><span id="ch018.xhtml"></span></p>
-<section id="ch018.xhtml_부록" class="level1">
-<h1>부록</h1>
-<section id="ch018.xhtml_부록-a.-도구-10개와-한-달-작성-시간"
-class="level2">
-<h2>부록 A. 도구 10개와 한 달 작성 시간</h2>
+<section id="appendix" class="level1"><span id="ch018.xhtml_부록" class="alias"></span>
+<h1>부록<a class="anchor" href="#appendix" aria-label="이 제목 주소">#</a></h1>
+<section id="appendix-a"
+class="level2"><span id="ch018.xhtml_부록-a.-도구-10개와-한-달-작성-시간" class="alias"></span>
+<h2>부록 A. 도구 10개와 한 달 작성 시간<a class="anchor" href="#appendix-a" aria-label="이 제목 주소">#</a></h2>
 <p>1장부터 10장까지 장 끝에 둔 도구를 한곳에 모았다. 먼저 도구 10개의
 쓰는 법과 시간을 한 표로 정리하고, 이어서 한 달 작성 시간 계산표를
 싣는다. 도구의 줄 수와 시간, 상한, 주기, 건수 가정은 모두 「이 책의
 제안」 또는 「이 책의 설정」이다.</p>
 <section id="ch018.xhtml_도구-10개-한눈에" class="level3">
-<h3>도구 10개 한눈에</h3>
+<h3>도구 10개 한눈에<a class="anchor" href="#ch018.xhtml_도구-10개-한눈에" aria-label="이 제목 주소">#</a></h3>
 <p class="tcap"><b>표 A-1.</b> 도구 10개의 쓰는 법과 시간</p>
 <div class="tbl"><table style="width:99%;">
 <colgroup>
@@ -5808,7 +5831,7 @@ class="level2">
 </table></div>
 </section>
 <section id="ch018.xhtml_한-달-작성-시간-계산표" class="level3">
-<h3>한 달 작성 시간 계산표</h3>
+<h3>한 달 작성 시간 계산표<a class="anchor" href="#ch018.xhtml_한-달-작성-시간-계산표" aria-label="이 제목 주소">#</a></h3>
 <p>이 계산에는 정해 둔 주기로 되풀이해 쓰는 작성 시간만 넣었다. 2장의
 평가 계획, 6장의 설계서, 10장의 질문은 과정마다 새로 만드는 문서지만
 분기마다 새 과정 하나를 연다고 가정해 되풀이 시간으로 넣었다. 과제를
@@ -5968,11 +5991,11 @@ IT·보안·법무·임원이 결정하는 시간, 10장 질문에 노무와 법
 </ul>
 </section>
 </section>
-<section id="ch018.xhtml_부록-b.-두-독자가-주고받는-기록과-결정-모음"
-class="level2">
-<h2>부록 B. 두 독자가 주고받는 기록과 결정 모음</h2>
+<section id="appendix-b"
+class="level2"><span id="ch018.xhtml_부록-b.-두-독자가-주고받는-기록과-결정-모음" class="alias"></span>
+<h2>부록 B. 두 독자가 주고받는 기록과 결정 모음<a class="anchor" href="#appendix-b" aria-label="이 제목 주소">#</a></h2>
 <section id="ch018.xhtml_b-1.-기록이-오가는-순서" class="level3">
-<h3>B-1. 기록이 오가는 순서</h3>
+<h3>B-1. 기록이 오가는 순서<a class="anchor" href="#ch018.xhtml_b-1.-기록이-오가는-순서" aria-label="이 제목 주소">#</a></h3>
 <p>도구 10개 가운데 넷은 교육 부서와 팀장 사이를 오가고, 그 결과는 7장의
 보고서로 모인다. 과정 하나를 기준으로, 누가 쓰고 누가 받는지를 시간
 순서대로 적었다.</p>
@@ -6056,7 +6079,7 @@ class="level2">
 답은 팀장에게 다시 간다.</p>
 </section>
 <section id="ch018.xhtml_b-2.-임원노무법무it가-정할-것" class="level3">
-<h3>B-2. 임원·노무·법무·IT가 정할 것</h3>
+<h3>B-2. 임원·노무·법무·IT가 정할 것<a class="anchor" href="#ch018.xhtml_b-2.-임원노무법무it가-정할-것" aria-label="이 제목 주소">#</a></h3>
 <p>장마다 도구 앞의 표에서 오른쪽 열, 곧 교육 부서도 팀장도 정할 수 없는
 것을 장 번호와 함께 모았다. 이 목록은 이 부록에만 둔다. 교육 부서와
 팀장은 결정을 대신하지 않고, 이 목록의 사안을 정할 사람에게
@@ -6220,7 +6243,7 @@ IT에게는 3·4·5·8·9장의 사안이 간다. 가장 자주 나온 것은 �
 볼지(2·6·10장)다.</p>
 </section>
 <section id="ch018.xhtml_b-3.-앞-책을-가리킨-자리" class="level3">
-<h3>B-3. 앞 책을 가리킨 자리</h3>
+<h3>B-3. 앞 책을 가리킨 자리<a class="anchor" href="#ch018.xhtml_b-3.-앞-책을-가리킨-자리" aria-label="이 제목 주소">#</a></h3>
 <p>이 책이 가리킨 앞 책은 공개된 세 권이다. 이 책만으로도 읽히게 썼고,
 가리킨 개념은 본문 안에서 짧게 다시 정의했다.</p>
 <p class="tcap"><b>표 B-3.</b> 앞 책을 가리킨 자리</p>
@@ -6333,8 +6356,8 @@ IT에게는 3·4·5·8·9장의 사안이 간다. 가장 자주 나온 것은 �
 </table></div>
 </section>
 </section>
-<section id="ch018.xhtml_부록-c.-참고문헌" class="level2">
-<h2>부록 C. 참고문헌</h2>
+<section id="appendix-c" class="level2"><span id="ch018.xhtml_부록-c.-참고문헌" class="alias"></span>
+<h2>부록 C. 참고문헌<a class="anchor" href="#appendix-c" aria-label="이 제목 주소">#</a></h2>
 <p>본문과 표에서 인용하거나 이름을 든 자료만 모았다. 같은 출처는 한 번만
 적었다. 갈래마다 처음 인용한 장의 순서로, 같은 장 안에서는 본문에 나온
 순서로 놓았고, 번호는 갈래를 넘어 이어진다. 출처 성격은 대괄호로 적었다.
@@ -6353,10 +6376,11 @@ IT에게는 3·4·5·8·9장의 사안이 간다. 가장 자주 나온 것은 �
 드러날 수 있는 주소와 제목은 싣지 않는다. 정부 부처·국책 연구기관의
 자료와 법령은 이름을 그대로 적었다. 저자의 앞선 책은 C-6에 따로
 모았다.</p>
+<p class="cite-how"><b>인용하는 법</b><br />김상기, 『AI를 빼고도 남는 것: 교육 부서와 팀장이 함께 설계하고 측정하는 사내 AI 교육』, v1.1.0, 2026-12-10.<br />장을 가리킬 때는 주소 끝에 <code>#ch03</code>처럼 장 번호를 붙이고, 참고문헌 항목은 <code>#ref-20</code>처럼 번호를 붙인다.</p>
 <section id="ch018.xhtml_c-1.-연구판본을-함께-적음" class="level3">
-<h3>C-1. 연구(판본을 함께 적음)</h3>
+<h3>C-1. 연구(판본을 함께 적음)<a class="anchor" href="#ch018.xhtml_c-1.-연구판본을-함께-적음" aria-label="이 제목 주소">#</a></h3>
 <ol type="1">
-<li>[논문] Kirkpatrick, D. L. Techniques for Evaluating Training
+<li id="ref-1">[논문] Kirkpatrick, D. L. Techniques for Evaluating Training
 Programs, Part 3 - Behavior. Journal of the American Society of Training
 Directors, 1960-01:13-18.
 <a href="https://assets.td.org/m/486fb05fce23e065/original/Techniques-For-Evaluating-Training-Programs-January-1960.pdf" rel="noopener noreferrer" target="_blank">https://assets.td.org/m/486fb05fce23e065/original/Techniques-For-Evaluating-Training-Programs-January-1960.pdf</a>
@@ -6366,39 +6390,39 @@ Training and Development Journal, 1979-06:78-92.
 . 이 책의 판본: 행동 평가 지침 다섯은 원본 1960-01호 14쪽에서, Step
 용어와 반응의 정의는 1979년 재수록본에서 인용했다. 연재 첫 편은 1959년
 11월에 실린 것으로 알려져 있다. (처음 인용: 2장)</li>
-<li>[논문] Holton, E. F. The flawed four-level evaluation model. Human
+<li id="ref-2">[논문] Holton, E. F. The flawed four-level evaluation model. Human
 Resource Development Quarterly 7(1):5-21, 1996-03. DOI
 10.1002/hrdq.3920070103. (처음 인용: 2장)</li>
-<li>[논문] Alliger, G. M. 외. A meta-analysis of the relations among
+<li id="ref-3">[논문] Alliger, G. M. 외. A meta-analysis of the relations among
 training criteria. Personnel Psychology 50(2):341-358, 1997. DOI
 10.1111/j.1744-6570.1997.tb00911.x. (처음 인용: 2장)</li>
-<li>[논문] Arthur, W., Bennett, W., Edens, P. S., &amp; Bell, S. T.
+<li id="ref-4">[논문] Arthur, W., Bennett, W., Edens, P. S., &amp; Bell, S. T.
 Effectiveness of training in organizations: A meta-analysis of design
 and evaluation features. Journal of Applied Psychology 88(2):234-245,
 2003. DOI 10.1037/0021-9010.88.2.234. (처음 인용: 2장)</li>
-<li>[논문] Blume, B. D., Ford, J. K., Baldwin, T. T., &amp; Huang, J. L.
+<li id="ref-5">[논문] Blume, B. D., Ford, J. K., Baldwin, T. T., &amp; Huang, J. L.
 Transfer of training: A meta-analytic review. Journal of Management
 36(4):1065-1105, 2010(온라인 2009-12-16). DOI 10.1177/0149206309352880.
 (처음 인용: 2장)</li>
-<li>[논문] Saks, A. M., &amp; Belcourt, M. An investigation of training
+<li id="ref-6">[논문] Saks, A. M., &amp; Belcourt, M. An investigation of training
 activities and transfer of training in organizations. Human Resource
 Management 45(4):629-648, 2006. DOI 10.1002/hrm.20135. (처음 인용:
 2장)</li>
-<li>[논문] Ford, J. K., Baldwin, T. T., &amp; Prasad, J. Transfer of
+<li id="ref-7">[논문] Ford, J. K., Baldwin, T. T., &amp; Prasad, J. Transfer of
 training: The known and the unknown. Annual Review of Organizational
 Psychology and Organizational Behavior 5:201-225, 2018. DOI
 10.1146/annurev-orgpsych-032117-104443. 이 책의 판본: 초록 기준. (처음
 인용: 2장)</li>
-<li>[논문] Budzyń, K. 외. Endoscopist deskilling risk after exposure to
+<li id="ref-8">[논문] Budzyń, K. 외. Endoscopist deskilling risk after exposure to
 artificial intelligence in colonoscopy. The Lancet Gastroenterology
 &amp; Hepatology 10(10):896-903, 2025-10(온라인 2025-08-12). DOI
 10.1016/S2468-1253(25)00133-5. 정정 공지 10(11):e12, 2025-11, DOI
 10.1016/S2468-1253(25)00294-8. (처음 인용: 3장)</li>
-<li>[논문] Pedersen 외. Learning and deskilling effects of AI in
+<li id="ref-9">[논문] Pedersen 외. Learning and deskilling effects of AI in
 colonoscopy among endoscopists with different levels of experience.
 Endoscopy 58(9):1003-1014, 2026-09(온라인 2026-06-03). DOI
 10.1055/a-2858-7084. (처음 인용: 3장)</li>
-<li>[논문] Wiles, E. 외. Generative AI and the Temporary Upskilling of
+<li id="ref-10">[논문] Wiles, E. 외. Generative AI and the Temporary Upskilling of
 Knowledge Workers. Nature Human Behaviour, 2026-10-26 온라인(권호
 미배정). DOI 10.1038/s41562-026-02566-6. 작업논문 2026-05판
 <a href="https://emmawiles.github.io/storage/reskill.pdf" rel="noopener noreferrer" target="_blank">https://emmawiles.github.io/storage/reskill.pdf</a> , 2024-09판 “GenAI as an
@@ -6408,7 +6432,7 @@ New Skills”(SSRN 4944588). 이 책의 판본: 서지와 결론(분석 487명, 
 다섯째 문항, 세 과제 49·20·17%포인트)는 2026-05 작업논문, 판본 비교에
 2024-09 작업논문을 썼다. 게재본 본문은 열람하지 못했다. (처음 인용:
 3장)</li>
-<li>[작업논문] Shen, J. H., &amp; Tamkin, A. How AI Impacts Skill
+<li id="ref-11">[작업논문] Shen, J. H., &amp; Tamkin, A. How AI Impacts Skill
 Formation. arXiv 2601.20245 v3, 2026-11-23(v1 2026-01-28).
 <a href="https://arxiv.org/abs/2601.20245v3" rel="noopener noreferrer" target="_blank">https://arxiv.org/abs/2601.20245v3</a> . ICLR 2026 워크숍 포스터. 연구진
 블로그 글: Anthropic, 2026-01-29.
@@ -6416,138 +6440,138 @@ Formation. arXiv 2601.20245 v3, 2026-11-23(v1 2026-01-28).
 판본: 수치(15.4%)는 arXiv 제3판 기준이며, 앞 판의 17%는 제3판에서
 고쳐졌다. 참가자 설명은 연구진 블로그 글을 함께 참고했다. (처음 인용:
 3장)</li>
-<li>[논문] Bastani, H. 외. Generative AI without guardrails can harm
+<li id="ref-12">[논문] Bastani, H. 외. Generative AI without guardrails can harm
 learning. PNAS 122(26):e2422633122, 2025-07(온라인 2025-06-25). DOI
 10.1073/pnas.2422633122. (처음 인용: 3장)</li>
-<li>[논문] Fan, Y. 외. Beware of metacognitive laziness. British Journal
+<li id="ref-13">[논문] Fan, Y. 외. Beware of metacognitive laziness. British Journal
 of Educational Technology 56(2):489-530, 2025(온라인 2024-12-10). DOI
 10.1111/bjet.13544. (처음 인용: 3장)</li>
-<li>[작업논문] Contractor, Z., &amp; Reyes, G. Experimental Evidence on
+<li id="ref-14">[작업논문] Contractor, Z., &amp; Reyes, G. Experimental Evidence on
 the Learning Impact of Generative AI. arXiv 2607.08849 v2, 2026-10-04(v1
 2026-07-09). <a href="https://arxiv.org/abs/2607.08849" rel="noopener noreferrer" target="_blank">https://arxiv.org/abs/2607.08849</a> . 이 책의 판본: arXiv
 제2판. (처음 인용: 3장)</li>
-<li>[작업논문] Cruces 외. Does generative AI narrow education-based
+<li id="ref-15">[작업논문] Cruces 외. Does generative AI narrow education-based
 productivity gaps? arXiv 2608.04198 v1, 2026-08-04. 이 책의 판본: arXiv
 제1판, 초록 수준. (처음 인용: 3장)</li>
-<li>[논문] Kestin 외. AI tutoring outperforms in-class active learning.
+<li id="ref-16">[논문] Kestin 외. AI tutoring outperforms in-class active learning.
 Scientific Reports 15:17458, 2025-06-03. DOI 10.1038/s41598-025-97652-6.
 (처음 인용: 3장)</li>
-<li>[작업논문] De Simone, M. E. 외. From Chalkboards to Chatbots:
+<li id="ref-17">[작업논문] De Simone, M. E. 외. From Chalkboards to Chatbots:
 Evaluating the Impact of Generative AI on Learning Outcomes in Nigeria.
 World Bank Policy Research Working Paper 11125, 2025-05.
 <a href="https://ideas.repec.org/p/wbk/wbrwps/11125.html" rel="noopener noreferrer" target="_blank">https://ideas.repec.org/p/wbk/wbrwps/11125.html</a> . 이 책의 판본: 초록
 수준. (처음 인용: 3장)</li>
-<li>[논문] Brynjolfsson, E., Li, D., &amp; Raymond, L. Generative AI at
+<li id="ref-18">[논문] Brynjolfsson, E., Li, D., &amp; Raymond, L. Generative AI at
 Work. Quarterly Journal of Economics 140(2):889-942, 2025(온라인
 2025-02-04). DOI 10.1093/qje/qjae044. 작업논문 NBER w31161(2023-04,
 2023-11 개정). 이 책의 판본: 3장 표의 AI 장애 시간대 분석은 NBER
 작업논문(2023) 기준이며 게재본에 남았는지는 확인하지 못했다. 5장의
 표본(5,172명)·평균 15%와 숙련별 방향은 게재본 초록 기준이다. (처음 인용:
 3장)</li>
-<li>[작업논문] Kosmyna, N. 외. Your Brain on ChatGPT. arXiv 2506.08872
+<li id="ref-19">[작업논문] Kosmyna, N. 외. Your Brain on ChatGPT. arXiv 2506.08872
 v2, 2025-12-31(v1 2025-06-10). 프리프린트, 학술지 게재 찾지 못함. (처음
 인용: 3장)</li>
-<li>[작업논문] Stankovic, Hirche, Kollatzsch, Doetsch. Comment on: Your
+<li id="ref-20">[작업논문] Stankovic, Hirche, Kollatzsch, Doetsch. Comment on: Your
 Brain on ChatGPT(Kosmyna 외에 대한 방법론 논평). arXiv 2601.00856 v1,
 2025-12-29 제출. 본문 미열람, 서지는 arXiv 기록 기준. (처음 인용:
 3장)</li>
-<li>[논문] Lee, H.-P. 외. The Impact of Generative AI on Critical
+<li id="ref-21">[논문] Lee, H.-P. 외. The Impact of Generative AI on Critical
 Thinking. CHI 2025 Proceedings:1-22, 2025-04-25. DOI
 10.1145/3706598.3713778. (처음 인용: 3장)</li>
-<li>[논문] Gerlich, M. AI Tools in Society. Societies 15(1):6,
+<li id="ref-22">[논문] Gerlich, M. AI Tools in Society. Societies 15(1):6,
 2025-01-03. DOI 10.3390/soc15010006. 정정 공지 Societies 15(9):252,
 2025-09-10, DOI 10.3390/soc15090252. (처음 인용: 3장)</li>
-<li>[논문] Humlum, A., &amp; Vestergaard, E. The unequal adoption of
+<li id="ref-23">[논문] Humlum, A., &amp; Vestergaard, E. The unequal adoption of
 ChatGPT exacerbates existing inequalities among workers. PNAS
 122(1):e2414972121, 2025-01. DOI 10.1073/pnas.2414972121. (처음 인용:
 4장)</li>
-<li>[작업논문] Chen &amp; Bao. Training for Technology: Adoption and
+<li id="ref-24">[작업논문] Chen &amp; Bao. Training for Technology: Adoption and
 Productive Use of Generative AI in Legal Analysis. arXiv 2603.04982 v3,
 2026-06-05 갱신(v1 2026-03-05). <a href="https://arxiv.org/abs/2603.04982" rel="noopener noreferrer" target="_blank">https://arxiv.org/abs/2603.04982</a> . 이
 책의 판본: 2026-06 갱신판. (처음 인용: 4장)</li>
-<li>[논문] Noy, S., &amp; Zhang, W. Experimental evidence on the
+<li id="ref-25">[논문] Noy, S., &amp; Zhang, W. Experimental evidence on the
 productivity effects of generative artificial intelligence. Science
 381(6654):187-192, 2023-07-14. DOI 10.1126/science.adh2586. (처음 인용:
 4장)</li>
-<li>[논문] Hughes, A. M., Zajac, S., Woods, A. L., &amp; Salas, E. The
+<li id="ref-26">[논문] Hughes, A. M., Zajac, S., Woods, A. L., &amp; Salas, E. The
 Role of Work Environment in Training Sustainment: A Meta-Analysis. Human
 Factors 62(1):166-183, 2020(온라인 2019-05-28). DOI
 10.1177/0018720819845988. 이 책의 판본: 초록 기준. (처음 인용: 4장)</li>
-<li>[논문] Dell’Acqua, F. 외. Navigating the Jagged Technological
+<li id="ref-27">[논문] Dell’Acqua, F. 외. Navigating the Jagged Technological
 Frontier. Organization Science 37(2):403-423, 2026-03. DOI
 10.1287/orsc.2025.21838. 조건별 정답률: 하버드경영대학원 AI 연구소,
 “Back to the Beginnings of AI at Work”, 2026-04-09.
 <a href="https://aiinstitute.hbs.edu/?p=29980" rel="noopener noreferrer" target="_blank">https://aiinstitute.hbs.edu/?p=29980</a> . 이 책의 판본: 서지는 게재본,
 조건별 정답률(84.5·70.6·60%)은 AI 연구소 요약 기준이다. 게재본 표는
 열람하지 못했다. (처음 인용: 5장)</li>
-<li>[작업논문] Farach, Cambon, Tankelevitch, Hsueh, Janssen. Scaffolding
+<li id="ref-28">[작업논문] Farach, Cambon, Tankelevitch, Hsueh, Janssen. Scaffolding
 Human-AI Collaboration: A Field Experiment on Behavioral Protocols and
 Cognitive Reframing. arXiv 2604.08678, v1 2026-04-09, v2 2026-04-19(표
 배치 수정만). 이 책의 판본: 초록 기준. (처음 인용: 5장)</li>
-<li>[작업논문] Idan &amp; Anand. Generative AI and the Productivity
+<li id="ref-29">[작업논문] Idan &amp; Anand. Generative AI and the Productivity
 Divide: Human-AI Complementarities in Education. arXiv 2605.18143 v1,
 2026-05-18. 이 책의 판본: 초록 기준. (처음 인용: 5장)</li>
-<li>[논문] Parasuraman, R., &amp; Manzey, D. H. Complacency and Bias in
+<li id="ref-30">[논문] Parasuraman, R., &amp; Manzey, D. H. Complacency and Bias in
 Human Use of Automation: An Attentional Integration. Human Factors
 52(3):381-410, 2010-06. DOI 10.1177/0018720810376055. (처음 인용:
 5장)</li>
-<li>[논문] Cui, Z. K., Demirer, M., Jaffe, S., Musolff, L., Peng, S.,
+<li id="ref-31">[논문] Cui, Z. K., Demirer, M., Jaffe, S., Musolff, L., Peng, S.,
 &amp; Salz, T. The Effects of Generative AI on High-Skilled Work.
 Management Science 72(11):9408-9420, 2026-11. DOI
 10.1287/mnsc.2025.00535. 이 책의 판본: 게재본 초록. (처음 인용:
 5장)</li>
-<li>[논문] Matook, Wang, Axelsen. Experiential Learning for Citizen
+<li id="ref-32">[논문] Matook, Wang, Axelsen. Experiential Learning for Citizen
 Developers. Business &amp; Information Systems Engineering 67(1):7-30,
 2025-02(온라인 2025-01-23). DOI 10.1007/s12599-024-00921-3. (처음 인용:
 5장)</li>
-<li>[논문] Binzer &amp; Winkler. Die vier Phasen von Citizen
+<li id="ref-33">[논문] Binzer &amp; Winkler. Die vier Phasen von Citizen
 Development-Initiativen. HMD Praxis der Wirtschaftsinformatik
 61(5):1136-1158, 2024-10(온라인 2024-06-07). DOI
 10.1365/s40702-024-01088-x. (처음 인용: 5장)</li>
-<li>[논문] Lintner, T. A systematic review of AI literacy scales. npj
+<li id="ref-34">[논문] Lintner, T. A systematic review of AI literacy scales. npj
 Science of Learning 9:50, 2024-08-06. DOI 10.1038/s41539-024-00264-4.
 (처음 인용: 6장)</li>
-<li>[논문] Prather 외. The Widening Gap: The Benefits and Harms of
+<li id="ref-35">[논문] Prather 외. The Widening Gap: The Benefits and Harms of
 Generative AI for Novice Programmers. ICER 2024 Proceedings
 Vol.1:469-486, 2024-08-12. DOI 10.1145/3632620.3671116. 이 책의 판본:
 초록 기준. (처음 인용: 6장)</li>
-<li>[논문] Roediger, H. L., &amp; Karpicke, J. D. Test-Enhanced
+<li id="ref-36">[논문] Roediger, H. L., &amp; Karpicke, J. D. Test-Enhanced
 Learning. Psychological Science 17(3):249-255, 2006-03. DOI
 10.1111/j.1467-9280.2006.01693.x. 이 책의 판본: 본문 실험 2. (처음 인용:
 6장)</li>
-<li>[작업논문] Hosseini Maasoum &amp; Lichtinger. Generative AI as
+<li id="ref-37">[작업논문] Hosseini Maasoum &amp; Lichtinger. Generative AI as
 Seniority-Biased Technological Change. SSRN 5425555, 2026-05-06판(첫 판
 2025-08-31). DOI 10.2139/ssrn.5425555. 이 책의 판본: 2026년 5월판. (처음
 인용: 9장)</li>
-<li>[작업논문] Brynjolfsson, E., Chandar, B., &amp; Chen, R. Canaries in
+<li id="ref-38">[작업논문] Brynjolfsson, E., Chandar, B., &amp; Chen, R. Canaries in
 the Coal Mine? Stanford Digital Economy Lab, 2026-08판(2026-06 자료),
 이전 판 2025-08-26.
 <a href="https://digitaleconomy.stanford.edu/wp-content/uploads/2025/08/Canaries_BrynjolfssonChandarChen.pdf" rel="noopener noreferrer" target="_blank">https://digitaleconomy.stanford.edu/wp-content/uploads/2025/08/Canaries_BrynjolfssonChandarChen.pdf</a>
 . 이 책의 판본: 19%(기술 통계)는 2026-08판, 13%(회귀 추정)는 이전
 판이다. (처음 인용: 9장)</li>
-<li>[논문] Beane, M. Shadow Learning. Administrative Science Quarterly
+<li id="ref-39">[논문] Beane, M. Shadow Learning. Administrative Science Quarterly
 64(1):87-123, 2019(온라인 2018-01-09). DOI 10.1177/0001839217751692.
 (처음 인용: 9장)</li>
-<li>[논문] Collins, A., Brown, J. S., &amp; Newman, S. E. Cognitive
+<li id="ref-40">[논문] Collins, A., Brown, J. S., &amp; Newman, S. E. Cognitive
 apprenticeship: Teaching the crafts of reading, writing, and
 mathematics. In L. B. Resnick (Ed.), Knowing, Learning, and
 Instruction:453-494. Erlbaum, 1989. 재간행본 Routledge 2018, DOI
 10.4324/9781315044408-14. 원문 미대조, 이름만 인용. (처음 인용:
 9장)</li>
-<li>[논문] Chi, M. T. H., Bassok, M., Lewis, M. W., Reimann, P., &amp;
+<li id="ref-41">[논문] Chi, M. T. H., Bassok, M., Lewis, M. W., Reimann, P., &amp;
 Glaser, R. Self-Explanations: How Students Study and Use Examples in
 Learning to Solve Problems. Cognitive Science 13(2):145-182, 1989. DOI
 10.1207/s15516709cog1302_1. 원문 미대조, 이름만 인용. (처음 인용:
 9장)</li>
-<li>[논문] Ericsson, K. A., Krampe, R. T., &amp; Tesch-Römer, C. The
+<li id="ref-42">[논문] Ericsson, K. A., Krampe, R. T., &amp; Tesch-Römer, C. The
 role of deliberate practice in the acquisition of expert performance.
 Psychological Review 100(3):363-406, 1993-07. DOI
 10.1037/0033-295X.100.3.363. (처음 인용: 9장)</li>
-<li>[논문] Macnamara, B. N., &amp; Maitra, M. The role of deliberate
+<li id="ref-43">[논문] Macnamara, B. N., &amp; Maitra, M. The role of deliberate
 practice in expert performance: revisiting Ericsson, Krampe &amp;
 Tesch-Römer (1993). Royal Society Open Science 6(8):190327, 2019. DOI
 10.1098/rsos.190327. (처음 인용: 9장)</li>
-<li>[작업논문] Kellogg, K. C. 외. Don’t Expect Juniors to Teach Senior
+<li id="ref-44">[작업논문] Kellogg, K. C. 외. Don’t Expect Juniors to Teach Senior
 Professionals to Use Generative AI. Harvard Business School Working
 Paper 24-074, 2024-06-03판. DOI 10.2139/ssrn.4857373.
 <a href="https://www.hbs.edu/ris/Publication%20Files/24-074_bee7fd2f-882e-4e8c-adfe-150f8439dff6.pdf" rel="noopener noreferrer" target="_blank">https://www.hbs.edu/ris/Publication%20Files/24-074_bee7fd2f-882e-4e8c-adfe-150f8439dff6.pdf</a>
@@ -6555,55 +6579,55 @@ Paper 24-074, 2024-06-03판. DOI 10.2139/ssrn.4857373.
 </ol>
 </section>
 <section id="ch018.xhtml_c-2.-법령정부국제기구" class="level3">
-<h3>C-2. 법령·정부·국제기구</h3>
+<h3>C-2. 법령·정부·국제기구<a class="anchor" href="#ch018.xhtml_c-2.-법령정부국제기구" aria-label="이 제목 주소">#</a></h3>
 <ol start="45" type="1">
-<li>[1차] 영국 사업통상부(Department for Business and Trade). Microsoft
+<li id="ref-45">[1차] 영국 사업통상부(Department for Business and Trade). Microsoft
 365 Copilot pilot: DBT evaluation report. GOV.UK, 2025-08-28.
 <a href="https://www.gov.uk/government/publications/microsoft-365-copilot-pilot-dbt-evaluation-report" rel="noopener noreferrer" target="_blank">https://www.gov.uk/government/publications/microsoft-365-copilot-pilot-dbt-evaluation-report</a>
 . (처음 인용: 1장)</li>
-<li>[1차] 영국 정부 디지털서비스(GDS). Microsoft 365 Copilot Experiment:
+<li id="ref-46">[1차] 영국 정부 디지털서비스(GDS). Microsoft 365 Copilot Experiment:
 Cross-Government Findings Report. GOV.UK, 2025-06-02.
 <a href="https://www.gov.uk/government/publications/microsoft-365-copilot-experiment-cross-government-findings-report" rel="noopener noreferrer" target="_blank">https://www.gov.uk/government/publications/microsoft-365-copilot-experiment-cross-government-findings-report</a>
 . (처음 인용: 1장)</li>
-<li>[1차] 영국 노동연금부(Department for Work and Pensions). An
+<li id="ref-47">[1차] 영국 노동연금부(Department for Work and Pensions). An
 Evaluation of DWP’s Microsoft 365 Copilot Trial. GOV.UK, 2026-01-29.
 <a href="https://www.gov.uk/government/publications/an-evaluation-of-dwps-microsoft-copilot-365-trial/an-evaluation-of-dwps-microsoft-365-copilot-trial" rel="noopener noreferrer" target="_blank">https://www.gov.uk/government/publications/an-evaluation-of-dwps-microsoft-copilot-365-trial/an-evaluation-of-dwps-microsoft-365-copilot-trial</a>
 . (처음 인용: 1장)</li>
-<li>[1차] 싱가포르 디지털개발정보부(MDDI). 공공 부문 AI 도구 도입 진행에
+<li id="ref-48">[1차] 싱가포르 디지털개발정보부(MDDI). 공공 부문 AI 도구 도입 진행에
 관한 의회 질의 답변. 2025-11-06.
 <a href="https://www.mddi.gov.sg/newsroom/mddi-s-response-to-pq-on-progress-of-adopting-ai-tools-within-public-service/" rel="noopener noreferrer" target="_blank">https://www.mddi.gov.sg/newsroom/mddi-s-response-to-pq-on-progress-of-adopting-ai-tools-within-public-service/</a>
 . (처음 인용: 1장)</li>
-<li>[1차] 호주 디지털전환청(DTA). 범정부 Microsoft 365 Copilot 시범
+<li id="ref-49">[1차] 호주 디지털전환청(DTA). 범정부 Microsoft 365 Copilot 시범
 평가와 평가 결과 요약. 2024-10.
 <a href="https://www.digital.gov.au/initiatives/copilot-trial" rel="noopener noreferrer" target="_blank">https://www.digital.gov.au/initiatives/copilot-trial</a> ,
 <a href="https://www.digital.gov.au/sites/default/files/documents/2024-10/Copilot%20Microsoft%20365%20summary%20of%20evaluation%20findings.pdf" rel="noopener noreferrer" target="_blank">https://www.digital.gov.au/sites/default/files/documents/2024-10/Copilot%20Microsoft%20365%20summary%20of%20evaluation%20findings.pdf</a>
 . (처음 인용: 1장)</li>
-<li>[1차] 영국 정부 Modern Civil Service 블로그. One Big Thing 2025: AI
+<li id="ref-50">[1차] 영국 정부 Modern Civil Service 블로그. One Big Thing 2025: AI
 for All. 2025-10-14.
 <a href="https://moderncivilservice.blog.gov.uk/2025/10/14/one-big-thing-ai-for-all-is-live" rel="noopener noreferrer" target="_blank">https://moderncivilservice.blog.gov.uk/2025/10/14/one-big-thing-ai-for-all-is-live</a>
 . (처음 인용: 1장)</li>
-<li>[1차] 영국 내각사무처(Cabinet Office). Evaluating One Big Thing
+<li id="ref-51">[1차] 영국 내각사무처(Cabinet Office). Evaluating One Big Thing
 2024. GOV.UK, 2025-10-10.
 <a href="https://www.gov.uk/government/publications/evaluating-one-big-thing-2024/evaluating-one-big-thing-2024-html" rel="noopener noreferrer" target="_blank">https://www.gov.uk/government/publications/evaluating-one-big-thing-2024/evaluating-one-big-thing-2024-html</a>
 . (처음 인용: 1장)</li>
-<li>[1차] 한국직업능력연구원. 「기업 성과 향상을 위한 교육훈련 유효성
+<li id="ref-52">[1차] 한국직업능력연구원. 「기업 성과 향상을 위한 교육훈련 유효성
 증진 전략」 보도자료. 2026-10-15 배포(조사 2025-08-25~11-27). 이 책의
 판본: 배포 보도자료 기준, 보고서 원문 표는 열람하지 못했다. (처음 인용:
 1장)</li>
-<li>[1차] 유럽연합. Regulation (EU) 2024/1689(AI Act). 관보 2024-07-12.
+<li id="ref-53">[1차] 유럽연합. Regulation (EU) 2024/1689(AI Act). 관보 2024-07-12.
 <a href="https://eur-lex.europa.eu/eli/reg/2024/1689/oj" rel="noopener noreferrer" target="_blank">https://eur-lex.europa.eu/eli/reg/2024/1689/oj</a> . 조문 대조:
 <a href="https://artificialintelligenceact.eu/article/4/" rel="noopener noreferrer" target="_blank">https://artificialintelligenceact.eu/article/4/</a> (공개 조문 정리 사이트).
 이 책의 판본: 제26조 제2항과 제4조 원 문구(2025-02-02부터 2026-07까지
 적용)는 공개 조문 정리 사이트로 대조했고 관보 원문은 열지 못했다. (처음
 인용: 5장)</li>
-<li>[1차] European Commission(AI Office). AI Literacy: Questions &amp;
+<li id="ref-54">[1차] European Commission(AI Office). AI Literacy: Questions &amp;
 Answers. 2026-11-26 최종 갱신.
 <a href="https://digital-strategy.ec.europa.eu/en/faqs/ai-literacy-questions-answers" rel="noopener noreferrer" target="_blank">https://digital-strategy.ec.europa.eu/en/faqs/ai-literacy-questions-answers</a>
 . 구속력 있는 해석이 아닌 집행위 안내. (처음 인용: 5장)</li>
-<li>[1차] World Economic Forum. Future of Jobs Report 2025. 2025-01.
+<li id="ref-55">[1차] World Economic Forum. Future of Jobs Report 2025. 2025-01.
 <a href="https://reports.weforum.org/docs/WEF_Future_of_Jobs_Report_2025.pdf" rel="noopener noreferrer" target="_blank">https://reports.weforum.org/docs/WEF_Future_of_Jobs_Report_2025.pdf</a> .
 (처음 인용: 7장)</li>
-<li>[1차] 유럽연합. Regulation (EU) 2026/1744(Digital Omnibus on AI).
+<li id="ref-56">[1차] 유럽연합. Regulation (EU) 2026/1744(Digital Omnibus on AI).
 <a href="http://data.europa.eu/eli/reg/2026/1744/oj" rel="noopener noreferrer" target="_blank">http://data.europa.eu/eli/reg/2026/1744/oj</a> . 이 책의 판본: 개정 제4조
 문구는 집행위 Q&amp;A(54번)가 인용한 문구 기준. 개정 시점은 Q&amp;A 기준
 2026년 7월(감독·집행 2026-08-02부터), 관보 게재 2026-07-24와 발효
@@ -6612,118 +6636,118 @@ Answers. 2026-11-26 최종 갱신.
 ,
 <a href="https://lawandtechnology.eu/en/ai-literacy-digital-omnibus-article-4-ai-act/" rel="noopener noreferrer" target="_blank">https://lawandtechnology.eu/en/ai-literacy-digital-omnibus-article-4-ai-act/</a>
 ). 관보 원문은 열지 못했다. (처음 인용: 10장)</li>
-<li>[1차] EU AI Office. Living repository of AI literacy practices.
+<li id="ref-57">[1차] EU AI Office. Living repository of AI literacy practices.
 2025-02-04 공개, 2026-08-10 갱신.
 <a href="https://digital-strategy.ec.europa.eu/en/library/living-repository-foster-learning-and-exchange-ai-literacy" rel="noopener noreferrer" target="_blank">https://digital-strategy.ec.europa.eu/en/library/living-repository-foster-learning-and-exchange-ai-literacy</a>
 . (처음 인용: 10장)</li>
-<li>[1차] 「인공지능 발전과 신뢰 기반 조성 등에 관한 기본법」. 법률
+<li id="ref-58">[1차] 「인공지능 발전과 신뢰 기반 조성 등에 관한 기본법」. 법률
 제20676호(2025-01-21 제정), 2026-01-22 시행, 2026-01-20 일부개정(법률
 제21311호) 반영본. 국가법령정보센터.
 <a href="https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=268543" rel="noopener noreferrer" target="_blank">https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=268543</a> . 이 책의 판본:
 2026년 11월 법률 본문 기준, 시행령은 확인하지 못했다. (처음 인용:
 10장)</li>
-<li>[1차] 고용노동부. 「사업주 직업능력개발훈련 지원규정」.
+<li id="ref-59">[1차] 고용노동부. 「사업주 직업능력개발훈련 지원규정」.
 고용노동부고시 제2026-69호, 2026-10-07 발령·시행.
 <a href="https://www.law.go.kr/LSW/flDownload.do?flSeq=170515273" rel="noopener noreferrer" target="_blank">https://www.law.go.kr/LSW/flDownload.do?flSeq=170515273</a> . 근거 법령(고시
 제1조): 「국민 평생 직업능력 개발법」 제20조·제24조·제53조·제54조,
 「고용보험법」 제27조·제28조. (처음 인용: 10장)</li>
-<li>[1차] 고용노동부·한국산업인력공단. 「중소기업 인재 키움 프리미엄
+<li id="ref-60">[1차] 고용노동부·한국산업인력공단. 「중소기업 인재 키움 프리미엄
 훈련」(AI 융합훈련) 신설 보도자료. 2026-01-26.
 <a href="https://www.moel.go.kr/news/enews/report/enewsView.do?news_seq=18889" rel="noopener noreferrer" target="_blank">https://www.moel.go.kr/news/enews/report/enewsView.do?news_seq=18889</a> .
 (처음 인용: 10장)</li>
-<li>[1차] 고용노동부. 「중소기업 AI훈련확산센터 및 AI 특화
+<li id="ref-61">[1차] 고용노동부. 「중소기업 AI훈련확산센터 및 AI 특화
 공동훈련센터」 선정 보도자료. 2026-03-30.
 <a href="https://www.moel.go.kr/news/enews/report/enewsView.do?news_seq=19141" rel="noopener noreferrer" target="_blank">https://www.moel.go.kr/news/enews/report/enewsView.do?news_seq=19141</a> .
 (처음 인용: 10장)</li>
-<li>[1차] 고용노동부 누리집. 「근로시간 판단 기준」 페이지(교육시간
+<li id="ref-62">[1차] 고용노동부 누리집. 「근로시간 판단 기준」 페이지(교육시간
 문구). 작성·갱신일 표시 없음.
 <a href="https://www.moel.go.kr/policy/policybbs/workinghour/detailList.do?tpi_seq=20" rel="noopener noreferrer" target="_blank">https://www.moel.go.kr/policy/policybbs/workinghour/detailList.do?tpi_seq=20</a>
 . 이 책의 판본: 누리집 문구 기준. 2018년 판단 기준으로 보도된 자료와
 같은 내용으로 보이나 원 자료와 현행 효력은 확인하지 못했다. (처음 인용:
 10장)</li>
-<li>[1차] 「근로자참여 및 협력증진에 관한 법률」(근로자참여법)
+<li id="ref-63">[1차] 「근로자참여 및 협력증진에 관한 법률」(근로자참여법)
 제20조(협의 사항) 제2호 “근로자의 채용·배치 및 교육훈련”. 이 책의 판본:
 「디지털 워커를 맞이하는 HR」 10장 기준으로 가리켰다. (처음 인용:
 10장)</li>
 </ol>
 </section>
 <section id="ch018.xhtml_c-3.-기업자문사벤더" class="level3">
-<h3>C-3. 기업·자문사·벤더</h3>
+<h3>C-3. 기업·자문사·벤더<a class="anchor" href="#ch018.xhtml_c-3.-기업자문사벤더" aria-label="이 제목 주소">#</a></h3>
 <ol start="64" type="1">
-<li>[1차] Accenture. Fourth-Quarter Fiscal 2025 Conference Call
+<li id="ref-64">[1차] Accenture. Fourth-Quarter Fiscal 2025 Conference Call
 Transcript. 2025-09-25.
 <a href="https://www.investor.accenture.com/~/media/Files/A/Accenture-IR-V3/quarterly-earnings/2025/q4-fy-25/accenture-fourth-quarter-fiscal-2025-conference-call-transcript.pdf" rel="noopener noreferrer" target="_blank">https://www.investor.accenture.com/~/media/Files/A/Accenture-IR-V3/quarterly-earnings/2025/q4-fy-25/accenture-fourth-quarter-fiscal-2025-conference-call-transcript.pdf</a>
 . (처음 인용: 1장)</li>
-<li>[2차] JPMorgan Chase의 자산관리 부문 신입 프롬프트 교육과 사내 AI
+<li id="ref-65">[2차] JPMorgan Chase의 자산관리 부문 신입 프롬프트 교육과 사내 AI
 교육 보도. Banking Dive 외, 2024~2025.
 <a href="https://www.bankingdive.com/news/jpmorgan-chase-ai-training-strategy-prompt-engineering-pinto-erdoes/717359/" rel="noopener noreferrer" target="_blank">https://www.bankingdive.com/news/jpmorgan-chase-ai-training-strategy-prompt-engineering-pinto-erdoes/717359/</a>
 ,
 <a href="https://www.americanbanker.com/news/how-jpmorganchase-democratized-employee-access-to-gen-ai" rel="noopener noreferrer" target="_blank">https://www.americanbanker.com/news/how-jpmorganchase-democratized-employee-access-to-gen-ai</a>
 . 본문은 “미국의 한 대형 은행”으로 적었다. (처음 인용: 1장)</li>
-<li>[2차] Walmart의 OpenAI 인증 과정 직원 제공. 최고인사책임자 사내
+<li id="ref-66">[2차] Walmart의 OpenAI 인증 과정 직원 제공. 최고인사책임자 사내
 메시지(회사 뉴스룸, 2025-09-04)와 출시 보도(2026-06).
 <a href="https://corporate.walmart.com/news/2025/09/04/donna-morris-to-associates-being-people-led-means-investing-in-you" rel="noopener noreferrer" target="_blank">https://corporate.walmart.com/news/2025/09/04/donna-morris-to-associates-being-people-led-means-investing-in-you</a>
 ,
 <a href="https://www.modernretail.co/technology/walmart-is-training-store-level-employees-to-use-ai/" rel="noopener noreferrer" target="_blank">https://www.modernretail.co/technology/walmart-is-training-store-level-employees-to-use-ai/</a>
 . 본문은 “미국의 한 대형 유통 기업”으로 적었다. (처음 인용: 1장)</li>
-<li>[벤더] OpenAI. Moderna 고객 사례 페이지. 2024.
+<li id="ref-67">[벤더] OpenAI. Moderna 고객 사례 페이지. 2024.
 <a href="https://openai.com/index/moderna/" rel="noopener noreferrer" target="_blank">https://openai.com/index/moderna/</a> . 본문은 “한 제약 회사”로 적었다.
 (처음 인용: 1장)</li>
-<li>[벤더] Phillips, J. J., &amp; Phillips, P. P. Introduction to the
+<li id="ref-68">[벤더] Phillips, J. J., &amp; Phillips, P. P. Introduction to the
 ROI Methodology. ROI Institute, 2021-07 게시(『Value for Money』, Wiley,
 2020 발췌).
 <a href="https://roiinstitute.net/wp-content/uploads/2021/07/Introduction-to-the-ROI-Methodology.pdf" rel="noopener noreferrer" target="_blank">https://roiinstitute.net/wp-content/uploads/2021/07/Introduction-to-the-ROI-Methodology.pdf</a>
 . (처음 인용: 2장)</li>
-<li>[벤더] Microsoft. Exam AB-620 학습 안내(AI Agent Builder Associate).
+<li id="ref-69">[벤더] Microsoft. Exam AB-620 학습 안내(AI Agent Builder Associate).
 Microsoft Learn, 2026-11-25 갱신, “Skills measured as of December 18,
 2026”.
 <a href="https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/ab-620" rel="noopener noreferrer" target="_blank">https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/ab-620</a>
 . (처음 인용: 5장)</li>
-<li>[벤더] Salesforce. Agentforce Specialist 인증. Trailhead, 2025~2026.
+<li id="ref-70">[벤더] Salesforce. Agentforce Specialist 인증. Trailhead, 2025~2026.
 <a href="https://trailhead.salesforce.com/credentials/agentforcespecialist" rel="noopener noreferrer" target="_blank">https://trailhead.salesforce.com/credentials/agentforcespecialist</a> . 이
 책의 판본: 공식 시험 안내를 열지 못해 2차 자료로만 확인했고, 영역 비중은
 판마다 다르게 전해져 옮기지 않았다. (처음 인용: 5장)</li>
-<li>[벤더] Gartner. 시민 개발 연구 초록. 2025-04-17,
+<li id="ref-71">[벤더] Gartner. 시민 개발 연구 초록. 2025-04-17,
 2026-09-02(“Successful AI Citizen Development Requires End-to-End Life
 Cycle Governance”). <a href="https://www.gartner.com/en/documents/8376849" rel="noopener noreferrer" target="_blank">https://www.gartner.com/en/documents/8376849</a> 등.
 유료 본문 미열람. (처음 인용: 5장)</li>
-<li>[2차] PwC US 「Critical Thinking and Judgment」 인증 과정 발표 보도.
+<li id="ref-72">[2차] PwC US 「Critical Thinking and Judgment」 인증 과정 발표 보도.
 Bloomberg Law, 2026-11-09.
 <a href="https://news.bloomberglaw.com/esg/pwc-us-to-roll-out-certification-on-critical-thinking-in-ai-era" rel="noopener noreferrer" target="_blank">https://news.bloomberglaw.com/esg/pwc-us-to-roll-out-certification-on-critical-thinking-in-ai-era</a>
 . 함께 참고: HR Dive, 2026-11-16.
 <a href="https://www.hrdive.com/news/pwc-critical-thinking-assessment/874778/" rel="noopener noreferrer" target="_blank">https://www.hrdive.com/news/pwc-critical-thinking-assessment/874778/</a> .
 본문은 “미국의 한 대형 회계법인”과 “법률 전문 매체 보도”로 적었다. (처음
 인용: 6장)</li>
-<li>[2차] Duolingo CEO의 평가 기준 철회 발언 보도(팟캐스트 발언을 전한
+<li id="ref-73">[2차] Duolingo CEO의 평가 기준 철회 발언 보도(팟캐스트 발언을 전한
 기사). Fortune, 2026-04-13.
 <a href="https://fortune.com/2026/04/13/duolingo-ceo-luis-von-ahn-ai-usage-requirement-employee-performance-evaluations/" rel="noopener noreferrer" target="_blank">https://fortune.com/2026/04/13/duolingo-ceo-luis-von-ahn-ai-usage-requirement-employee-performance-evaluations/</a>
 . 원 메모는 2025-04 전 직원 메일(원문 미열람). (처음 인용: 7장)</li>
-<li>[2차] Meta 성과 평가 기준 공지(2025-11, Business Insider 보도를 여러
+<li id="ref-74">[2차] Meta 성과 평가 기준 공지(2025-11, Business Insider 보도를 여러
 매체가 전함)와 개정(WIRED 보도 인용). Digital Trends, 2026-09-03.
 <a href="https://www.digitaltrends.com/cool-tech/meta-is-changing-how-it-judges-employees-after-an-unusual-ai-experiment/" rel="noopener noreferrer" target="_blank">https://www.digitaltrends.com/cool-tech/meta-is-changing-how-it-judges-employees-after-an-unusual-ai-experiment/</a>
 . 2025-11 공지 경유 보도:
 <a href="https://www.hrgrapevine.com/us/content/article/2025-11-17-meta-to-formally-review-employees-ai-performance-from-2026" rel="noopener noreferrer" target="_blank">https://www.hrgrapevine.com/us/content/article/2025-11-17-meta-to-formally-review-employees-ai-performance-from-2026</a>
 . (처음 인용: 7장)</li>
-<li>[2차] Shopify CEO 사내 메모 보도(2025-04 공개). Digital Commerce
+<li id="ref-75">[2차] Shopify CEO 사내 메모 보도(2025-04 공개). Digital Commerce
 360, 2025-04-08.
 <a href="https://www.digitalcommerce360.com/2025/04/08/internal-memo-shopify-ceo-declares-ai-non-optional/" rel="noopener noreferrer" target="_blank">https://www.digitalcommerce360.com/2025/04/08/internal-memo-shopify-ceo-declares-ai-non-optional/</a>
 . 회사 채용 안내:
 <a href="https://www.shopify.com/careers/candidate-guide/ai-usage" rel="noopener noreferrer" target="_blank">https://www.shopify.com/careers/candidate-guide/ai-usage</a> . (처음 인용:
 7장)</li>
-<li>[2차] Microsoft 개발자 사업부 사내 메일 보도(Business Insider 보도
+<li id="ref-76">[2차] Microsoft 개발자 사업부 사내 메일 보도(Business Insider 보도
 경유). Business Today, 2025-06-30.
 <a href="https://www.businesstoday.in/technology/news/story/ai-is-no-longer-optional-microsoft-makes-ai-usage-mandatory-ties-it-to-performance-reviews-482461-2025-06-30" rel="noopener noreferrer" target="_blank">https://www.businesstoday.in/technology/news/story/ai-is-no-longer-optional-microsoft-makes-ai-usage-mandatory-ties-it-to-performance-reviews-482461-2025-06-30</a>
 . (처음 인용: 7장)</li>
-<li>[2차] Valon 신입 AI 사용 허가 정책 보도(Business Insider 인터뷰
+<li id="ref-77">[2차] Valon 신입 AI 사용 허가 정책 보도(Business Insider 인터뷰
 경유). Tekedia, 2026-08-29.
 <a href="https://www.tekedia.com/ai-startup-valon-tells-new-hires-to-learn-without-ai-before-using-it/" rel="noopener noreferrer" target="_blank">https://www.tekedia.com/ai-startup-valon-tells-new-hires-to-learn-without-ai-before-using-it/</a>
 . 원 인터뷰 미열람. (처음 인용: 9장)</li>
-<li>[1차] Microsoft·AFL-CIO. 기술-노동 파트너십 발표문. 2023-12-11.
+<li id="ref-78">[1차] Microsoft·AFL-CIO. 기술-노동 파트너십 발표문. 2023-12-11.
 <a href="https://news.microsoft.com/2023/12/11/afl-cio-and-microsoft-announce-new-tech-labor-partnership-on-ai-and-the-future-of-the-workforce/" rel="noopener noreferrer" target="_blank">https://news.microsoft.com/2023/12/11/afl-cio-and-microsoft-announce-new-tech-labor-partnership-on-ai-and-the-future-of-the-workforce/</a>
 ,
 <a href="https://aflcio.org/press/releases/afl-cio-and-microsoft-announce-new-tech-labor-partnership-ai-and-future-workforce" rel="noopener noreferrer" target="_blank">https://aflcio.org/press/releases/afl-cio-and-microsoft-announce-new-tech-labor-partnership-ai-and-future-workforce</a>
 . (처음 인용: 10장)</li>
-<li>[2차] CMS(독일 로펌). AI 도입과 사업장조직법(BetrVG)
+<li id="ref-79">[2차] CMS(독일 로펌). AI 도입과 사업장조직법(BetrVG)
 제87조제1항제6호 공동결정권 해설. 2026-07-21.
 <a href="https://cms.law/de/deu/legal-updates/ki-transformation-und-betriebsrat-mitbestimmung-richtig-gestalten" rel="noopener noreferrer" target="_blank">https://cms.law/de/deu/legal-updates/ki-transformation-und-betriebsrat-mitbestimmung-richtig-gestalten</a>
 . (처음 인용: 10장)</li>
@@ -6731,79 +6755,78 @@ Bloomberg Law, 2026-11-09.
 </section>
 <section id="ch018.xhtml_c-4.-해외-협회매체-조사와-현장-증언"
 class="level3">
-<h3>C-4. 해외 협회·매체 조사와 현장 증언</h3>
+<h3>C-4. 해외 협회·매체 조사와 현장 증언<a class="anchor" href="#ch018.xhtml_c-4.-해외-협회매체-조사와-현장-증언" aria-label="이 제목 주소">#</a></h3>
 <ol start="80" type="1">
-<li>[벤더] Taylor, D. H. L&amp;D Global Sentiment Survey 2026. 2026-02.
+<li id="ref-80">[벤더] Taylor, D. H. L&amp;D Global Sentiment Survey 2026. 2026-02.
 <a href="https://donaldhtaylor.co.uk/research_base/global-sentiment-survey-2026/" rel="noopener noreferrer" target="_blank">https://donaldhtaylor.co.uk/research_base/global-sentiment-survey-2026/</a>
 . 협력 기관 23곳을 거친 자기 선택 표본, 후원사는 학습 콘텐츠·플랫폼
 기업. (처음 인용: 1장)</li>
-<li>[2차] Learning News. L&amp;D Global Sentiment Survey 2026 보도 기사.
+<li id="ref-81">[2차] Learning News. L&amp;D Global Sentiment Survey 2026 보도 기사.
 2026-02-17.
 <a href="https://learningnews.com/news/donald-h-taylor/2026/ai-heat-in-ld-levels-off" rel="noopener noreferrer" target="_blank">https://learningnews.com/news/donald-h-taylor/2026/ai-heat-in-ld-levels-off</a>
 . (처음 인용: 1장)</li>
-<li>[벤더] Taylor, D. H., &amp; Vinauskaitė, E. AI in L&amp;D: The Race
+<li id="ref-82">[벤더] Taylor, D. H., &amp; Vinauskaitė, E. AI in L&amp;D: The Race
 for Impact. 2025-09.
 <a href="https://donaldhtaylor.co.uk/research_base/focus04-race-for-impact/" rel="noopener noreferrer" target="_blank">https://donaldhtaylor.co.uk/research_base/focus04-race-for-impact/</a> .
 L&amp;D 벤더 세 곳 후원. (처음 인용: 1장)</li>
-<li>[벤더] Brandon Hall Group(임원 글). AI Skills Training Is
+<li id="ref-83">[벤더] Brandon Hall Group(임원 글). AI Skills Training Is
 Everywhere, But Is Anyone Measuring What Matters? 2026-04-23.
 <a href="https://brandonhall.com/ai-skills-training-is-everywhere-but-is-anyone-measuring-what-matters/" rel="noopener noreferrer" target="_blank">https://brandonhall.com/ai-skills-training-is-everywhere-but-is-anyone-measuring-what-matters/</a>
 . 측정 도구 벤더 홍보 성격, 조사 수치 없음. (처음 인용: 1장)</li>
-<li>[2차] SHRM. ‘Tokenmaxxing’ Offers HR a Valuable Lesson About
+<li id="ref-84">[2차] SHRM. ‘Tokenmaxxing’ Offers HR a Valuable Lesson About
 Metrics. 2026-06-09.
 <a href="https://www.shrm.org/topics-tools/news/technology/tokenmaxxing-hr-performance-metrics" rel="noopener noreferrer" target="_blank">https://www.shrm.org/topics-tools/news/technology/tokenmaxxing-hr-performance-metrics</a>
 . Amazon 사내 사용량 순위표 폐쇄 보도(원보도 미열람)와 자문가 발언을
 실었다. (처음 인용: 7장)</li>
-<li>[커뮤니티] 백엔드 테크 리더(금융·핀테크 등에서 10년 넘게 일한
+<li id="ref-85">[커뮤니티] 백엔드 테크 리더(금융·핀테크 등에서 10년 넘게 일한
 실무자)의 기고. Your junior engineers are getting faster, but are they
 getting better? LeadDev, 2026-10-08.
 <a href="https://leaddev.com/leadership/your-junior-engineers-are-getting-faster-but-are-they-getting-better" rel="noopener noreferrer" target="_blank">https://leaddev.com/leadership/your-junior-engineers-are-getting-faster-but-are-they-getting-better</a>
 . 한 팀의 자기 보고. (처음 인용: 9장)</li>
-<li>[벤더] LeadDev. The LeadDev AI Impact Report 2025. 2025-08(조사
+<li id="ref-86">[벤더] LeadDev. The LeadDev AI Impact Report 2025. 2025-08(조사
 2025-05-30~06-21, 883명). <a href="https://leaddev.com/the-ai-impact-report-2025" rel="noopener noreferrer" target="_blank">https://leaddev.com/the-ai-impact-report-2025</a>
 . 매체 자체 조사, 인식 응답. (처음 인용: 9장)</li>
 </ol>
 </section>
-<section
-id="ch018.xhtml_c-5.-국내-보도와-현장-증언-출처-표기-생략-실명-일반화-원칙"
+<section id="ch018.xhtml_c-5.-국내-보도와-현장-증언-출처-표기-생략-실명-일반화-원칙"
 class="level3">
-<h3>C-5. 국내 보도와 현장 증언 (출처 표기 생략: 실명 일반화 원칙)</h3>
+<h3>C-5. 국내 보도와 현장 증언 (출처 표기 생략: 실명 일반화 원칙)<a class="anchor" href="#ch018.xhtml_c-5.-국내-보도와-현장-증언-출처-표기-생략-실명-일반화-원칙" aria-label="이 제목 주소">#</a></h3>
 <ol start="87" type="1">
-<li>[벤더] 국내 교육 기관 자체 조사 보고서(교육 담당자 564명 포함, 조사
+<li id="ref-87">[벤더] 국내 교육 기관 자체 조사 보고서(교육 담당자 564명 포함, 조사
 2025-08). 조사 주체가 교육 공급 기관이다. (처음 인용: 1장)</li>
-<li>[2차] 국내 통신사 보도(2026-09-11). 국내 조선·중공업 그룹의 2026년
+<li id="ref-88">[2차] 국내 통신사 보도(2026-09-11). 국내 조선·중공업 그룹의 2026년
 하반기 신입 공채 AI 활용 역량검사. (처음 인용: 6장)</li>
-<li>[2차] 국내 뉴스통신사 보도(2026-02-25). 국내 소프트웨어 기업의 전
+<li id="ref-89">[2차] 국내 뉴스통신사 보도(2026-02-25). 국내 소프트웨어 기업의 전
 직원 KPI 배정과 업계 관계자 발언. (처음 인용: 7장)</li>
-<li>[2차] 국내 통신사 보도(2026-06-09). 국내 전자 대기업 그룹의 관계사
+<li id="ref-90">[2차] 국내 통신사 보도(2026-06-09). 국내 전자 대기업 그룹의 관계사
 임원 AI 집중교육 발표(회사 발표). (처음 인용: 7장)</li>
-<li>[2차] 국내 일간지 보도(2025-04-23). IT 회사 입사 6개월 차 직원의
+<li id="ref-91">[2차] 국내 일간지 보도(2025-04-23). IT 회사 입사 6개월 차 직원의
 사용 금지령 사례와 콘텐츠 제작사 직원의 당부. (처음 인용: 8장)</li>
-<li>[커뮤니티] 국내 기술 교육 필자의 칼럼(2026-06-27). 필자 관찰. (처음
+<li id="ref-92">[커뮤니티] 국내 기술 교육 필자의 칼럼(2026-06-27). 필자 관찰. (처음
 인용: 8장)</li>
-<li>[2차] 국내 경제지·직장인 커뮤니티 연재(2026-10-30). 직장인 익명
+<li id="ref-93">[2차] 국내 경제지·직장인 커뮤니티 연재(2026-10-30). 직장인 익명
 증언. (처음 인용: 9장)</li>
-<li>[2차] 국내 뉴스통신사 보도(2026-04-16). 고용노동부 「AI 워커」
+<li id="ref-94">[2차] 국내 뉴스통신사 보도(2026-04-16). 고용노동부 「AI 워커」
 직업훈련 시범사업. 정의 문장은 기사의 설명 문장이다. (처음 인용:
 10장)</li>
 </ol>
 </section>
 <section id="ch018.xhtml_c-6.-저자의-앞선-책" class="level3">
-<h3>C-6. 저자의 앞선 책</h3>
+<h3>C-6. 저자의 앞선 책<a class="anchor" href="#ch018.xhtml_c-6.-저자의-앞선-책" aria-label="이 제목 주소">#</a></h3>
 <ol start="95" type="1">
-<li>김상기. 「디지털 워커를 맞이하는 HR」. 가리킨 장: 7장(9장에서),
+<li id="ref-95">김상기. 「디지털 워커를 맞이하는 HR」. 가리킨 장: 7장(9장에서),
 8장(2·3·5·6·8·9장에서), 10장(10장에서), 11장(4장에서). (처음 인용:
 서문)</li>
-<li>김상기. 「코드 너머 AX 리더십 완성」. 가리킨 장: 3장·5장(5장에서),
+<li id="ref-96">김상기. 「코드 너머 AX 리더십 완성」. 가리킨 장: 3장·5장(5장에서),
 9장·11장(9장에서), 16장(7장에서), 17장(7·9장에서), 22장(9장에서). (처음
 인용: 5장)</li>
-<li>김상기. 「디지털 워커의 시대」. 가리킨 장: 5장·7장(5장에서), 용어
+<li id="ref-97">김상기. 「디지털 워커의 시대」. 가리킨 장: 5장·7장(5장에서), 용어
 “디지털 워커”의 정의(5장에서). (처음 인용: 서문)</li>
 </ol>
 </section>
 </section>
-<section id="ch018.xhtml_저자-소개" class="level2">
-<h2>저자 소개</h2>
+<section id="author" class="level2"><span id="ch018.xhtml_저자-소개" class="alias"></span>
+<h2>저자 소개<a class="anchor" href="#author" aria-label="이 제목 주소">#</a></h2>
 <p><strong>김상기.</strong> DevRel을 했고 지금은 AX를 한다. 데브챗
 커뮤니티 출신 일곱 명이 함께 쓴 『코드 너머, 회사보다 오래 남을
 개발자』(한빛미디어, 2025)의 공저자 가운데 한 사람이다. 2026년 4월
@@ -6822,8 +6845,8 @@ class="level3">
 href="https://ksangki.vercel.app" rel="noopener noreferrer" target="_blank">ksangki.vercel.app</a></li>
 </ul>
 </section>
-<section id="ch018.xhtml_판권" class="level2">
-<h2>판권</h2>
+<section id="colophon" class="level2"><span id="ch018.xhtml_판권" class="alias"></span>
+<h2>판권<a class="anchor" href="#colophon" aria-label="이 제목 주소">#</a></h2>
 <p><strong>AI를 빼고도 남는 것: 교육 부서와 팀장이 함께 설계하고
 측정하는 사내 AI 교육</strong></p>
 <p><strong>판본:</strong> v1.1.0 <strong>발행일:</strong> 2026-12-10
@@ -6833,7 +6856,7 @@ urn:uuid:a70653b9-8884-42d3-ad85-909778fdc962</p>
 1~10장, 맺음말, 부록 A·B, 저자 소개의 문장 호흡을 다듬었다. 내용과
 수치는 바꾸지 않았다. v1.0.0(2026-11-28) 초판.</p>
 <section id="ch018.xhtml_제작-고지" class="level3">
-<h3>제작 고지</h3>
+<h3>제작 고지<a class="anchor" href="#ch018.xhtml_제작-고지" aria-label="이 제목 주소">#</a></h3>
 <p>저자는 이 책의 주제(사내 AI 교육의 설계와 측정)와 두 독자(교육 부서와
 현업 팀장), 제목을 정했고, 저술 계획을 에이전트들과 함께 검토해
 확정했다. 리서치와 계획 작성, 저술, 검수는 자율 모드로 book-writer
@@ -6848,7 +6871,7 @@ urn:uuid:a70653b9-8884-42d3-ad85-909778fdc962</p>
 10점은 OpenAI 이미지 모델(Codex CLI)로 생성한 상상 장면이다.</p>
 </section>
 <section id="ch018.xhtml_라이선스" class="level3">
-<h3>라이선스</h3>
+<h3>라이선스<a class="anchor" href="#ch018.xhtml_라이선스" aria-label="이 제목 주소">#</a></h3>
 <p>이 책은 <strong>CC BY-NC-SA 4.0</strong> 라이선스로 배포된다(<a
 href="https://creativecommons.org/licenses/by-nc-sa/4.0/" rel="noopener noreferrer" target="_blank">Creative
 Commons 저작자표시-비영리-동일조건변경허락 4.0 국제</a>).</p>
@@ -6861,12 +6884,54 @@ Commons 저작자표시-비영리-동일조건변경허락 4.0 국제</a>).</p>
 </ul>
 </section>
 <section id="ch018.xhtml_출처" class="level3">
-<h3>출처</h3>
+<h3>출처<a class="anchor" href="#ch018.xhtml_출처" aria-label="이 제목 주소">#</a></h3>
 <p>이 책은 <a
 href="https://github.com/tobyilee/book-writer" rel="noopener noreferrer" target="_blank">book-writer</a> 하네스
 v2.4.0으로 만들었다.</p>
 </section>
 </section>
 </section>
+<script>
+(function(){
+var d=document,root=d.documentElement,bar=d.getElementById('read-progress');
+var toc=d.getElementById('reader-toc'),shade=d.getElementById('reader-shade'),bToc=d.getElementById('btn-toc');
+var sp=d.getElementById('reader-search'),bS=d.getElementById('btn-search'),inp=d.getElementById('reader-q'),res=d.getElementById('reader-res'),cnt=d.getElementById('reader-count');
+var bT=d.getElementById('btn-theme'),mq=window.matchMedia?matchMedia('(prefers-color-scheme: dark)'):null;
+function dark(){var t=root.getAttribute('data-theme');return t?t==='dark':!!(mq&&mq.matches)}
+function label(){bT.textContent=dark()?'밝게':'어둡게';bT.setAttribute('aria-label',dark()?'밝은 화면으로 바꾸기':'어두운 화면으로 바꾸기')}
+bT.onclick=function(){var t=dark()?'light':'dark';root.setAttribute('data-theme',t);try{localStorage.setItem('book-theme',t)}catch(e){}label()};
+if(mq&&mq.addEventListener)mq.addEventListener('change',label);label();
+function setToc(o){toc.classList.toggle('open',o);shade.classList.toggle('open',o);bToc.setAttribute('aria-expanded',o?'true':'false')}
+bToc.onclick=function(){setToc(!toc.classList.contains('open'))};shade.onclick=function(){setToc(false)};
+toc.addEventListener('click',function(e){if(e.target.closest('a'))setToc(false)});
+var links=[].slice.call(toc.querySelectorAll('a[href^="#"]')),targets=links.map(function(a){return d.getElementById(a.getAttribute('href').slice(1))});
+var tick=false,last=-1;function onScroll(){if(tick)return;tick=true;requestAnimationFrame(function(){tick=false;
+ var h=root.scrollHeight-innerHeight;bar.style.width=(h>0?Math.min(100,scrollY/h*100):0)+'%';
+ var cur=-1;for(var i=0;i<targets.length;i++){if(targets[i]&&targets[i].getBoundingClientRect().top<120)cur=i}
+ for(var j=0;j<links.length;j++)links[j].classList.toggle('on',j===cur);
+ if(cur!==last&&cur>=0){last=cur;var a=links[cur],top=a.offsetTop,nb=toc.clientHeight;if(top<toc.scrollTop+40||top>toc.scrollTop+nb-60)toc.scrollTop=Math.max(0,top-nb/3)}})}
+addEventListener('scroll',onScroll,{passive:true});addEventListener('resize',onScroll);onScroll();
+var idx=null;function build(){idx=[];[].forEach.call(d.querySelectorAll('section[id]'),function(s){
+ var hd=null,txt='';[].forEach.call(s.children,function(c){if(c.tagName==='SECTION'||c.classList.contains('alias'))return;
+  if(!hd&&/^H[1-6]$/.test(c.tagName)){hd=c;return}txt+=' '+c.textContent});
+ if(!hd)return;var ht='';[].forEach.call(hd.childNodes,function(n){if(!(n.classList&&n.classList.contains('anchor')))ht+=n.textContent});
+ idx.push({id:s.id,h:ht.trim(),t:txt.replace(/\s+/g,' ').trim()})})}
+function esc(s){return s.replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
+function run(){var q=inp.value.trim();res.innerHTML='';if(q.length<2){cnt.textContent='두 글자 이상 입력하면 소절 목록이 나옵니다.';return}
+ if(!idx)build();var ql=q.toLowerCase(),out=[],n=0;
+ for(var i=0;i<idx.length;i++){var e=idx[i],tl=e.t.toLowerCase(),p=tl.indexOf(ql),hh=e.h.toLowerCase().indexOf(ql)>=0;if(p<0&&!hh)continue;n++;
+  if(out.length>=60)continue;var sn='';if(p>=0){var a=Math.max(0,p-40);sn=(a>0?'…':'')+esc(e.t.slice(a,p))+'<mark>'+esc(e.t.substr(p,q.length))+'</mark>'+esc(e.t.slice(p+q.length,p+q.length+60))+'…'}
+  out.push('<li><a href="#'+encodeURIComponent(e.id)+'"><b>'+esc(e.h)+'</b>'+sn+'</a></li>')}
+ cnt.textContent=n?('일치하는 소절 '+n+'곳'+(n>60?' (앞 60곳만 보입니다)':'')):'일치하는 소절이 없습니다.';res.innerHTML=out.join('')}
+var tm;inp.addEventListener('input',function(){clearTimeout(tm);tm=setTimeout(run,150)});
+function setS(o){sp.classList.toggle('open',o);bS.setAttribute('aria-expanded',o?'true':'false');if(o){inp.focus();inp.select()}}
+bS.onclick=function(){setS(!sp.classList.contains('open'))};
+res.addEventListener('click',function(e){if(e.target.closest('a'))setS(false)});
+var shut=[];addEventListener('beforeprint',function(){shut=[].filter.call(d.querySelectorAll('details.toc-part:not([open])'),function(x){x.open=true;return true})});
+addEventListener('afterprint',function(){shut.forEach(function(x){x.open=false});shut=[]});
+d.addEventListener('keydown',function(e){if(e.key==='Escape'){setS(false);setToc(false)}
+ else if(e.key==='/'&&!/INPUT|TEXTAREA/.test((d.activeElement||{}).tagName||'')){e.preventDefault();setS(true)}});
+})();
+</script>
 </body>
 </html>

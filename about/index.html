@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="ko">
+<head><meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1" /><title>책 소개 · AI를 빼고도 남는 것</title><meta name="description" content="교육 담당자와 현업 팀장을 위한 사내 AI 교육 실무서. 교육 요청서, 현업에서 모은 틀린 사례, 수료 직후와 3개월 뒤 두 번 내는 AI를 뺀 확인 과제, 평가에 쓰지 않을 지표를 적는 보고서, 팀장의 허용과 신입 연습 과업, 노무·법무에 물을 질문까지 4부 10장과 도구 10개로 정리했다." /><meta property="og:title" content="책 소개 · AI를 빼고도 남는 것: 교육 부서와 팀장이 함께 설계하고 측정하는 사내 AI 교육" /><script>try{var t=localStorage.getItem('book-theme');if(t==='dark'||t==='light')document.documentElement.setAttribute('data-theme',t)}catch(e){}</script><style>
+:root{--bg:#fbfaf7;--text:#1b2430;--muted:#5f6b78;--line:#e1e4e8;--accent:#9a6b1c;--panel:#f1f3f5;--code:#eef1f4}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#111a24;--text:#e8ecf0;--muted:#9aa6b2;--line:#2c3a4a;--accent:#e3b35a;--panel:#18232f;--code:#1c2835}}
+:root[data-theme="dark"]{--bg:#111a24;--text:#e8ecf0;--muted:#9aa6b2;--line:#2c3a4a;--accent:#e3b35a;--panel:#18232f;--code:#1c2835}
+html{-webkit-text-size-adjust:100%}
+body{background:var(--bg);color:var(--text);margin:0 auto;max-width:820px;padding:24px 16px 80px;
+ font-family:'Pretendard','Apple SD Gothic Neo','Noto Sans KR',sans-serif;font-size:17px;line-height:1.85;word-break:keep-all;overflow-wrap:anywhere}
+h1,h2,h3{line-height:1.35;text-wrap:balance}
+h1{font-size:1.9rem;margin-top:3.2rem;border-bottom:2px solid var(--accent);padding-bottom:.4rem}
+h2{font-size:1.35rem;margin-top:2.4rem} h3{font-size:1.1rem}
+a{color:var(--accent)} blockquote{margin:1.2rem 0;padding:.6rem 1rem;border-left:4px solid var(--accent);background:var(--panel);color:var(--text)}
+.tbl{overflow-x:auto;margin:1.6rem 0 .4rem;border:1px solid var(--line);border-radius:10px}
+table{border-collapse:collapse;width:100%;font-size:.9rem;line-height:1.6}
+th,td{border-bottom:1px solid var(--line);padding:.55rem .75rem;vertical-align:top;text-align:left}
+th{background:var(--panel);font-weight:700;white-space:nowrap} tbody tr:nth-child(even) td{background:color-mix(in srgb,var(--panel) 45%,transparent)}
+tbody tr:last-child td{border-bottom:0}
+th,td{overflow-wrap:break-word} td{min-width:6.5em}
+p.tcap{color:var(--muted);font-size:.88rem;text-align:center;margin:.3rem 0 1.8rem} p.tcap b,figcaption b{color:var(--accent)}
+img,svg{max-width:100%;height:auto} figure{margin:2rem 0;text-align:center}
+figure img{display:block;margin:0 auto;border-radius:10px;border:1px solid var(--line);background:#fbf7f2}
+figcaption{color:var(--muted);font-size:.88rem;margin-top:.6rem}
+code{background:var(--code);padding:.1em .3em;border-radius:4px} pre{background:var(--code);padding:1rem;overflow-x:auto}
+hr{border:0;border-top:1px solid var(--line);margin:2.4rem 0}
+.cover-hero{text-align:center;margin:8px 0 32px} .cover-hero img{max-width:320px;width:70%;border-radius:10px;box-shadow:0 12px 32px rgba(0,0,0,.25)}
+.dl{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin:16px 0 8px;font-size:.95rem}
+.dl a{border:1px solid var(--accent);padding:.35rem .9rem;border-radius:999px;text-decoration:none}
+.hero-info{text-align:center} .hero-title{font-size:1.7rem;font-weight:800;line-height:1.3;margin:18px 0 4px} .hero-sub{color:var(--muted);margin:0 0 6px;font-size:1.02rem}
+.hero-meta{color:var(--muted);font-size:.88rem;margin:0 0 10px} .hero-note{font-size:.9rem;margin:0 0 6px}
+@media (min-width:760px){.cover-hero{display:grid;grid-template-columns:260px 1fr;gap:32px;align-items:center;text-align:left}.cover-hero img{width:100%}.hero-info{text-align:left}.hero-info .dl{justify-content:flex-start}.hero-title{margin-top:0}}
+.paths{margin:14px 0 4px} .paths-h{font-size:.85rem;color:var(--muted);margin:0 0 6px;font-weight:700}
+.path-tabs{display:flex;flex-wrap:wrap;gap:8px} details.path{flex:1 1 100%} details.path>summary{cursor:pointer;display:inline-block;border:1px solid var(--line);background:var(--panel);border-radius:8px;padding:.3rem .8rem;font-size:.92rem;list-style:none}
+details.path[open]>summary{border-color:var(--accent);color:var(--accent)} details.path ol{text-align:left;margin:.5rem 0 .2rem;padding-left:1.4rem;font-size:.92rem;line-height:1.6}
+details.changelog{margin-top:10px;font-size:.88rem;color:var(--muted)} details.changelog summary{cursor:pointer} details.changelog ul{margin:.4rem 0;padding-left:1.2rem;line-height:1.6}
+details.toc-part>summary{cursor:pointer} details.toc-part>ul{margin-top:.2rem}
+.web-video{margin:0 0 32px} .web-video video{display:block;width:100%;height:auto;border:1px solid var(--line);border-radius:10px;background:#000}
+</style><style>.about-cover{float:right;width:150px;margin:0 0 16px 20px;border-radius:8px;box-shadow:0 8px 20px rgba(0,0,0,.2)}@media (max-width:560px){.about-cover{float:none;display:block;margin:0 auto 16px}}h1{margin-top:1rem}</style></head>
+<body>
+<p class="dl" style="justify-content:flex-start"><a href="../">웹에서 읽기</a><a href="../epub/AI를-빼고도-남는-것-v1.1.0.epub">EPUB 내려받기</a><a href="../presentation/">발표자료</a></p><img class="about-cover" src="../cover.png" alt="AI를 빼고도 남는 것 표지" />
+<h1
+id="ai를-빼고도-남는-것-교육-부서와-팀장이-함께-설계하고-측정하는-사내-ai-교육">AI를
+빼고도 남는 것: 교육 부서와 팀장이 함께 설계하고 측정하는 사내 AI
+교육</h1>
+<ul>
+<li><strong>저자:</strong> 김상기</li>
+<li><strong>버전:</strong> v1.1.0 (2026-12-10)</li>
+<li><strong>라이선스:</strong> CC BY-NC-SA 4.0</li>
+</ul>
+<h2 id="한-줄">한 줄</h2>
+<p>교육 담당자와 현업 팀장이 함께, 사내 AI 교육을 받은 사람이 AI를 뺀
+뒤에도 판단할 수 있는지를 설계하고 측정하는 법을 공개된 연구·평가
+보고서·법령·실무자 증언으로 다룬 책이다.</p>
+<h2 id="책-소개">책 소개</h2>
+<p>사내 AI 교육의 보고서는 대개 이수율과 만족도, 사용률에서 멈춘다. 이
+책은 교육 담당자·교육 부서장과 팀원을 기르는 현업 팀장을 한 권의 독자로
+묶는다. 1부는 공개된 AI 교육 평가와 교육 평가 단계의 원문(Kirkpatrick의
+1960년 행동 평가 지침), AI와 함께 배울 때 남는 것을 다룬 엇갈린 연구를
+읽는다. 2부는 팀장이 풀 문제를 적어 보내는 교육 요청서와 현업에서 모은
+틀린 사례로 짜는 과정을, 3부는 기준점을 정하고 수료 직후와 3개월 뒤 두
+번 내는 AI를 뺀 확인 과제와 평가에 쓰지 않을 지표를 적는 보고서를, 4부는
+팀장이 정할 허용과 동료 도움, 신입에게 남길 연습 과업, 노무·법무에 물을
+제도 질문을 다룬다.</p>
+<p>근거가 받치는 문장과 「이 책의 추론」·「이 책의 제안」·「이 책의
+설정」을 문장 단위로 나눴다. 수료 3개월 뒤라는 시점은 원문의 행동 평가
+시점에 맞춘 이 책의 설정이다. 장마다 교육 부서·팀장·임원/노무/법무/IT가
+할 일을 나눈 표와 다음 주에 쓸 도구를 하나씩 두었고, 정해 둔 주기로
+되풀이해 쓰는 시간만 따지면 10개를 모두 쓸 때 교육 담당자의 한 달 작성
+시간은 약 172분, 팀장은 약 50분이라는 계산을 붙였다(측정값이
+아니다).</p>
+<h2 id="이런-분께">이런 분께</h2>
+<ul>
+<li>사내 AI 교육을 기획하고 결과를 보고하는 교육 담당자·L&amp;D·HRD</li>
+<li>교육을 요청하고, 교육받은 팀원이 팀에서 배운 것을 쓰게 하고, 신입을
+기르는 현업 팀장</li>
+<li>교육 결과를 평가·인력 결정과 어떻게 이을지 정해야 하는 교육 부서장과
+임원, 노무·법무 담당</li>
+<li>맡은 역할의 장부터 읽고 싶은 분: 서문의 역할별 읽기 코스 표가 순서를
+안내한다</li>
+</ul>
+<h2 id="이-책의-한계">이 책의 한계</h2>
+<p>직장에서 AI 교육을 배정하고 몇 달 뒤 AI 없이 측정한 연구는 찾지
+못했다. 요청 양식이나 틀린 사례를 넣은 과정이 교육 결과를 낫게 하는지
+시험한 연구도, 디지털 워커 운영자 교육의 학술 실증도 없었다. 그래서 이
+책의 처방에 나오는 숫자의 상당수는 연구에서 온 값이 아니라 처음 써 볼
+출발점으로 정한 설정이다. 자세한 내용은 맺음말 「교육 부서와 팀의 다음
+기록」에 있다.</p>
+<h2 id="차례">차례</h2>
+<ul>
+<li>서문. 교육 결과 보고서 한 쪽과 팀장이 보낸 질문</li>
+<li>1부. 공개된 AI 교육 평가와 학습 연구
+<ul>
+<li>1장. 공개된 AI 교육 평가는 대개 이수 인원과 사용률, 자기 보고에서
+멈춘다</li>
+<li>2장. 교육 평가 단계의 원문은 몇 달 뒤 행동을 교육 전과 견주어 보라고
+했다</li>
+<li>3장. AI와 함께 낸 결과로는 AI를 뺀 뒤 남은 실력을 알 수 없다</li>
+</ul></li>
+<li>2부. 교육 요청과 과정 설계
+<ul>
+<li>4장. 교육 요청에는 풀 문제를 적고, 교육으로 풀 수 없는 걸림돌은 먼저
+가린다</li>
+<li>5장. AI 과정에는 현업에서 모은 틀린 사례를 넣고, 갈래는 맡은 일로
+나눈다</li>
+</ul></li>
+<li>3부. 수료 뒤의 확인과 보고
+<ul>
+<li>6장. AI를 뺀 확인 과제는 기준점을 정하고 수료 직후와 몇 달 뒤 두 번
+낸다</li>
+<li>7장. 교육 결과 보고서에는 비용과 함께 평가에 쓰지 않을 지표를
+적는다</li>
+</ul></li>
+<li>4부. 팀 안의 적용과 육성, 제도 접점
+<ul>
+<li>8장. 배운 것이 팀에서 쓰이게 하려면 팀장은 허용과 동료 도움부터
+정한다</li>
+<li>9장. 신입이 배우던 과업이 AI로 넘어가면 팀장은 연습할 과업을 따로
+남긴다</li>
+<li>10장. 교육 시간과 AI 리터러시 의무는 노무·법무에 물을 질문으로
+정리한다</li>
+</ul></li>
+<li>맺음말. 교육 부서와 팀의 다음 기록</li>
+<li>부록
+<ul>
+<li>부록 A. 도구 10개와 한 달 작성 시간</li>
+<li>부록 B. 두 독자가 주고받는 기록과 결정 모음</li>
+<li>부록 C. 참고문헌</li>
+</ul></li>
+</ul>
+<h2 id="저자-소개">저자 소개</h2>
+<p>김상기. DevRel을 했고 지금은 AX를 한다. 『코드 너머, 회사보다 오래
+남을 개발자』(한빛미디어, 2025)의 공저자 가운데 한 사람이고, 2026년 4월
+말부터 공개 책 저술 하네스(book-writer) 위에서 에이전트들과 함께 여러
+권을 써 왔다. 약 20년 동안 소프트웨어 개발, 프로세스 개선, 품질 보증
+분야에서 일했다. 이 판본에는 저자의 1인칭 경험이 없고,
+리서치·계획·저술·검수는 하네스의 에이전트들이 맡았다(판권 면의 제작 고지
+참조).</p>
+<h2 id="책-정보">책 정보</h2>
+<ul>
+<li>파일: <code>AI를-빼고도-남는-것-v1.1.0.epub</code></li>
+<li>형식: EPUB 3 (ko)</li>
+<li>판본: v1.1.0 (2026-12-10)</li>
+<li>본문 그림 10점, 삽화 10점(표지와 삽화는 OpenAI 이미지 모델로 생성한
+상상 장면)</li>
+<li>표준 검증: epubcheck 통과</li>
+</ul>
+
+<p class="dl" style="justify-content:flex-start"><a href="../">웹에서 읽기</a><a href="../epub/AI를-빼고도-남는-것-v1.1.0.epub">EPUB 내려받기</a><a href="../presentation/">발표자료</a></p>
+</body></html>
