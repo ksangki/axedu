@@ -5,7 +5,7 @@
 ## 읽기
 
 - **웹 버전**: [ksangki.github.io/axedu](https://ksangki.github.io/axedu/)
-- **EPUB**: [v1.0.0 다운로드](epub/AI를-빼고도-남는-것-v1.0.0.epub)
+- **EPUB**: [v1.1.0 다운로드](epub/AI를-빼고도-남는-것-v1.1.0.epub) · [v1.0.0](epub/AI를-빼고도-남는-것-v1.0.0.epub)
 - **발표자료**: [1시간 발표, 48장](https://ksangki.github.io/axedu/presentation/)
 - **소개 영상**: [90초, 내레이션](media/opening.mp4)
 - **발표 영상**: [12.5분, 발표자료 요약](media/talk.mp4) · [자막](media/talk.vtt)
