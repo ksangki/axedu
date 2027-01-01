@@ -5,7 +5,7 @@
 ## 읽기
 
 - **웹 버전**: [ksangki.github.io/axedu](https://ksangki.github.io/axedu/)
-- **EPUB**: [v1.1.0 다운로드](epub/AI를-빼고도-남는-것-v1.1.0.epub) · [v1.0.0](epub/AI를-빼고도-남는-것-v1.0.0.epub)
+- **EPUB**: [v1.1.1 다운로드](epub/AI를-빼고도-남는-것-v1.1.1.epub) · [v1.0.0](epub/AI를-빼고도-남는-것-v1.0.0.epub)
 - **발표자료**: [1시간 발표, 48장](https://ksangki.github.io/axedu/presentation/)
 - **소개 영상**: [90초, 내레이션](media/opening.mp4)
 - **발표 영상**: [12.5분, 발표자료 요약](media/talk.mp4) · [자막](media/talk.vtt)
@@ -43,3 +43,6 @@
 ## 라이선스
 
 [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) · © 2026 김상기
+
+
+v1.1.1 (2027-01-01) · 문체 교정판. 본문 표현과 문장 흐름을 다듬었습니다. [EPUB 내려받기](https://ksangki.github.io/axedu/epub/AI%EB%A5%BC-%EB%B9%BC%EA%B3%A0%EB%8F%84-%EB%82%A8%EB%8A%94-%EA%B2%83-v1.1.1.epub)
